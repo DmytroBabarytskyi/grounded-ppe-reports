@@ -1,0 +1,80 @@
+{
+  "clip": "p14185520",
+  "annotator": "a1",
+  "tracks": {
+    "0": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "yes", "vest": "yes"},
+        "1.0": {"helmet": "yes", "vest": "yes"},
+        "1.5": {"helmet": "yes", "vest": "yes"},
+        "2.0": {"helmet": "yes", "vest": "yes"},
+        "2.5": {"helmet": "yes", "vest": "yes"},
+        "3.0": {"helmet": "yes", "vest": "yes"},
+        "3.5": {"helmet": "yes", "vest": "yes"},
+        "4.0": {"helmet": "yes", "vest": "yes"},
+        "4.5": {"helmet": "yes", "vest": "yes"},
+        "5.0": {"helmet": "yes", "vest": "yes"},
+        "5.5": {"helmet": "yes", "vest": "yes"},
+        "6.0": {"helmet": "yes", "vest": "yes"},
+        "6.5": {"helmet": "yes", "vest": "yes"},
+        "7.0": {"helmet": "yes", "vest": "yes"},
+        "7.5": {"helmet": "yes", "vest": "yes"},
+        "8.0": {"helmet": "yes", "vest": "yes"},
+        "8.5": {"helmet": "unclear", "vest": "yes"},
+        "9.0": {"helmet": "yes", "vest": "yes"},
+        "9.5": {"helmet": "yes", "vest": "yes"},
+        "10.0": {"helmet": "yes", "vest": "yes"},
+        "10.5": {"helmet": "yes", "vest": "yes"},
+        "11.0": {"helmet": "yes", "vest": "yes"},
+        "11.5": {"helmet": "yes", "vest": "yes"},
+        "12.0": {"helmet": "yes", "vest": "yes"},
+        "12.5": {"helmet": "yes", "vest": "yes"},
+        "13.0": {"helmet": "yes", "vest": "yes"}
+      },
+      "box_jumps": []
+    },
+    "1": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "no", "vest": "no"},
+        "1.0": {"helmet": "no", "vest": "no"},
+        "1.5": {"helmet": "no", "vest": "no"}
+      },
+      "box_jumps": []
+    },
+    "2": {
+      "is_person": true,
+      "samples": {
+        "4.5": {"helmet": "no", "vest": "no"},
+        "5.0": {"helmet": "no", "vest": "no"},
+        "5.5": {"helmet": "no", "vest": "no"},
+        "6.0": {"helmet": "no", "vest": "no"},
+        "6.5": {"helmet": "no", "vest": "no"}
+      },
+      "box_jumps": []
+    },
+    "3": {
+      "is_person": true,
+      "samples": {
+        "9.0": {"helmet": "no", "vest": "no"},
+        "9.5": {"helmet": "no", "vest": "no"},
+        "10.0": {"helmet": "no", "vest": "no"}
+      },
+      "box_jumps": []
+    },
+    "4": {
+      "is_person": true,
+      "samples": {
+        "11.0": {"helmet": "no", "vest": "no"},
+        "11.5": {"helmet": "no", "vest": "no"}
+      },
+      "box_jumps": []
+    }
+  },
+  "same_person": [[3, 4]],
+  "missed_people": [
+    {"t": 4.0, "where": "far left edge, behind red fence, mostly out of frame", "helmet": "unclear"}
+  ],
+  "notes": "T0 is a woman in a teal hard hat and yellow hi-vis vest throughout; at 8.5 her head is cut off at the top of the crop, so helmet is unclear. T1, T2, T3, T4 are men in caps or beanies and grey/blue jackets with no hi-vis; T1 is partly hidden behind bars and low resolution. T3 and T4 look like the same man (dark cap, grey jacket, red pole) and their spans do not overlap; T2 is not merged with them or with T1 because the clothing differs and I was not sure. At 9.5 and 10.0 a white-yellow foreground object is in the T3 crop, not worn by the person."
+}

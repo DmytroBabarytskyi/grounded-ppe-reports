@@ -1,0 +1,27 @@
+{
+  "clip": "p39356771",
+  "annotator": "a1",
+  "tracks": {
+    "0": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "no", "vest": "no"},
+        "1.0": {"helmet": "no", "vest": "no"},
+        "1.5": {"helmet": "no", "vest": "no"},
+        "2.0": {"helmet": "no", "vest": "no"},
+        "2.5": {"helmet": "no", "vest": "no"},
+        "3.0": {"helmet": "no", "vest": "no"},
+        "3.5": {"helmet": "no", "vest": "no"},
+        "4.0": {"helmet": "no", "vest": "no"},
+        "4.5": {"helmet": "no", "vest": "no"},
+        "5.0": {"helmet": "no", "vest": "no"},
+        "5.5": {"helmet": "no", "vest": "no"},
+        "6.0": {"helmet": "unclear", "vest": "unclear"}
+      },
+      "box_jumps": []
+    }
+  },
+  "same_person": [],
+  "missed_people": [],
+  "notes": "Single track T0. Head covered by white cloth/hood at 0.5-3.0 and by a wide-brimmed sun hat at 3.5-5.5; neither is a hard hat. Torso is a grey/dark jacket with no hi-vis at all cells. At 6.0 the person is cut off at the right edge, so head and torso are not visible. Overview frames at 8.0 and 10.0 show the T0 box on an empty wall with no person, so they were not labelled. No untracked people seen on the overview sheets."
+}

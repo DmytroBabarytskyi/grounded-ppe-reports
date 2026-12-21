@@ -1,0 +1,167 @@
+{
+ "clip": "p30331740",
+ "persons": [
+  {
+   "person": 1,
+   "tracks": [
+    0
+   ],
+   "span": [
+    0.5,
+    8.0
+   ]
+  },
+  {
+   "person": 2,
+   "tracks": [
+    1
+   ],
+   "span": [
+    0.5,
+    8.0
+   ]
+  },
+  {
+   "person": 3,
+   "tracks": [
+    2
+   ],
+   "span": [
+    0.5,
+    8.0
+   ]
+  },
+  {
+   "person": 4,
+   "tracks": [
+    3
+   ],
+   "span": [
+    0.5,
+    8.0
+   ]
+  },
+  {
+   "person": 5,
+   "tracks": [
+    4
+   ],
+   "span": [
+    0.5,
+    8.0
+   ]
+  },
+  {
+   "person": 6,
+   "tracks": [
+    5
+   ],
+   "span": [
+    3.5,
+    7.0
+   ]
+  },
+  {
+   "person": 7,
+   "tracks": [
+    6
+   ],
+   "span": [
+    3.5,
+    8.0
+   ]
+  }
+ ],
+ "events": [
+  {
+   "person": 1,
+   "type": "no_vest",
+   "t0": 0.5,
+   "t1": 8.0
+  },
+  {
+   "person": 2,
+   "type": "no_vest",
+   "t0": 0.5,
+   "t1": 8.0
+  },
+  {
+   "person": 3,
+   "type": "no_vest",
+   "t0": 0.5,
+   "t1": 8.0
+  },
+  {
+   "person": 4,
+   "type": "no_helmet",
+   "t0": 0.5,
+   "t1": 8.0
+  },
+  {
+   "person": 4,
+   "type": "no_vest",
+   "t0": 0.5,
+   "t1": 8.0
+  },
+  {
+   "person": 6,
+   "type": "no_vest",
+   "t0": 3.5,
+   "t1": 6.5
+  },
+  {
+   "person": 7,
+   "type": "no_vest",
+   "t0": 5.5,
+   "t1": 6.0
+  },
+  {
+   "person": 7,
+   "type": "no_vest",
+   "t0": 6.5,
+   "t1": 7.0
+  }
+ ],
+ "ignore": [
+  {
+   "person": 6,
+   "attr": "helmet",
+   "t0": 6.5,
+   "t1": 7.0
+  },
+  {
+   "person": 6,
+   "attr": "vest",
+   "t0": 6.5,
+   "t1": 7.0
+  },
+  {
+   "person": 7,
+   "attr": "vest",
+   "t0": 7.0,
+   "t1": 8.0
+  }
+ ],
+ "missed_people": {
+  "a1": [
+   {
+    "t": 0.0,
+    "where": "behind T2 box, left side, orange vest visible, face and head hidden",
+    "helmet": "unclear"
+   },
+   {
+    "t": 2.0,
+    "where": "right edge of T2 box, behind the purple-jacket man, yellow hard hat",
+    "helmet": "yes"
+   }
+  ],
+  "a2": [
+   {
+    "t": 2.0,
+    "where": "behind T2, right edge, yellow hat and orange vest",
+    "helmet": "yes"
+   }
+  ]
+ },
+ "open_conflicts": 0
+}

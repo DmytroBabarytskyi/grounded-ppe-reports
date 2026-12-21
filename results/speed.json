@@ -1,0 +1,172 @@
+{
+ "smoke": false,
+ "budget_h": 1.2,
+ "phases": {
+  "frames": {
+   "ok": true,
+   "min": 0.2,
+   "result": {
+    "clip": "p10810476.mp4",
+    "frames": 320,
+    "hw": [
+     720,
+     1280
+    ],
+    "decode_ms_cpu": 4.04
+   }
+  },
+  "test_sets": {
+   "ok": true,
+   "min": 4.0,
+   "result": {
+    "hh": {
+     "images": 2365,
+     "boxes": 19258
+    },
+    "vest": {
+     "images": 440,
+     "boxes": 935
+    }
+   }
+  },
+  "rfdetr_m_vest": {
+   "ok": true,
+   "min": 3.0,
+   "result": {
+    "pt32_ms": 40.09,
+    "trt16_build_s": 94.5,
+    "trt16_how": "BuilderFlag.FP16",
+    "trt16_ms": 7.92,
+    "trt16_map": {
+     "n_pred": 14508,
+     "per_class": {
+      "vest": {
+       "AP50_95": 0.6536,
+       "AP50": 0.9679
+      }
+     }
+    },
+    "fp16_ms": 29.1,
+    "fp16_map": {
+     "n_pred": 14565,
+     "per_class": {
+      "vest": {
+       "AP50_95": 0.6527,
+       "AP50": 0.9666
+      }
+     }
+    }
+   }
+  },
+  "yolo11s_vest": {
+   "ok": true,
+   "min": 4.9,
+   "result": {
+    "pt32_ms": 10.96,
+    "trt16_ms": 5.65,
+    "trt16_map": {
+     "n_pred": 1885,
+     "per_class": {
+      "vest": {
+       "AP50_95": 0.5838,
+       "AP50": 0.9325
+      }
+     }
+    }
+   }
+  },
+  "rfdetr_m_hh": {
+   "ok": true,
+   "min": 8.7,
+   "result": {
+    "pt32_ms": 47.55,
+    "trt16_build_s": 83.2,
+    "trt16_how": "BuilderFlag.FP16",
+    "trt16_ms": 8.07,
+    "trt16_map": {
+     "n_pred": 242387,
+     "per_class": {
+      "helmet": {
+       "AP50_95": 0.6356,
+       "AP50": 0.9379
+      },
+      "head": {
+       "AP50_95": 0.4474,
+       "AP50": 0.8613
+      }
+     }
+    },
+    "trt16_batch4_ms_per_frame": 7.88,
+    "fp16_ms": 48.39,
+    "fp16_map": {
+     "n_pred": 241920,
+     "per_class": {
+      "helmet": {
+       "AP50_95": 0.6358,
+       "AP50": 0.9375
+      },
+      "head": {
+       "AP50_95": 0.448,
+       "AP50": 0.8636
+      }
+     }
+    }
+   }
+  },
+  "yolo11s_hh": {
+   "ok": true,
+   "min": 4.1,
+   "result": {
+    "pt32_ms": 11.22,
+    "trt16_ms": 5.62,
+    "trt16_map": {
+     "n_pred": 30551,
+     "per_class": {
+      "helmet": {
+       "AP50_95": 0.6113,
+       "AP50": 0.8966
+      },
+      "head": {
+       "AP50_95": 0.4928,
+       "AP50": 0.9057
+      }
+     }
+    }
+   }
+  },
+  "rfdetr_l_person": {
+   "ok": true,
+   "min": 2.1,
+   "result": {
+    "pt32_ms": 66.62,
+    "trt16_build_s": 90.2,
+    "trt16_how": "BuilderFlag.FP16",
+    "trt16_ms": 12.18,
+    "persons_per_frame_pt32_vs_trt16": [
+     11.33,
+     11.47
+    ]
+   }
+  },
+  "tracker_events": {
+   "ok": true,
+   "min": 0.4,
+   "result": {
+    "bytetrack_ms": 0.903,
+    "event_bookkeeping_ms": 0.007,
+    "persons_per_frame": 9.85
+   }
+  }
+ },
+ "versions": {
+  "onnx": "1.23.2",
+  "onnxruntime-gpu": "1.32.0",
+  "rfdetr": "1.13.2",
+  "supervision": "0.34.1",
+  "torch": "2.11.0+cu130",
+  "ultralytics": "8.4.249"
+ },
+ "elapsed_min": 30.0,
+ "gpu": "Tesla T4",
+ "done": true
+}

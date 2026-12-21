@@ -1,0 +1,26 @@
+{
+  "clip": "p34572320",
+  "annotator": "a2",
+  "tracks": {
+    "0": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "no", "vest": "no"},
+        "1.0": {"helmet": "no", "vest": "no"},
+        "1.5": {"helmet": "no", "vest": "no"},
+        "2.0": {"helmet": "no", "vest": "no"},
+        "2.5": {"helmet": "no", "vest": "no"},
+        "3.0": {"helmet": "no", "vest": "no"},
+        "3.5": {"helmet": "no", "vest": "no"},
+        "4.0": {"helmet": "no", "vest": "no"},
+        "4.5": {"helmet": "no", "vest": "no"},
+        "5.0": {"helmet": "no", "vest": "no"},
+        "5.5": {"helmet": "no", "vest": "no"}
+      },
+      "box_jumps": []
+    }
+  },
+  "same_person": [],
+  "missed_people": [],
+  "notes": "Single track T0, worker in light blue T-shirt and dark baseball cap, plastering a wall. Cap is not a hard hat; no hi-vis garment visible. Torso is only partly in the body crops, so vest was judged from the light blue shirt in the head/shoulder panel. No other people visible in the overview sheet."
+}

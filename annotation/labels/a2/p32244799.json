@@ -1,0 +1,54 @@
+{
+  "clip": "p32244799",
+  "annotator": "a2",
+  "tracks": {
+    "0": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "yes", "vest": "unclear"},
+        "1.0": {"helmet": "yes", "vest": "unclear"},
+        "1.5": {"helmet": "yes", "vest": "unclear"},
+        "2.0": {"helmet": "yes", "vest": "unclear"},
+        "2.5": {"helmet": "yes", "vest": "unclear"},
+        "3.0": {"helmet": "yes", "vest": "unclear"},
+        "3.5": {"helmet": "yes", "vest": "unclear"},
+        "4.0": {"helmet": "yes", "vest": "unclear"},
+        "4.5": {"helmet": "yes", "vest": "unclear"},
+        "5.0": {"helmet": "yes", "vest": "unclear"},
+        "5.5": {"helmet": "unclear", "vest": "unclear"},
+        "6.0": {"helmet": "unclear", "vest": "unclear"},
+        "6.5": {"helmet": "unclear", "vest": "unclear"}
+      },
+      "box_jumps": []
+    },
+    "1": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "yes", "vest": "yes"},
+        "1.0": {"helmet": "yes", "vest": "yes"},
+        "1.5": {"helmet": "yes", "vest": "yes"},
+        "2.0": {"helmet": "yes", "vest": "yes"},
+        "2.5": {"helmet": "yes", "vest": "yes"},
+        "3.0": {"helmet": "yes", "vest": "yes"},
+        "3.5": {"helmet": "yes", "vest": "yes"},
+        "4.0": {"helmet": "yes", "vest": "yes"},
+        "4.5": {"helmet": "yes", "vest": "yes"},
+        "5.0": {"helmet": "yes", "vest": "yes"},
+        "5.5": {"helmet": "yes", "vest": "yes"},
+        "6.0": {"helmet": "yes", "vest": "yes"},
+        "6.5": {"helmet": "yes", "vest": "yes"},
+        "7.0": {"helmet": "yes", "vest": "yes"},
+        "7.5": {"helmet": "yes", "vest": "yes"},
+        "8.0": {"helmet": "yes", "vest": "yes"},
+        "8.5": {"helmet": "yes", "vest": "yes"},
+        "9.0": {"helmet": "yes", "vest": "yes"},
+        "9.5": {"helmet": "yes", "vest": "yes"},
+        "10.0": {"helmet": "yes", "vest": "yes"}
+      },
+      "box_jumps": []
+    }
+  },
+  "same_person": [],
+  "missed_people": [],
+  "notes": "T0 (man, red vest with reflective stripes, dark trousers, blue helmet) and T1 (woman, orange hi-vis vest, blue helmet) are different people and overlap in time, so not merged. T0 vest: the garment is red/pink with grey reflective stripes, not clearly fluorescent yellow/orange/green, so vest is unclear for all cells. T0 head is down and hidden from 5.5 to 6.5, helmet unclear there. T1 is clear throughout; a purple-helmeted person appears partly behind T1 at 9.5 to 10.0, showing only a head at the edge, too small to list."
+}

@@ -1,0 +1,118 @@
+{
+  "clip": "p39995347",
+  "annotator": "a2",
+  "tracks": {
+    "0": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "no", "vest": "no"},
+        "1.0": {"helmet": "no", "vest": "no"},
+        "1.5": {"helmet": "no", "vest": "no"},
+        "2.0": {"helmet": "no", "vest": "no"},
+        "2.5": {"helmet": "no", "vest": "no"},
+        "3.0": {"helmet": "unclear", "vest": "no"},
+        "3.5": {"helmet": "unclear", "vest": "no"},
+        "4.0": {"helmet": "unclear", "vest": "no"},
+        "4.5": {"helmet": "unclear", "vest": "no"},
+        "5.0": {"helmet": "unclear", "vest": "no"},
+        "5.5": {"helmet": "no", "vest": "no"},
+        "6.0": {"helmet": "no", "vest": "no"},
+        "6.5": {"helmet": "unclear", "vest": "no"}
+      },
+      "box_jumps": []
+    },
+    "1": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "no", "vest": "no"},
+        "1.0": {"helmet": "no", "vest": "no"},
+        "1.5": {"helmet": "no", "vest": "no"},
+        "2.0": {"helmet": "no", "vest": "no"},
+        "2.5": {"helmet": "no", "vest": "no"},
+        "3.0": {"helmet": "no", "vest": "no"},
+        "3.5": {"helmet": "no", "vest": "no"},
+        "4.0": {"helmet": "no", "vest": "no"},
+        "4.5": {"helmet": "no", "vest": "no"},
+        "5.0": {"helmet": "no", "vest": "no"},
+        "5.5": {"helmet": "no", "vest": "no"},
+        "6.0": {"helmet": "no", "vest": "no"},
+        "6.5": {"helmet": "no", "vest": "no"}
+      },
+      "box_jumps": []
+    },
+    "2": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "no", "vest": "no"},
+        "1.0": {"helmet": "no", "vest": "no"},
+        "1.5": {"helmet": "no", "vest": "no"},
+        "2.0": {"helmet": "no", "vest": "no"},
+        "2.5": {"helmet": "no", "vest": "no"},
+        "3.0": {"helmet": "no", "vest": "no"},
+        "3.5": {"helmet": "no", "vest": "no"},
+        "4.0": {"helmet": "no", "vest": "no"},
+        "4.5": {"helmet": "no", "vest": "no"},
+        "5.0": {"helmet": "no", "vest": "no"},
+        "5.5": {"helmet": "no", "vest": "no"},
+        "6.0": {"helmet": "no", "vest": "no"},
+        "6.5": {"helmet": "no", "vest": "no"}
+      },
+      "box_jumps": []
+    },
+    "3": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "no", "vest": "no"},
+        "1.0": {"helmet": "no", "vest": "no"},
+        "1.5": {"helmet": "no", "vest": "no"},
+        "2.0": {"helmet": "no", "vest": "no"},
+        "2.5": {"helmet": "no", "vest": "no"},
+        "3.0": {"helmet": "no", "vest": "no"},
+        "3.5": {"helmet": "no", "vest": "no"},
+        "4.0": {"helmet": "no", "vest": "no"},
+        "4.5": {"helmet": "no", "vest": "no"},
+        "5.0": {"helmet": "no", "vest": "no"},
+        "5.5": {"helmet": "no", "vest": "no"},
+        "6.0": {"helmet": "no", "vest": "no"},
+        "6.5": {"helmet": "no", "vest": "no"}
+      },
+      "box_jumps": []
+    },
+    "4": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "unclear", "vest": "no"},
+        "1.0": {"helmet": "unclear", "vest": "no"},
+        "1.5": {"helmet": "unclear", "vest": "no"},
+        "2.0": {"helmet": "unclear", "vest": "no"},
+        "2.5": {"helmet": "unclear", "vest": "no"},
+        "3.0": {"helmet": "unclear", "vest": "no"},
+        "3.5": {"helmet": "no", "vest": "no"},
+        "4.0": {"helmet": "no", "vest": "no"},
+        "4.5": {"helmet": "no", "vest": "no"},
+        "5.0": {"helmet": "no", "vest": "no"},
+        "5.5": {"helmet": "no", "vest": "no"},
+        "6.0": {"helmet": "no", "vest": "no"},
+        "6.5": {"helmet": "no", "vest": "no"}
+      },
+      "box_jumps": []
+    },
+    "6": {
+      "is_person": true,
+      "samples": {
+        "3.0": {"helmet": "no", "vest": "no"},
+        "3.5": {"helmet": "no", "vest": "no"},
+        "4.0": {"helmet": "no", "vest": "no"},
+        "4.5": {"helmet": "no", "vest": "no"},
+        "5.0": {"helmet": "no", "vest": "no"},
+        "5.5": {"helmet": "no", "vest": "no"},
+        "6.0": {"helmet": "no", "vest": "no"},
+        "6.5": {"helmet": "no", "vest": "no"}
+      },
+      "box_jumps": []
+    }
+  },
+  "same_person": [],
+  "missed_people": [],
+  "notes": "T0 is a worker kneeling behind an orange traffic cone that covers much of the head and torso; head hidden in 3.0-5.0 and 6.5, cap visible otherwise (cap = no). Vest is no where the dark hoodie is visible. T4 zoomed heads are blurred and small, so helmet is unclear until 3.5, then no. All tracks overlap in time (T6 starts at 3.0, others 0.5), so no same-person merges are possible. Tiny distant figures at the top of the overview frames are smaller than a fingertip and were not listed."
+}

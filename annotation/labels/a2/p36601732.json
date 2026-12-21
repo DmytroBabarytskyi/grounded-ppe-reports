@@ -1,0 +1,31 @@
+{
+  "clip": "p36601732",
+  "annotator": "a2",
+  "tracks": {
+    "0": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "yes", "vest": "yes"},
+        "1.0": {"helmet": "yes", "vest": "yes"},
+        "1.5": {"helmet": "yes", "vest": "yes"},
+        "2.0": {"helmet": "yes", "vest": "yes"},
+        "2.5": {"helmet": "yes", "vest": "yes"},
+        "3.0": {"helmet": "yes", "vest": "yes"},
+        "3.5": {"helmet": "yes", "vest": "yes"},
+        "4.0": {"helmet": "yes", "vest": "yes"},
+        "4.5": {"helmet": "yes", "vest": "yes"},
+        "5.0": {"helmet": "yes", "vest": "yes"},
+        "5.5": {"helmet": "yes", "vest": "yes"},
+        "6.0": {"helmet": "yes", "vest": "yes"},
+        "6.5": {"helmet": "yes", "vest": "yes"},
+        "7.0": {"helmet": "yes", "vest": "yes"},
+        "7.5": {"helmet": "yes", "vest": "yes"},
+        "8.0": {"helmet": "yes", "vest": "yes"}
+      },
+      "box_jumps": []
+    }
+  },
+  "same_person": [],
+  "missed_people": [],
+  "notes": "Single track T0, one worker holding a scaffold pole throughout; blue hard hat and yellow hi-vis vest visible in every cell. Head is in profile or tilted down in some cells but the hat is clearly identifiable. No box jumps and no missed people on the overview sheets."
+}

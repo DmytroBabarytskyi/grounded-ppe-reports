@@ -1,0 +1,53 @@
+{
+  "clip": "p40026511",
+  "annotator": "a1",
+  "tracks": {
+    "0": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "no", "vest": "no"},
+        "1.0": {"helmet": "no", "vest": "no"},
+        "1.5": {"helmet": "no", "vest": "no"},
+        "2.0": {"helmet": "no", "vest": "no"},
+        "2.5": {"helmet": "no", "vest": "no"},
+        "3.0": {"helmet": "no", "vest": "no"},
+        "3.5": {"helmet": "no", "vest": "no"},
+        "4.0": {"helmet": "no", "vest": "no"},
+        "4.5": {"helmet": "unclear", "vest": "no"},
+        "5.0": {"helmet": "unclear", "vest": "no"},
+        "5.5": {"helmet": "unclear", "vest": "no"},
+        "6.0": {"helmet": "no", "vest": "no"},
+        "6.5": {"helmet": "no", "vest": "no"},
+        "7.0": {"helmet": "no", "vest": "no"},
+        "7.5": {"helmet": "no", "vest": "no"},
+        "8.0": {"helmet": "no", "vest": "no"}
+      },
+      "box_jumps": []
+    },
+    "1": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "unclear", "vest": "no"},
+        "1.0": {"helmet": "unclear", "vest": "no"},
+        "1.5": {"helmet": "unclear", "vest": "no"},
+        "2.0": {"helmet": "no", "vest": "no"},
+        "2.5": {"helmet": "no", "vest": "no"},
+        "3.0": {"helmet": "no", "vest": "no"},
+        "3.5": {"helmet": "no", "vest": "no"},
+        "4.0": {"helmet": "no", "vest": "no"},
+        "4.5": {"helmet": "no", "vest": "no"},
+        "5.0": {"helmet": "no", "vest": "no"},
+        "5.5": {"helmet": "no", "vest": "no"},
+        "6.0": {"helmet": "no", "vest": "no"},
+        "6.5": {"helmet": "no", "vest": "no"},
+        "7.0": {"helmet": "no", "vest": "no"},
+        "7.5": {"helmet": "no", "vest": "no"},
+        "8.0": {"helmet": "no", "vest": "no"}
+      },
+      "box_jumps": []
+    }
+  },
+  "same_person": [],
+  "missed_people": [],
+  "notes": "Two tracks, both spanning 0.5-8.0 s and overlapping, so not merged. T0 (standing/bending man in grey T-shirt) never wears a hat or hi-vis. T1 (seated man in purple T-shirt): head is out of frame or cut at the crop edge at 0.5-1.5 s, so helmet unclear there. T0 head is bent down and cut at the crop edge at 4.5-5.5 s, so helmet unclear there. No additional people visible on overview sheets at 0, 2, 4, 6, 8 s."
+}

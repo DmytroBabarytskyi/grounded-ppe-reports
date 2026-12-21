@@ -1,0 +1,117 @@
+{
+ "_doc": "Manual check of every alarm at N=1 (tau 0.3, smoothing 2 s) on review-ok clips; index = crop number in data/fa/alarm_crops/<type>_N1_*.jpg. true = a real violation the sheet review missed; uncertain = cannot tell from the crop (counted as false alarm).",
+ "no_helmet": {
+  "true": [
+   1,
+   2,
+   5
+  ],
+  "uncertain": [],
+  "notes": {
+   "1": "p5434222 t7 long-haired worker in dark cap, no hard hat (review wrongly said ok)",
+   "2": "same",
+   "5": "p5434222 t10 pedestrian, bareheaded",
+   "0": "head out of frame",
+   "6": "head cut off at chin",
+   "3": "white hard hat, dark frame"
+  },
+  "cause": {
+   "partial body (head out of frame)": [
+    0,
+    6,
+    7,
+    8
+   ],
+   "low light / backlight": [
+    3,
+    4
+   ],
+   "helmet seen from behind with neck cover": [
+    9,
+    10
+   ]
+  }
+ },
+ "no_vest": {
+  "true": [
+   30
+  ],
+  "uncertain": [
+   13,
+   20
+  ],
+  "notes": {
+   "30": "p5434222 t10 pedestrian, no vest",
+   "13": "grey-haired man in dark jacket next to hi-vis worker",
+   "20": "blurry person in red, track ambiguous"
+  },
+  "cause": {
+   "partial body (legs, arms or edge of frame only)": [
+    1,
+    4,
+    5,
+    7,
+    9,
+    10,
+    11,
+    12,
+    16,
+    17,
+    18,
+    19,
+    23,
+    24,
+    25
+   ],
+   "close-up (box mostly head)": [
+    47,
+    48,
+    49
+   ],
+   "hi-vis shirt, hoodie or jacket instead of a vest": [
+    14,
+    15,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    42,
+    43
+   ],
+   "vest of atypical colour or body pose (red/orange, bent over)": [
+    6,
+    28,
+    29,
+    39,
+    40,
+    41,
+    45
+   ],
+   "blur or low contrast": [
+    8,
+    21,
+    22,
+    37,
+    38,
+    44
+   ],
+   "occlusion (scaffold, rebar)": [
+    0,
+    2,
+    3
+   ],
+   "clearly visible vest missed": [
+    26,
+    27,
+    46
+   ],
+   "uncertain": [
+    13,
+    20
+   ]
+  }
+ },
+ "_doc_cause": "Cause of each false alarm, from the crops (one category per alarm; Claude's reading, to be confirmed by the authors)."
+}

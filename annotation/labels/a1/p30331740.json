@@ -1,0 +1,145 @@
+{
+  "clip": "p30331740",
+  "annotator": "a1",
+  "tracks": {
+    "0": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "yes", "vest": "no"},
+        "1.0": {"helmet": "yes", "vest": "no"},
+        "1.5": {"helmet": "yes", "vest": "no"},
+        "2.0": {"helmet": "yes", "vest": "no"},
+        "2.5": {"helmet": "yes", "vest": "no"},
+        "3.0": {"helmet": "yes", "vest": "no"},
+        "3.5": {"helmet": "yes", "vest": "no"},
+        "4.0": {"helmet": "yes", "vest": "no"},
+        "4.5": {"helmet": "yes", "vest": "no"},
+        "5.0": {"helmet": "yes", "vest": "no"},
+        "5.5": {"helmet": "yes", "vest": "no"},
+        "6.0": {"helmet": "yes", "vest": "no"},
+        "6.5": {"helmet": "yes", "vest": "no"},
+        "7.0": {"helmet": "yes", "vest": "no"},
+        "7.5": {"helmet": "yes", "vest": "no"}
+      },
+      "box_jumps": []
+    },
+    "1": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "yes", "vest": "no"},
+        "1.0": {"helmet": "yes", "vest": "no"},
+        "1.5": {"helmet": "yes", "vest": "no"},
+        "2.0": {"helmet": "yes", "vest": "no"},
+        "2.5": {"helmet": "yes", "vest": "no"},
+        "3.0": {"helmet": "yes", "vest": "no"},
+        "3.5": {"helmet": "yes", "vest": "no"},
+        "4.0": {"helmet": "yes", "vest": "no"},
+        "4.5": {"helmet": "yes", "vest": "no"},
+        "5.0": {"helmet": "yes", "vest": "no"},
+        "5.5": {"helmet": "yes", "vest": "no"},
+        "6.0": {"helmet": "yes", "vest": "no"},
+        "6.5": {"helmet": "yes", "vest": "no"},
+        "7.0": {"helmet": "yes", "vest": "no"},
+        "7.5": {"helmet": "yes", "vest": "no"}
+      },
+      "box_jumps": []
+    },
+    "2": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "yes", "vest": "no"},
+        "1.0": {"helmet": "yes", "vest": "no"},
+        "1.5": {"helmet": "yes", "vest": "no"},
+        "2.0": {"helmet": "yes", "vest": "no"},
+        "2.5": {"helmet": "yes", "vest": "no"},
+        "3.0": {"helmet": "yes", "vest": "no"},
+        "3.5": {"helmet": "yes", "vest": "no"},
+        "4.0": {"helmet": "yes", "vest": "no"},
+        "4.5": {"helmet": "yes", "vest": "no"},
+        "5.0": {"helmet": "yes", "vest": "no"},
+        "5.5": {"helmet": "yes", "vest": "no"},
+        "6.0": {"helmet": "yes", "vest": "no"},
+        "6.5": {"helmet": "yes", "vest": "no"},
+        "7.0": {"helmet": "yes", "vest": "no"},
+        "7.5": {"helmet": "yes", "vest": "no"}
+      },
+      "box_jumps": []
+    },
+    "3": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "no", "vest": "no"},
+        "1.0": {"helmet": "no", "vest": "no"},
+        "1.5": {"helmet": "no", "vest": "no"},
+        "2.0": {"helmet": "no", "vest": "no"},
+        "2.5": {"helmet": "no", "vest": "no"},
+        "3.0": {"helmet": "no", "vest": "no"},
+        "3.5": {"helmet": "no", "vest": "no"},
+        "4.0": {"helmet": "no", "vest": "no"},
+        "4.5": {"helmet": "no", "vest": "no"},
+        "5.0": {"helmet": "no", "vest": "no"},
+        "5.5": {"helmet": "no", "vest": "no"},
+        "6.0": {"helmet": "no", "vest": "no"},
+        "6.5": {"helmet": "no", "vest": "no"},
+        "7.0": {"helmet": "no", "vest": "no"},
+        "7.5": {"helmet": "no", "vest": "no"}
+      },
+      "box_jumps": []
+    },
+    "4": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "yes", "vest": "yes"},
+        "1.0": {"helmet": "yes", "vest": "yes"},
+        "1.5": {"helmet": "yes", "vest": "yes"},
+        "2.0": {"helmet": "yes", "vest": "yes"},
+        "2.5": {"helmet": "yes", "vest": "yes"},
+        "3.0": {"helmet": "yes", "vest": "yes"},
+        "3.5": {"helmet": "yes", "vest": "yes"},
+        "4.0": {"helmet": "yes", "vest": "yes"},
+        "4.5": {"helmet": "yes", "vest": "yes"},
+        "5.0": {"helmet": "yes", "vest": "yes"},
+        "5.5": {"helmet": "yes", "vest": "yes"},
+        "6.0": {"helmet": "yes", "vest": "yes"},
+        "6.5": {"helmet": "yes", "vest": "yes"},
+        "7.0": {"helmet": "yes", "vest": "yes"},
+        "7.5": {"helmet": "yes", "vest": "yes"}
+      },
+      "box_jumps": []
+    },
+    "5": {
+      "is_person": true,
+      "samples": {
+        "3.5": {"helmet": "yes", "vest": "no"},
+        "4.0": {"helmet": "yes", "vest": "no"},
+        "4.5": {"helmet": "yes", "vest": "no"},
+        "5.0": {"helmet": "yes", "vest": "no"},
+        "5.5": {"helmet": "yes", "vest": "no"},
+        "6.0": {"helmet": "yes", "vest": "no"},
+        "6.5": {"helmet": "unclear", "vest": "unclear"}
+      },
+      "box_jumps": []
+    },
+    "6": {
+      "is_person": true,
+      "samples": {
+        "3.5": {"helmet": "yes", "vest": "yes"},
+        "4.0": {"helmet": "yes", "vest": "yes"},
+        "4.5": {"helmet": "yes", "vest": "yes"},
+        "5.0": {"helmet": "yes", "vest": "yes"},
+        "5.5": {"helmet": "yes", "vest": "yes"},
+        "6.0": {"helmet": "yes", "vest": "yes"},
+        "6.5": {"helmet": "yes", "vest": "yes"},
+        "7.0": {"helmet": "yes", "vest": "yes"},
+        "7.5": {"helmet": "yes", "vest": "yes"}
+      },
+      "box_jumps": []
+    }
+  },
+  "same_person": [],
+  "missed_people": [
+    {"t": 0.0, "where": "behind T2 box, left side, orange vest visible, face and head hidden", "helmet": "unclear"},
+    {"t": 2.0, "where": "right edge of T2 box, behind the purple-jacket man, yellow hard hat", "helmet": "yes"}
+  ],
+  "notes": "Tracks 0-4 span the whole clip, and 5 and 6 overlap at 3.5-6.5, so no pair can be the same person. Track 6 is the smiling man in the yellow hat and orange vest; its box also takes in the white-helmet phone user (track 2) at 3.5-6.5 and at 7.5, and labels refer to the yellow-hat man only. Track 4 orange vest is a muted orange-red sleeveless vest with no stripes resolved at this size; labelled yes on the basis of shape and colour. Track 5 is small and blurred; at 6.5 the head is blurred and partly cut, so both labels are unclear. Track 3 wears a cap throughout, so helmet is no. The orange-vest man behind track 2 at 0.0 and 2.0 is the same person as track 6 later; the 2.0 frame shows his yellow hard hat."
+}

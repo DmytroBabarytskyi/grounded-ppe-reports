@@ -1,0 +1,31 @@
+{
+  "clip": "p27813411",
+  "annotator": "a1",
+  "tracks": {
+    "0": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "no", "vest": "no"},
+        "1.0": {"helmet": "no", "vest": "no"},
+        "1.5": {"helmet": "unclear", "vest": "no"},
+        "2.0": {"helmet": "unclear", "vest": "no"},
+        "2.5": {"helmet": "unclear", "vest": "no"},
+        "3.0": {"helmet": "no", "vest": "no"},
+        "3.5": {"helmet": "no", "vest": "no"},
+        "4.0": {"helmet": "no", "vest": "no"},
+        "4.5": {"helmet": "no", "vest": "no"},
+        "5.0": {"helmet": "no", "vest": "no"},
+        "5.5": {"helmet": "no", "vest": "no"},
+        "6.0": {"helmet": "no", "vest": "no"},
+        "6.5": {"helmet": "no", "vest": "no"},
+        "7.0": {"helmet": "no", "vest": "no"},
+        "7.5": {"helmet": "no", "vest": "no"},
+        "8.0": {"helmet": "unclear", "vest": "no"}
+      },
+      "box_jumps": []
+    }
+  },
+  "same_person": [],
+  "missed_people": [],
+  "notes": "Single track T0 (0.5-8.0 s), one worker in grey T-shirt and jeans, beige baseball cap, no hi-vis anywhere. Carrying a bucket on the head at 1.5-2.5 s hides most of the head, so unclear. At 8.0 s the person is at the left frame edge with the head cut off. Overview sheets show no other person without a box."
+}

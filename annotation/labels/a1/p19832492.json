@@ -1,0 +1,86 @@
+{
+  "clip": "p19832492",
+  "annotator": "a1",
+  "tracks": {
+    "0": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "yes", "vest": "yes"},
+        "1.0": {"helmet": "yes", "vest": "yes"},
+        "1.5": {"helmet": "yes", "vest": "yes"},
+        "2.0": {"helmet": "yes", "vest": "yes"},
+        "2.5": {"helmet": "yes", "vest": "yes"},
+        "3.0": {"helmet": "yes", "vest": "yes"},
+        "3.5": {"helmet": "yes", "vest": "yes"},
+        "4.0": {"helmet": "yes", "vest": "yes"},
+        "4.5": {"helmet": "yes", "vest": "yes"},
+        "5.0": {"helmet": "yes", "vest": "yes"},
+        "5.5": {"helmet": "yes", "vest": "yes"},
+        "6.0": {"helmet": "yes", "vest": "yes"},
+        "6.5": {"helmet": "yes", "vest": "yes"},
+        "7.0": {"helmet": "yes", "vest": "yes"},
+        "7.5": {"helmet": "yes", "vest": "yes"},
+        "8.0": {"helmet": "yes", "vest": "yes"},
+        "8.5": {"helmet": "yes", "vest": "yes"},
+        "9.0": {"helmet": "yes", "vest": "yes"},
+        "9.5": {"helmet": "yes", "vest": "yes"},
+        "10.0": {"helmet": "yes", "vest": "yes"}
+      },
+      "box_jumps": []
+    },
+    "1": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "yes", "vest": "yes"},
+        "1.0": {"helmet": "yes", "vest": "yes"},
+        "1.5": {"helmet": "yes", "vest": "yes"},
+        "2.0": {"helmet": "yes", "vest": "yes"},
+        "2.5": {"helmet": "yes", "vest": "yes"},
+        "3.0": {"helmet": "unclear", "vest": "yes"},
+        "3.5": {"helmet": "unclear", "vest": "yes"},
+        "4.0": {"helmet": "unclear", "vest": "yes"},
+        "4.5": {"helmet": "unclear", "vest": "yes"}
+      },
+      "box_jumps": []
+    },
+    "3": {
+      "is_person": true,
+      "samples": {
+        "4.5": {"helmet": "yes", "vest": "yes"},
+        "5.0": {"helmet": "yes", "vest": "yes"},
+        "5.5": {"helmet": "yes", "vest": "yes"},
+        "6.0": {"helmet": "yes", "vest": "yes"},
+        "6.5": {"helmet": "unclear", "vest": "unclear"}
+      },
+      "box_jumps": []
+    },
+    "4": {
+      "is_person": true,
+      "samples": {
+        "5.5": {"helmet": "no", "vest": "no"},
+        "6.0": {"helmet": "no", "vest": "no"},
+        "6.5": {"helmet": "unclear", "vest": "no"},
+        "7.0": {"helmet": "no", "vest": "no"}
+      },
+      "box_jumps": []
+    },
+    "5": {
+      "is_person": true,
+      "samples": {
+        "6.0": {"helmet": "yes", "vest": "yes"},
+        "6.5": {"helmet": "yes", "vest": "yes"},
+        "7.0": {"helmet": "yes", "vest": "yes"},
+        "7.5": {"helmet": "yes", "vest": "yes"},
+        "8.0": {"helmet": "yes", "vest": "yes"},
+        "8.5": {"helmet": "yes", "vest": "yes"},
+        "9.0": {"helmet": "yes", "vest": "yes"},
+        "9.5": {"helmet": "yes", "vest": "yes"},
+        "10.0": {"helmet": "yes", "vest": "yes"}
+      },
+      "box_jumps": []
+    }
+  },
+  "same_person": [[1, 5]],
+  "missed_people": [],
+  "notes": "T1 (bent over, back to camera, head partly out of frame from 3.0 on) and T3 (blurred, small, head cut off at 6.5) were hardest. T4 head is small and blurred, and it is a bare head with dark hair on a motorcycle; the 6.5 head panel is too blurred, so it is unclear. Same-person [1,5] is based on the grey patterned shirt, orange striped vest and the same mixer behind both; the time gap is 4.5 to 6.0 s, so this is a moderate-confidence merge. Overview 4.0 may have a tiny figure by the building at the right edge; it is smaller than a fingertip, so it is ignored."
+}

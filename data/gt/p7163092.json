@@ -1,0 +1,254 @@
+{
+ "clip": "p7163092",
+ "persons": [
+  {
+   "person": 1,
+   "tracks": [
+    0
+   ],
+   "span": [
+    0.5,
+    32.0
+   ]
+  },
+  {
+   "person": 2,
+   "tracks": [
+    1
+   ],
+   "span": [
+    0.5,
+    32.0
+   ]
+  },
+  {
+   "person": 3,
+   "tracks": [
+    2
+   ],
+   "span": [
+    0.5,
+    32.0
+   ]
+  },
+  {
+   "person": 4,
+   "tracks": [
+    3
+   ],
+   "span": [
+    0.5,
+    6.5
+   ]
+  },
+  {
+   "person": 5,
+   "tracks": [
+    4
+   ],
+   "span": [
+    0.5,
+    32.0
+   ]
+  },
+  {
+   "person": 6,
+   "tracks": [
+    5
+   ],
+   "span": [
+    10.5,
+    32.0
+   ]
+  }
+ ],
+ "events": [
+  {
+   "person": 1,
+   "type": "no_helmet",
+   "t0": 2.0,
+   "t1": 3.0
+  },
+  {
+   "person": 1,
+   "type": "no_helmet",
+   "t0": 4.5,
+   "t1": 17.0
+  },
+  {
+   "person": 1,
+   "type": "no_helmet",
+   "t0": 18.5,
+   "t1": 19.0
+  },
+  {
+   "person": 1,
+   "type": "no_helmet",
+   "t0": 23.5,
+   "t1": 24.5
+  },
+  {
+   "person": 1,
+   "type": "no_helmet",
+   "t0": 29.5,
+   "t1": 32.0
+  },
+  {
+   "person": 2,
+   "type": "no_helmet",
+   "t0": 0.5,
+   "t1": 10.5
+  },
+  {
+   "person": 2,
+   "type": "no_helmet",
+   "t0": 16.5,
+   "t1": 20.5
+  },
+  {
+   "person": 2,
+   "type": "no_helmet",
+   "t0": 22.5,
+   "t1": 23.0
+  },
+  {
+   "person": 2,
+   "type": "no_helmet",
+   "t0": 26.5,
+   "t1": 30.0
+  },
+  {
+   "person": 5,
+   "type": "no_helmet",
+   "t0": 11.5,
+   "t1": 13.0
+  },
+  {
+   "person": 6,
+   "type": "no_helmet",
+   "t0": 20.5,
+   "t1": 26.5
+  }
+ ],
+ "ignore": [
+  {
+   "person": 1,
+   "attr": "helmet",
+   "t0": 0.5,
+   "t1": 2.0
+  },
+  {
+   "person": 1,
+   "attr": "helmet",
+   "t0": 3.0,
+   "t1": 4.5
+  },
+  {
+   "person": 1,
+   "attr": "helmet",
+   "t0": 10.5,
+   "t1": 11.0
+  },
+  {
+   "person": 1,
+   "attr": "helmet",
+   "t0": 13.0,
+   "t1": 13.5
+  },
+  {
+   "person": 1,
+   "attr": "helmet",
+   "t0": 17.0,
+   "t1": 18.5
+  },
+  {
+   "person": 1,
+   "attr": "helmet",
+   "t0": 19.0,
+   "t1": 23.5
+  },
+  {
+   "person": 1,
+   "attr": "helmet",
+   "t0": 24.5,
+   "t1": 29.5
+  },
+  {
+   "person": 2,
+   "attr": "helmet",
+   "t0": 10.5,
+   "t1": 16.5
+  },
+  {
+   "person": 2,
+   "attr": "helmet",
+   "t0": 20.5,
+   "t1": 22.5
+  },
+  {
+   "person": 2,
+   "attr": "helmet",
+   "t0": 23.0,
+   "t1": 26.5
+  },
+  {
+   "person": 2,
+   "attr": "helmet",
+   "t0": 30.0,
+   "t1": 32.0
+  },
+  {
+   "person": 3,
+   "attr": "helmet",
+   "t0": 0.5,
+   "t1": 32.0
+  },
+  {
+   "person": 4,
+   "attr": "helmet",
+   "t0": 0.5,
+   "t1": 6.5
+  },
+  {
+   "person": 5,
+   "attr": "helmet",
+   "t0": 0.5,
+   "t1": 11.5
+  },
+  {
+   "person": 5,
+   "attr": "helmet",
+   "t0": 13.0,
+   "t1": 32.0
+  },
+  {
+   "person": 6,
+   "attr": "helmet",
+   "t0": 10.5,
+   "t1": 20.5
+  },
+  {
+   "person": 6,
+   "attr": "helmet",
+   "t0": 26.5,
+   "t1": 32.0
+  }
+ ],
+ "missed_people": {
+  "a1": [
+   {
+    "t": 0.0,
+    "where": "right edge, beside T1, partly cut off",
+    "helmet": "unclear"
+   }
+  ],
+  "a2": [
+   {
+    "t": 0.0,
+    "where": "right edge, partly behind T1, out of frame",
+    "helmet": "unclear"
+   }
+  ]
+ },
+ "open_conflicts": 0
+}

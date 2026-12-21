@@ -1,0 +1,20 @@
+{
+  "p10294766": {"helmet": "unclear", "vest": "ok", "note": "Rebar/formwork site, ~6-8 workers in ARKLAND-style yellow/green hi-vis; hard hats on visible heads. Man at ~9s (T6) has a head I could not confirm as helmeted; most heads are cut off at frame edges."},
+  "p11798561": {"helmet": "unclear", "vest": "unclear", "note": "Distant rooftop, ~15-20 very small workers. Many wear orange hi-vis and hard hats, but figures are too small to verify every head and torso."},
+  "p14117669": {"helmet": "violation", "vest": "violation", "note": "Concrete pour, ~13 workers. T0 wears an orange hood with no hard hat in all frames (3-15s+). T1, T3 and T4 wear plain grey/dark shirts with no hi-vis (from 3s)."},
+  "p19497509": {"helmet": "violation", "vest": "ok", "note": "Roadside, 2 workers. Both wear orange hi-vis vests with reflective stripes, but both wear dark knit beanies, not hard hats (0-15s)."},
+  "p20663033": {"helmet": "violation", "vest": "violation", "note": "Timber framing, 1 worker hammering. Bareheaded at 24s (short hair, no helmet). Grey T-shirt with no hi-vis throughout."},
+  "p24906849": {"helmet": "unclear", "vest": "unclear", "note": "Tile laying, close-up of hands, forearms, trousers and boots (2-3 workers). Heads and torsos never in frame."},
+  "p31651129": {"helmet": "unclear", "vest": "violation", "note": "Street, several workers on a pole/electrical work. T2 at ~9s wears a white shirt with a yellow hard hat and no vest. T3 at ~12s is too small to confirm the head."},
+  "p34199760": {"helmet": "violation", "vest": "violation", "note": "Rebar base site, ~16-17 workers in plain clothing (green, red, blue). Several wear conical hats rather than hard hats (e.g. T11 at ~27s). No hi-vis seen (e.g. T2 green top at 18s, T14 red at 30s)."},
+  "p36034181": {"helmet": "violation", "vest": "violation", "note": "Field briefing, ~50 people. T1 is a man in a black jacket with a backpack and no helmet, visible at 3-12s. Blue work jackets with reflective trim are not fluorescent hi-vis, and the black-jacket man wears no vest."},
+  "p38854078": {"helmet": "violation", "vest": "ok", "note": "Rope-access work on scaffold/tower, 2 workers. T3 and T1 wear orange hi-vis with blue or green helmets. T2 at ~12s is grey-haired and bareheaded, wearing an orange hi-vis top."},
+  "p39265936": {"helmet": "violation", "vest": "violation", "note": "Brick-laying on rooftop, 3-4 workers. T2 and T1 wear white caps/hats, not hard hats. T2 wears a red shirt with no hi-vis throughout (0-15s, 18-24s)."},
+  "p39924262": {"helmet": "ok", "vest": "violation", "note": "Concrete pump hose, 1 worker (T0) with a white hard hat in all frames. Torso is a blue shirt with no hi-vis."},
+  "p4281405": {"helmet": "violation", "vest": "violation", "note": "Warehouse, 3 workers in brown coveralls. Caps and beanies, no hard hats. No hi-vis garments."},
+  "p4430490": {"helmet": "unclear", "vest": "unclear", "note": "Road works, aerial view, ~8-10 workers in orange/yellow vests. Heads are very small and the truck-cab worker (T14) is hard to judge."},
+  "p7163103": {"helmet": "violation", "vest": "unclear", "note": "Sidewalk concrete crew, ~6 workers. T1 wears a dark cap with an orange hooded jacket, not a hard hat (0-15s). T3 wears a grey beanie (6-15s). T0, T2 and T4 wear hi-vis, but the torso of T3 is not clearly verifiable."},
+  "p7448386": {"helmet": "unclear", "vest": "violation", "note": "Hong Kong construction site, 2 frames (0s and 3s), ~20+ tiny workers. Several wear red or blue hard hats. Some workers in plain grey and green shirts show no hi-vis (e.g. T22 at 3s)."},
+  "p7702754": {"helmet": "unclear", "vest": "violation", "note": "Hong Kong site with tower crane, 0-54s, ~5-20 workers. Many wear hard hats, but several figures are too small to verify. T1 and T2 (~36-51s) wear white/grey shirts with no hi-vis."},
+  "p8487985": {"helmet": "ok", "vest": "ok", "note": "Indoor, 2 women (T0 orange hi-vis, T1 yellow hi-vis), both wearing yellow hard hats throughout (0-12s)."}
+}

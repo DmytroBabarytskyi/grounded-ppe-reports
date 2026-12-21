@@ -1,0 +1,53 @@
+{
+  "clip": "p32244801",
+  "annotator": "a2",
+  "tracks": {
+    "0": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "yes", "vest": "yes"},
+        "1.0": {"helmet": "yes", "vest": "yes"},
+        "1.5": {"helmet": "yes", "vest": "yes"},
+        "2.0": {"helmet": "yes", "vest": "yes"},
+        "2.5": {"helmet": "yes", "vest": "yes"},
+        "3.0": {"helmet": "yes", "vest": "yes"},
+        "3.5": {"helmet": "yes", "vest": "yes"},
+        "4.0": {"helmet": "yes", "vest": "yes"},
+        "4.5": {"helmet": "yes", "vest": "yes"},
+        "5.0": {"helmet": "yes", "vest": "yes"},
+        "5.5": {"helmet": "yes", "vest": "yes"},
+        "6.0": {"helmet": "yes", "vest": "yes"},
+        "6.5": {"helmet": "yes", "vest": "yes"},
+        "7.0": {"helmet": "yes", "vest": "yes"},
+        "7.5": {"helmet": "yes", "vest": "yes"},
+        "8.0": {"helmet": "yes", "vest": "yes"}
+      },
+      "box_jumps": []
+    },
+    "1": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "unclear", "vest": "unclear"},
+        "1.0": {"helmet": "unclear", "vest": "unclear"},
+        "1.5": {"helmet": "unclear", "vest": "unclear"},
+        "2.0": {"helmet": "unclear", "vest": "unclear"},
+        "2.5": {"helmet": "unclear", "vest": "unclear"},
+        "3.0": {"helmet": "unclear", "vest": "unclear"},
+        "3.5": {"helmet": "unclear", "vest": "unclear"},
+        "4.0": {"helmet": "unclear", "vest": "unclear"},
+        "4.5": {"helmet": "unclear", "vest": "unclear"},
+        "5.0": {"helmet": "unclear", "vest": "unclear"},
+        "5.5": {"helmet": "yes", "vest": "no"},
+        "6.0": {"helmet": "yes", "vest": "no"},
+        "6.5": {"helmet": "yes", "vest": "no"},
+        "7.0": {"helmet": "yes", "vest": "no"},
+        "7.5": {"helmet": "yes", "vest": "no"},
+        "8.0": {"helmet": "yes", "vest": "no"}
+      },
+      "box_jumps": []
+    }
+  },
+  "same_person": [],
+  "missed_people": [],
+  "notes": "T0 is a man in a red hi-vis-style vest with grey reflective stripes and a blue hard hat in every cell; T0 and T1 overlap in time (0.5-8.0 s), so no same_person merge. T1 is a person in a grey top: from 0.5 to 5.0 s only fabric and an orange container are in the crop, no head or torso clearly visible, so unclear. From 5.5 s a blue hard hat is visible on T1 and the grey top covers the torso with no hi-vis garment (vest no). The 5.0 s cell is ambiguous (helmet only partly in the crop)."
+}

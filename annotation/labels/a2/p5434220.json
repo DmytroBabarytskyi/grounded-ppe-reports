@@ -1,0 +1,79 @@
+{
+  "clip": "p5434220",
+  "annotator": "a2",
+  "tracks": {
+    "0": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "yes", "vest": "yes"},
+        "1.0": {"helmet": "yes", "vest": "yes"},
+        "1.5": {"helmet": "yes", "vest": "yes"},
+        "2.0": {"helmet": "yes", "vest": "yes"},
+        "2.5": {"helmet": "yes", "vest": "yes"},
+        "3.0": {"helmet": "yes", "vest": "yes"},
+        "3.5": {"helmet": "yes", "vest": "yes"},
+        "4.0": {"helmet": "yes", "vest": "yes"},
+        "4.5": {"helmet": "yes", "vest": "yes"},
+        "5.0": {"helmet": "yes", "vest": "yes"},
+        "5.5": {"helmet": "yes", "vest": "yes"},
+        "6.0": {"helmet": "yes", "vest": "yes"},
+        "6.5": {"helmet": "yes", "vest": "yes"},
+        "7.0": {"helmet": "yes", "vest": "yes"},
+        "7.5": {"helmet": "yes", "vest": "yes"},
+        "8.0": {"helmet": "yes", "vest": "yes"},
+        "8.5": {"helmet": "yes", "vest": "yes"},
+        "9.0": {"helmet": "yes", "vest": "yes"},
+        "9.5": {"helmet": "yes", "vest": "yes"},
+        "10.0": {"helmet": "yes", "vest": "yes"},
+        "10.5": {"helmet": "yes", "vest": "yes"},
+        "11.0": {"helmet": "yes", "vest": "yes"},
+        "11.5": {"helmet": "yes", "vest": "yes"},
+        "12.0": {"helmet": "yes", "vest": "yes"},
+        "12.5": {"helmet": "yes", "vest": "yes"},
+        "13.0": {"helmet": "yes", "vest": "yes"},
+        "13.5": {"helmet": "yes", "vest": "yes"},
+        "14.0": {"helmet": "yes", "vest": "yes"},
+        "14.5": {"helmet": "yes", "vest": "yes"},
+        "15.0": {"helmet": "yes", "vest": "yes"},
+        "15.5": {"helmet": "yes", "vest": "yes"},
+        "16.0": {"helmet": "unclear", "vest": "yes"},
+        "16.5": {"helmet": "unclear", "vest": "yes"},
+        "17.0": {"helmet": "unclear", "vest": "unclear"}
+      },
+      "box_jumps": []
+    },
+    "3": {
+      "is_person": true,
+      "samples": {
+        "8.5": {"helmet": "yes", "vest": "yes"},
+        "9.0": {"helmet": "yes", "vest": "yes"},
+        "9.5": {"helmet": "yes", "vest": "yes"},
+        "10.0": {"helmet": "yes", "vest": "yes"},
+        "10.5": {"helmet": "yes", "vest": "yes"}
+      },
+      "box_jumps": []
+    },
+    "4": {
+      "is_person": true,
+      "samples": {
+        "13.5": {"helmet": "yes", "vest": "yes"},
+        "14.0": {"helmet": "yes", "vest": "yes"},
+        "14.5": {"helmet": "yes", "vest": "yes"},
+        "15.0": {"helmet": "yes", "vest": "yes"}
+      },
+      "box_jumps": []
+    },
+    "5": {
+      "is_person": true,
+      "samples": {
+        "16.0": {"helmet": "yes", "vest": "yes"},
+        "16.5": {"helmet": "yes", "vest": "yes"},
+        "17.0": {"helmet": "yes", "vest": "yes"}
+      },
+      "box_jumps": []
+    }
+  },
+  "same_person": [[4, 5]],
+  "missed_people": [],
+  "notes": "Track 0 is the red-vest worker in the foreground, present the whole clip. Its head is red-hat clearly visible in most cells, and the hat is cut off or absent only at 16.0-17.0 (close to camera, then a sleeve and dark background at 17.0). Track 3 is a grey dome helmet, blurred and small; the vest is a yellow-green stripe pattern. Tracks 4 and 5 are the same navy-jacket worker with an ICON vest and a dark helmet with a white band; spans do not overlap, so merged. Tracks 1 and 2 appear in the overview sheets but are not in task.json, so not labelled. The track 0 cell at 16.0 has the overview frame with no T0 box, so the worker is visible but unboxed there; not listed as missed because it is the tracked person. Hardest: small blurred T3 head and the close-up cells of T0 at 16.0-17.0."
+}

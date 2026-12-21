@@ -1,0 +1,56 @@
+{
+  "clip": "p32244799",
+  "annotator": "a1",
+  "tracks": {
+    "0": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "yes", "vest": "unclear"},
+        "1.0": {"helmet": "yes", "vest": "unclear"},
+        "1.5": {"helmet": "yes", "vest": "unclear"},
+        "2.0": {"helmet": "yes", "vest": "unclear"},
+        "2.5": {"helmet": "yes", "vest": "unclear"},
+        "3.0": {"helmet": "yes", "vest": "unclear"},
+        "3.5": {"helmet": "yes", "vest": "unclear"},
+        "4.0": {"helmet": "yes", "vest": "unclear"},
+        "4.5": {"helmet": "yes", "vest": "unclear"},
+        "5.0": {"helmet": "yes", "vest": "unclear"},
+        "5.5": {"helmet": "unclear", "vest": "unclear"},
+        "6.0": {"helmet": "unclear", "vest": "unclear"},
+        "6.5": {"helmet": "unclear", "vest": "unclear"}
+      },
+      "box_jumps": []
+    },
+    "1": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "yes", "vest": "yes"},
+        "1.0": {"helmet": "yes", "vest": "yes"},
+        "1.5": {"helmet": "yes", "vest": "yes"},
+        "2.0": {"helmet": "yes", "vest": "yes"},
+        "2.5": {"helmet": "yes", "vest": "yes"},
+        "3.0": {"helmet": "yes", "vest": "yes"},
+        "3.5": {"helmet": "yes", "vest": "yes"},
+        "4.0": {"helmet": "yes", "vest": "yes"},
+        "4.5": {"helmet": "yes", "vest": "yes"},
+        "5.0": {"helmet": "yes", "vest": "yes"},
+        "5.5": {"helmet": "yes", "vest": "yes"},
+        "6.0": {"helmet": "yes", "vest": "yes"},
+        "6.5": {"helmet": "yes", "vest": "yes"},
+        "7.0": {"helmet": "yes", "vest": "yes"},
+        "7.5": {"helmet": "yes", "vest": "yes"},
+        "8.0": {"helmet": "yes", "vest": "yes"},
+        "8.5": {"helmet": "yes", "vest": "yes"},
+        "9.0": {"helmet": "yes", "vest": "yes"},
+        "9.5": {"helmet": "yes", "vest": "yes"},
+        "10.0": {"helmet": "yes", "vest": "yes"}
+      },
+      "box_jumps": []
+    }
+  },
+  "same_person": [],
+  "missed_people": [
+    {"t": 10.0, "where": "behind T1, left shoulder, mostly hidden", "helmet": "yes"}
+  ],
+  "notes": "T0 wears a red safety vest with silver reflective stripes; red is not one of the listed hi-vis colours, so vest is unclear for all T0 cells (adjudicate). T0 head is bowed and hidden at 5.5-6.5. T1 is a woman in orange hi-vis with stripes and a blue hard hat throughout. T0 and T1 overlap in time, so they are not merged. Purple hard hat of a second person appears behind T1 at 9.5-10.0 (listed as missed at 10.0)."
+}

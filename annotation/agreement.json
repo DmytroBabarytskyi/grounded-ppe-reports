@@ -1,0 +1,23 @@
+{
+ "helmet": {
+  "n": 2241,
+  "raw_agreement": 0.9268,
+  "kappa_3class": 0.8867,
+  "n_both_definite": 1663,
+  "yes_vs_no_conflicts": 8,
+  "kappa_definite": 0.9903
+ },
+ "vest": {
+  "n": 2241,
+  "raw_agreement": 0.9518,
+  "kappa_3class": 0.9102,
+  "n_both_definite": 2022,
+  "yes_vs_no_conflicts": 0,
+  "kappa_definite": 1.0
+ },
+ "is_person_disagreements": 0,
+ "same_person_pairs": {
+  "agreed": 12,
+  "proposed_by_either": 28
+ }
+}

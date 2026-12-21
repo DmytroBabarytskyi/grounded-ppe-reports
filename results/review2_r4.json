@@ -1,0 +1,92 @@
+{
+ "reports": {
+  "gt_p": {
+   "dropped_true_per_run": {
+    "compliant/malformed": 0.67,
+    "compliant/no positive evidence": 5.33,
+    "compliant/outside track": 0.33,
+    "compliant/track has a violation": 15.33,
+    "compliant/violation in interval": 15.67,
+    "count/wrong track list": 0.33
+   },
+   "two_sided_agnostic": {
+    "claims": 223.0,
+    "hallucination": 0.0,
+    "completeness_gt": 1.0
+   },
+   "count_value_correct": {
+    "template": 1.0,
+    "two_sided": 1.0
+   },
+   "sentence_issues_per_run": {},
+   "kept_per_run": 523.0
+  },
+  "rfdetr_op_p": {
+   "dropped_true_per_run": {
+    "compliant/outside track": 1.33,
+    "compliant/track has a violation": 10.33,
+    "compliant/violation in interval": 8.67,
+    "count/wrong track list": 3.33,
+    "violation/no such violation": 2.0
+   },
+   "two_sided_agnostic": {
+    "claims": 235.0,
+    "hallucination": 0.2553,
+    "completeness_gt": 0.8654
+   },
+   "count_value_correct": {
+    "template": 0.6204,
+    "two_sided": 0.6204
+   },
+   "sentence_issues_per_run": {},
+   "kept_per_run": 454.0
+  },
+  "gt_p_phi": {
+   "dropped_true_per_run": {
+    "compliant/malformed": 1.0,
+    "compliant/no positive evidence": 3.67,
+    "compliant/outside track": 1.0,
+    "compliant/track has a violation": 9.0,
+    "compliant/violation in interval": 8.0,
+    "violation/no such violation": 0.33
+   },
+   "two_sided_agnostic": {
+    "claims": 223.3333,
+    "hallucination": 0.0,
+    "completeness_gt": 1.0
+   },
+   "count_value_correct": {
+    "template": 1.0,
+    "two_sided": 1.0
+   },
+   "sentence_issues_per_run": {
+    "count number": 0.67,
+    "compliant: one item or negation": 2.0
+   },
+   "kept_per_run": 352.3
+  },
+  "rfdetr_op_p_phi": {
+   "dropped_true_per_run": {
+    "compliant/outside track": 3.33,
+    "compliant/track has a violation": 8.67,
+    "compliant/violation in interval": 15.0,
+    "count/wrong track list": 2.0,
+    "violation/no such violation": 2.33
+   },
+   "two_sided_agnostic": {
+    "claims": 235.6667,
+    "hallucination": 0.2574,
+    "completeness_gt": 0.8654
+   },
+   "count_value_correct": {
+    "template": 0.6204,
+    "two_sided": 0.6185
+   },
+   "sentence_issues_per_run": {
+    "time": 15.33,
+    "count number": 1.33
+   },
+   "kept_per_run": 312.3
+  }
+ }
+}

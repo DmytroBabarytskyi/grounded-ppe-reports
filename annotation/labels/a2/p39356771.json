@@ -1,0 +1,27 @@
+{
+  "clip": "p39356771",
+  "annotator": "a2",
+  "tracks": {
+    "0": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "no", "vest": "no"},
+        "1.0": {"helmet": "no", "vest": "no"},
+        "1.5": {"helmet": "no", "vest": "no"},
+        "2.0": {"helmet": "no", "vest": "no"},
+        "2.5": {"helmet": "no", "vest": "no"},
+        "3.0": {"helmet": "no", "vest": "no"},
+        "3.5": {"helmet": "no", "vest": "no"},
+        "4.0": {"helmet": "no", "vest": "no"},
+        "4.5": {"helmet": "no", "vest": "no"},
+        "5.0": {"helmet": "no", "vest": "no"},
+        "5.5": {"helmet": "no", "vest": "no"},
+        "6.0": {"helmet": "unclear", "vest": "unclear"}
+      },
+      "box_jumps": []
+    }
+  },
+  "same_person": [],
+  "missed_people": [],
+  "notes": "Single track T0. t=0.5-3.0 head wrapped in a light cloth hood, no hard hat; t=3.5-5.5 wide-brim sun hat (not a hard hat); torso is a grey/dark jacket with no hi-vis garment. t=6.0 person is at the right edge of the frame, head not visible, so unclear. Overview sheet p2 draws the T0 box at t=8.0 and t=10.0 (only a shoe/edge of a person at the bottom right), but the task span ends at 6.0, so those frames were not labelled."
+}

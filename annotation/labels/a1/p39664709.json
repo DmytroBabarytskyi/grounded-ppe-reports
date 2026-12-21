@@ -1,0 +1,139 @@
+{
+ "clip": "p39664709",
+ "annotator": "a1",
+ "tracks": {
+  "0": {
+   "is_person": true,
+   "samples": {
+    "0.5": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "1.0": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "1.5": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "2.0": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "2.5": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "3.0": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "3.5": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "4.0": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "4.5": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "5.0": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "5.5": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "6.0": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "6.5": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "7.0": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "7.5": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "8.0": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "8.5": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "9.0": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "9.5": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "10.0": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "10.5": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "11.0": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "11.5": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "12.0": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "12.5": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "13.0": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "13.5": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "14.0": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "14.5": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "15.0": {
+     "helmet": "no",
+     "vest": "no"
+    },
+    "15.5": {
+     "helmet": "no",
+     "vest": "no"
+    }
+   },
+   "box_jumps": []
+  }
+ },
+ "same_person": [],
+ "missed_people": [],
+ "notes": "Single track T0 (man in red T-shirt, green top/scarf over head, blue cap). Head shows a blue cap or green cloth covering in all cells; no hard hat seen. Rear views 13.0-15.5 show cloth covering head, labelled no. Torso is red shirt with green top, no hi-vis garment. Hardest: judging head covered by cloth from behind as no vs unclear."
+}

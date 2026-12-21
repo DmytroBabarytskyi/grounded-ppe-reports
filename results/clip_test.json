@@ -1,0 +1,116 @@
+{
+ "rf_vs_y11s": {
+  "pooled": {
+   "diff_incidents": 12,
+   "recall_diff": 0.1154,
+   "clips_differing": 11,
+   "clips_a_better": 8,
+   "clips_b_better": 3,
+   "perm_p": 0.1846,
+   "boot_ci95": [
+    -0.0118,
+    0.25
+   ]
+  },
+  "no_helmet": {
+   "diff_incidents": 5,
+   "recall_diff": 0.098,
+   "clips_differing": 9,
+   "clips_a_better": 6,
+   "clips_b_better": 3,
+   "perm_p": 0.5039,
+   "boot_ci95": [
+    -0.093,
+    0.2857
+   ]
+  },
+  "no_vest": {
+   "diff_incidents": 7,
+   "recall_diff": 0.1321,
+   "clips_differing": 5,
+   "clips_a_better": 5,
+   "clips_b_better": 0,
+   "perm_p": 0.0625,
+   "boot_ci95": [
+    0.0323,
+    0.2391
+   ]
+  }
+ },
+ "rf_vs_y11m": {
+  "pooled": {
+   "diff_incidents": 7,
+   "recall_diff": 0.0673,
+   "clips_differing": 12,
+   "clips_a_better": 8,
+   "clips_b_better": 4,
+   "perm_p": 0.2539,
+   "boot_ci95": [
+    -0.0306,
+    0.1481
+   ]
+  },
+  "no_helmet": {
+   "diff_incidents": 3,
+   "recall_diff": 0.0588,
+   "clips_differing": 10,
+   "clips_a_better": 7,
+   "clips_b_better": 3,
+   "perm_p": 0.5898,
+   "boot_ci95": [
+    -0.0862,
+    0.1905
+   ]
+  },
+  "no_vest": {
+   "diff_incidents": 4,
+   "recall_diff": 0.0755,
+   "clips_differing": 5,
+   "clips_a_better": 4,
+   "clips_b_better": 1,
+   "perm_p": 0.3125,
+   "boot_ci95": [
+    -0.0233,
+    0.1556
+   ]
+  }
+ },
+ "y11m_vs_y11s": {
+  "pooled": {
+   "diff_incidents": 5,
+   "recall_diff": 0.0481,
+   "clips_differing": 10,
+   "clips_a_better": 5,
+   "clips_b_better": 5,
+   "perm_p": 0.6113,
+   "boot_ci95": [
+    -0.0506,
+    0.1616
+   ]
+  },
+  "no_helmet": {
+   "diff_incidents": 2,
+   "recall_diff": 0.0392,
+   "clips_differing": 7,
+   "clips_a_better": 3,
+   "clips_b_better": 4,
+   "perm_p": 0.8281,
+   "boot_ci95": [
+    -0.1163,
+    0.2
+   ]
+  },
+  "no_vest": {
+   "diff_incidents": 3,
+   "recall_diff": 0.0566,
+   "clips_differing": 4,
+   "clips_a_better": 3,
+   "clips_b_better": 1,
+   "perm_p": 0.5,
+   "boot_ci95": [
+    -0.029,
+    0.1579
+   ]
+  }
+ }
+}

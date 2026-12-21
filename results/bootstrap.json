@@ -1,0 +1,40 @@
+{
+ "gt": {
+  "template": 0.0,
+  "llm": 10.55,
+  "two_sided": 0.0,
+  "two_sided-template": {
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "llm-two_sided": {
+   "diff": 10.55,
+   "ci95": [
+    6.07,
+    14.79
+   ]
+  }
+ },
+ "rfdetr_m_hh+rfdetr_m_vest": {
+  "template": 24.42,
+  "llm": 33.41,
+  "two_sided": 24.5,
+  "two_sided-template": {
+   "diff": 0.08,
+   "ci95": [
+    -0.0,
+    0.26
+   ]
+  },
+  "llm-two_sided": {
+   "diff": 8.9,
+   "ci95": [
+    5.4,
+    13.37
+   ]
+  }
+ }
+}

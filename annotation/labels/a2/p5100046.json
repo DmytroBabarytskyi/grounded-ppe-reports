@@ -1,0 +1,38 @@
+{
+  "clip": "p5100046",
+  "annotator": "a2",
+  "tracks": {
+    "0": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "unclear", "vest": "no"},
+        "1.0": {"helmet": "yes", "vest": "no"},
+        "1.5": {"helmet": "yes", "vest": "no"},
+        "2.0": {"helmet": "yes", "vest": "no"},
+        "2.5": {"helmet": "yes", "vest": "no"},
+        "3.0": {"helmet": "yes", "vest": "no"},
+        "3.5": {"helmet": "yes", "vest": "no"},
+        "4.0": {"helmet": "yes", "vest": "no"},
+        "4.5": {"helmet": "yes", "vest": "no"},
+        "5.0": {"helmet": "yes", "vest": "no"},
+        "5.5": {"helmet": "yes", "vest": "no"},
+        "6.0": {"helmet": "yes", "vest": "no"},
+        "6.5": {"helmet": "yes", "vest": "no"},
+        "7.0": {"helmet": "yes", "vest": "no"},
+        "7.5": {"helmet": "yes", "vest": "no"},
+        "8.0": {"helmet": "yes", "vest": "no"},
+        "8.5": {"helmet": "yes", "vest": "no"},
+        "9.0": {"helmet": "yes", "vest": "no"},
+        "9.5": {"helmet": "yes", "vest": "no"},
+        "10.0": {"helmet": "yes", "vest": "no"},
+        "10.5": {"helmet": "yes", "vest": "no"},
+        "11.0": {"helmet": "yes", "vest": "no"},
+        "11.5": {"helmet": "yes", "vest": "no"}
+      },
+      "box_jumps": []
+    }
+  },
+  "same_person": [],
+  "missed_people": [],
+  "notes": "Single track T0 (one person throughout, 0.5-11.5 s). Hat is held in front of the face at 0.5 s (face occluded, labelled unclear). Hat is put on or adjusted from 1.0 s on. Overalls over a white T-shirt, no hi-vis garment. No missed people on the overview sheets."
+}

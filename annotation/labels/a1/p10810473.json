@@ -1,0 +1,125 @@
+{
+  "clip": "p10810473",
+  "annotator": "a1",
+  "tracks": {
+    "0": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "yes", "vest": "yes"},
+        "1.0": {"helmet": "yes", "vest": "yes"},
+        "1.5": {"helmet": "yes", "vest": "yes"},
+        "2.0": {"helmet": "yes", "vest": "yes"},
+        "2.5": {"helmet": "yes", "vest": "yes"}
+      },
+      "box_jumps": []
+    },
+    "1": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "unclear", "vest": "yes"},
+        "1.0": {"helmet": "unclear", "vest": "yes"}
+      },
+      "box_jumps": []
+    },
+    "2": {
+      "is_person": true,
+      "samples": {
+        "1.0": {"helmet": "yes", "vest": "yes"},
+        "1.5": {"helmet": "yes", "vest": "yes"},
+        "2.0": {"helmet": "yes", "vest": "yes"}
+      },
+      "box_jumps": []
+    },
+    "3": {
+      "is_person": true,
+      "samples": {
+        "1.0": {"helmet": "unclear", "vest": "unclear"},
+        "1.5": {"helmet": "yes", "vest": "yes"},
+        "2.0": {"helmet": "yes", "vest": "yes"},
+        "2.5": {"helmet": "yes", "vest": "yes"},
+        "3.0": {"helmet": "yes", "vest": "yes"},
+        "3.5": {"helmet": "yes", "vest": "yes"},
+        "4.0": {"helmet": "yes", "vest": "yes"},
+        "4.5": {"helmet": "yes", "vest": "yes"}
+      },
+      "box_jumps": []
+    },
+    "4": {
+      "is_person": true,
+      "samples": {
+        "1.0": {"helmet": "yes", "vest": "yes"},
+        "1.5": {"helmet": "yes", "vest": "yes"},
+        "2.0": {"helmet": "yes", "vest": "yes"},
+        "2.5": {"helmet": "yes", "vest": "yes"}
+      },
+      "box_jumps": []
+    },
+    "5": {
+      "is_person": true,
+      "samples": {
+        "1.5": {"helmet": "yes", "vest": "no"},
+        "2.0": {"helmet": "yes", "vest": "no"}
+      },
+      "box_jumps": []
+    },
+    "7": {
+      "is_person": true,
+      "samples": {
+        "2.0": {"helmet": "yes", "vest": "yes"},
+        "2.5": {"helmet": "yes", "vest": "yes"},
+        "3.0": {"helmet": "yes", "vest": "yes"},
+        "3.5": {"helmet": "yes", "vest": "yes"},
+        "4.0": {"helmet": "yes", "vest": "yes"},
+        "4.5": {"helmet": "yes", "vest": "yes"}
+      },
+      "box_jumps": []
+    },
+    "9": {
+      "is_person": true,
+      "samples": {
+        "2.5": {"helmet": "yes", "vest": "yes"},
+        "3.0": {"helmet": "yes", "vest": "yes"},
+        "3.5": {"helmet": "yes", "vest": "yes"},
+        "4.0": {"helmet": "yes", "vest": "yes"},
+        "4.5": {"helmet": "unclear", "vest": "yes"}
+      },
+      "box_jumps": []
+    },
+    "10": {
+      "is_person": true,
+      "samples": {
+        "2.5": {"helmet": "yes", "vest": "yes"},
+        "3.0": {"helmet": "yes", "vest": "yes"},
+        "3.5": {"helmet": "yes", "vest": "yes"},
+        "4.0": {"helmet": "yes", "vest": "yes"},
+        "4.5": {"helmet": "yes", "vest": "yes"}
+      },
+      "box_jumps": []
+    },
+    "11": {
+      "is_person": true,
+      "samples": {
+        "3.0": {"helmet": "yes", "vest": "yes"},
+        "3.5": {"helmet": "yes", "vest": "yes"},
+        "4.0": {"helmet": "yes", "vest": "yes"},
+        "4.5": {"helmet": "yes", "vest": "yes"}
+      },
+      "box_jumps": []
+    },
+    "12": {
+      "is_person": true,
+      "samples": {
+        "3.5": {"helmet": "yes", "vest": "yes"},
+        "4.0": {"helmet": "yes", "vest": "yes"},
+        "4.5": {"helmet": "yes", "vest": "yes"}
+      },
+      "box_jumps": []
+    }
+  },
+  "same_person": [[2, 10]],
+  "missed_people": [
+    {"t": 0.0, "where": "left of T0, behind scaffold, lower-middle of frame", "helmet": "yes"},
+    {"t": 2.0, "where": "centre-left, bent over behind scaffold, left of T4", "helmet": "unclear"}
+  ],
+  "notes": "Hardest: T1 is very blurred and a red hat in the head panel is hard to read, so helmet is unclear. T3 at 1.0 is cut off at the crop edge. Same-person merge [2,10] is by matching yellow hat, green shirt and glasses, with spans touching at 2.0 and 2.5. T0 and T11 look similar but are not merged (in doubt). Overview at t=4.0 shows a track T13 with a box that is not in task.json, so it is not labelled. T5 vest is no: dark long-sleeve top, no hi-vis visible."
+}

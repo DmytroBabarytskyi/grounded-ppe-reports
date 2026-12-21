@@ -1,0 +1,147 @@
+{
+ "detections": [
+  "rfdetr_m_hh",
+  "rfdetr_m_vest"
+ ],
+ "tau": 0.4,
+ "gap_s": 1.0,
+ "video_hours": 0.1291,
+ "results": {
+  "no_helmet": {
+   "0": {
+    "incidents": 51,
+    "recall": 0.9216,
+    "pred_events": 6346,
+    "precision": 0.9636,
+    "f1": 0.9421,
+    "false_alarms": 231,
+    "fa_per_hour": 1789.1,
+    "neutral": 658,
+    "median_latency_s": 0.0
+   },
+   "0.5": {
+    "incidents": 51,
+    "recall": 0.7451,
+    "pred_events": 72,
+    "precision": 0.9583,
+    "f1": 0.8384,
+    "false_alarms": 3,
+    "fa_per_hour": 23.2,
+    "neutral": 13,
+    "median_latency_s": 0.19
+   },
+   "1": {
+    "incidents": 51,
+    "recall": 0.5882,
+    "pred_events": 42,
+    "precision": 0.9762,
+    "f1": 0.7341,
+    "false_alarms": 1,
+    "fa_per_hour": 7.7,
+    "neutral": 6,
+    "median_latency_s": 0.58
+   },
+   "2": {
+    "incidents": 51,
+    "recall": 0.3922,
+    "pred_events": 24,
+    "precision": 1.0,
+    "f1": 0.5634,
+    "false_alarms": 0,
+    "fa_per_hour": 0.0,
+    "neutral": 0,
+    "median_latency_s": 1.54
+   },
+   "3": {
+    "incidents": 51,
+    "recall": 0.3333,
+    "pred_events": 18,
+    "precision": 1.0,
+    "f1": 0.5,
+    "false_alarms": 0,
+    "fa_per_hour": 0.0,
+    "neutral": 0,
+    "median_latency_s": 2.54
+   },
+   "5": {
+    "incidents": 51,
+    "recall": 0.1961,
+    "pred_events": 10,
+    "precision": 1.0,
+    "f1": 0.3279,
+    "false_alarms": 0,
+    "fa_per_hour": 0.0,
+    "neutral": 0,
+    "median_latency_s": 4.54
+   }
+  },
+  "no_vest": {
+   "0": {
+    "incidents": 53,
+    "recall": 0.8302,
+    "pred_events": 10964,
+    "precision": 0.7665,
+    "f1": 0.7971,
+    "false_alarms": 2560,
+    "fa_per_hour": 19827.2,
+    "neutral": 1273,
+    "median_latency_s": 0.0
+   },
+   "0.5": {
+    "incidents": 53,
+    "recall": 0.6981,
+    "pred_events": 99,
+    "precision": 0.6061,
+    "f1": 0.6488,
+    "false_alarms": 39,
+    "fa_per_hour": 302.1,
+    "neutral": 10,
+    "median_latency_s": 0.04
+   },
+   "1": {
+    "incidents": 53,
+    "recall": 0.6604,
+    "pred_events": 75,
+    "precision": 0.72,
+    "f1": 0.6889,
+    "false_alarms": 21,
+    "fa_per_hour": 162.6,
+    "neutral": 4,
+    "median_latency_s": 0.54
+   },
+   "2": {
+    "incidents": 53,
+    "recall": 0.566,
+    "pred_events": 48,
+    "precision": 0.8125,
+    "f1": 0.6672,
+    "false_alarms": 9,
+    "fa_per_hour": 69.7,
+    "neutral": 1,
+    "median_latency_s": 1.54
+   },
+   "3": {
+    "incidents": 53,
+    "recall": 0.5094,
+    "pred_events": 33,
+    "precision": 0.8485,
+    "f1": 0.6366,
+    "false_alarms": 5,
+    "fa_per_hour": 38.7,
+    "neutral": 0,
+    "median_latency_s": 2.53
+   },
+   "5": {
+    "incidents": 53,
+    "recall": 0.3774,
+    "pred_events": 23,
+    "precision": 0.8696,
+    "f1": 0.5263,
+    "false_alarms": 3,
+    "fa_per_hour": 23.2,
+    "neutral": 0,
+    "median_latency_s": 4.53
+   }
+  }
+ }
+}

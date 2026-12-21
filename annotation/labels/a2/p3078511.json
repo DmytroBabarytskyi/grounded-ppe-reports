@@ -1,0 +1,46 @@
+{
+  "clip": "p3078511",
+  "annotator": "a2",
+  "tracks": {
+    "0": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "no", "vest": "no"},
+        "1.0": {"helmet": "no", "vest": "no"},
+        "1.5": {"helmet": "no", "vest": "no"},
+        "2.0": {"helmet": "no", "vest": "no"},
+        "2.5": {"helmet": "no", "vest": "no"},
+        "3.0": {"helmet": "no", "vest": "no"},
+        "3.5": {"helmet": "no", "vest": "no"},
+        "4.0": {"helmet": "no", "vest": "no"},
+        "4.5": {"helmet": "no", "vest": "no"},
+        "5.0": {"helmet": "no", "vest": "no"},
+        "5.5": {"helmet": "no", "vest": "no"},
+        "6.0": {"helmet": "no", "vest": "no"},
+        "6.5": {"helmet": "no", "vest": "no"},
+        "7.0": {"helmet": "no", "vest": "no"},
+        "7.5": {"helmet": "no", "vest": "no"},
+        "8.0": {"helmet": "no", "vest": "no"},
+        "8.5": {"helmet": "no", "vest": "no"},
+        "9.0": {"helmet": "no", "vest": "no"},
+        "9.5": {"helmet": "no", "vest": "no"},
+        "10.0": {"helmet": "no", "vest": "no"},
+        "10.5": {"helmet": "no", "vest": "no"},
+        "11.0": {"helmet": "no", "vest": "no"},
+        "11.5": {"helmet": "no", "vest": "no"},
+        "12.0": {"helmet": "no", "vest": "no"},
+        "12.5": {"helmet": "no", "vest": "no"},
+        "13.0": {"helmet": "no", "vest": "no"},
+        "13.5": {"helmet": "no", "vest": "no"},
+        "14.0": {"helmet": "no", "vest": "no"},
+        "14.5": {"helmet": "no", "vest": "no"},
+        "15.0": {"helmet": "no", "vest": "no"},
+        "15.5": {"helmet": "no", "vest": "no"}
+      },
+      "box_jumps": []
+    }
+  },
+  "same_person": [],
+  "missed_people": [],
+  "notes": "Single track (T0), one worker on scaffold in a red T-shirt with white sleeve stripes. Head is bare with hair tied back in a braid or ponytail in every cell; no hard hat seen. Red shirt is not hi-vis (no yellow/orange, no reflective stripes), so vest is no. Head partly hidden by the scaffold pole around t=4.0 and turned away at t=5.5 and t=15.5, but hair is still visible, so helmet is no. No other people in the overview frames at t=0-14 s."
+}

@@ -1,0 +1,96 @@
+{
+ "clip": "p12098511",
+ "persons": [
+  {
+   "person": 1,
+   "tracks": [
+    0
+   ],
+   "span": [
+    0.5,
+    15.0
+   ]
+  },
+  {
+   "person": 2,
+   "tracks": [
+    1
+   ],
+   "span": [
+    0.5,
+    15.0
+   ]
+  },
+  {
+   "person": 3,
+   "tracks": [
+    2
+   ],
+   "span": [
+    0.5,
+    15.0
+   ]
+  },
+  {
+   "person": 4,
+   "tracks": [
+    3
+   ],
+   "span": [
+    0.5,
+    15.0
+   ]
+  },
+  {
+   "person": 5,
+   "tracks": [
+    4
+   ],
+   "span": [
+    0.5,
+    15.0
+   ]
+  },
+  {
+   "person": 6,
+   "tracks": [
+    5
+   ],
+   "span": [
+    0.5,
+    3.0
+   ]
+  }
+ ],
+ "events": [],
+ "ignore": [
+  {
+   "person": 6,
+   "attr": "helmet",
+   "t0": 0.5,
+   "t1": 3.0
+  },
+  {
+   "person": 6,
+   "attr": "vest",
+   "t0": 0.5,
+   "t1": 3.0
+  }
+ ],
+ "missed_people": {
+  "a1": [
+   {
+    "t": 0.0,
+    "where": "far left background, behind rebar scaffold",
+    "helmet": "unclear"
+   },
+   {
+    "t": 4.0,
+    "where": "far left background, lower left near scaffold",
+    "helmet": "unclear"
+   }
+  ],
+  "a2": []
+ },
+ "open_conflicts": 0
+}

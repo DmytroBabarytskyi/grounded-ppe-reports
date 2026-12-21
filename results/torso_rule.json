@@ -1,0 +1,461 @@
+{
+ "False": {
+  "benchmark": {
+   "RF-DETR-M": {
+    "recall": 0.7925,
+    "precision": 0.6818,
+    "fa_per_hour": 162.6,
+    "false_alarms": 21
+   },
+   "YOLO11s": {
+    "recall": 0.717,
+    "precision": 0.5789,
+    "fa_per_hour": 247.8,
+    "false_alarms": 32
+   }
+  },
+  "footage": {
+   "alarms": 50,
+   "hours": 0.15662307175925924,
+   "list": [
+    {
+     "clip": "p10294764",
+     "track": "1",
+     "alarm_t": 1.1
+    },
+    {
+     "clip": "p10294766",
+     "track": "6",
+     "alarm_t": 11.41
+    },
+    {
+     "clip": "p10294766",
+     "track": "7",
+     "alarm_t": 9.61
+    },
+    {
+     "clip": "p10294766",
+     "track": "7",
+     "alarm_t": 13.11
+    },
+    {
+     "clip": "p13422071",
+     "track": "1",
+     "alarm_t": 3.2
+    },
+    {
+     "clip": "p19497509",
+     "track": "2",
+     "alarm_t": 9.88
+    },
+    {
+     "clip": "p19559835",
+     "track": "0",
+     "alarm_t": 1.08
+    },
+    {
+     "clip": "p32244800",
+     "track": "1",
+     "alarm_t": 15.3
+    },
+    {
+     "clip": "p36601739",
+     "track": "1",
+     "alarm_t": 6.51
+    },
+    {
+     "clip": "p38854078",
+     "track": "0",
+     "alarm_t": 6.12
+    },
+    {
+     "clip": "p38854078",
+     "track": "0",
+     "alarm_t": 8.68
+    },
+    {
+     "clip": "p38854078",
+     "track": "1",
+     "alarm_t": 7.64
+    },
+    {
+     "clip": "p38854078",
+     "track": "1",
+     "alarm_t": 13.72
+    },
+    {
+     "clip": "p38854078",
+     "track": "2",
+     "alarm_t": 11.08
+    },
+    {
+     "clip": "p38885282",
+     "track": "1",
+     "alarm_t": 16.92
+    },
+    {
+     "clip": "p38885282",
+     "track": "1",
+     "alarm_t": 26.04
+    },
+    {
+     "clip": "p3977979",
+     "track": "0",
+     "alarm_t": 4.13
+    },
+    {
+     "clip": "p40615931",
+     "track": "0",
+     "alarm_t": 1.1
+    },
+    {
+     "clip": "p40615931",
+     "track": "2",
+     "alarm_t": 1.1
+    },
+    {
+     "clip": "p40615931",
+     "track": "2",
+     "alarm_t": 13.3
+    },
+    {
+     "clip": "p40615931",
+     "track": "3",
+     "alarm_t": 7.4
+    },
+    {
+     "clip": "p40615931",
+     "track": "5",
+     "alarm_t": 3.3
+    },
+    {
+     "clip": "p40615931",
+     "track": "6",
+     "alarm_t": 6.7
+    },
+    {
+     "clip": "p40615931",
+     "track": "7",
+     "alarm_t": 7.3
+    },
+    {
+     "clip": "p5434222",
+     "track": "0",
+     "alarm_t": 2.84
+    },
+    {
+     "clip": "p5434222",
+     "track": "1",
+     "alarm_t": 2.0
+    },
+    {
+     "clip": "p5434222",
+     "track": "1",
+     "alarm_t": 17.85
+    },
+    {
+     "clip": "p5434222",
+     "track": "1",
+     "alarm_t": 21.52
+    },
+    {
+     "clip": "p5434222",
+     "track": "2",
+     "alarm_t": 10.09
+    },
+    {
+     "clip": "p5434222",
+     "track": "5",
+     "alarm_t": 31.45
+    },
+    {
+     "clip": "p5434222",
+     "track": "10",
+     "alarm_t": 44.71
+    },
+    {
+     "clip": "p7163098",
+     "track": "2",
+     "alarm_t": 5.08
+    },
+    {
+     "clip": "p7163098",
+     "track": "2",
+     "alarm_t": 9.25
+    },
+    {
+     "clip": "p7163098",
+     "track": "2",
+     "alarm_t": 12.25
+    },
+    {
+     "clip": "p7163098",
+     "track": "2",
+     "alarm_t": 16.0
+    },
+    {
+     "clip": "p7163098",
+     "track": "2",
+     "alarm_t": 22.08
+    },
+    {
+     "clip": "p7163098",
+     "track": "2",
+     "alarm_t": 38.42
+    },
+    {
+     "clip": "p7163098",
+     "track": "3",
+     "alarm_t": 1.08
+    },
+    {
+     "clip": "p7163098",
+     "track": "3",
+     "alarm_t": 14.25
+    },
+    {
+     "clip": "p7163098",
+     "track": "4",
+     "alarm_t": 1.08
+    },
+    {
+     "clip": "p7163098",
+     "track": "4",
+     "alarm_t": 6.25
+    },
+    {
+     "clip": "p7163098",
+     "track": "4",
+     "alarm_t": 21.0
+    },
+    {
+     "clip": "p7163098",
+     "track": "5",
+     "alarm_t": 34.92
+    },
+    {
+     "clip": "p7163098",
+     "track": "5",
+     "alarm_t": 38.83
+    },
+    {
+     "clip": "p7163098",
+     "track": "6",
+     "alarm_t": 30.75
+    },
+    {
+     "clip": "p7163098",
+     "track": "7",
+     "alarm_t": 34.17
+    },
+    {
+     "clip": "p8486730",
+     "track": "0",
+     "alarm_t": 8.1
+    },
+    {
+     "clip": "p8487127",
+     "track": "0",
+     "alarm_t": 1.1
+    },
+    {
+     "clip": "p8487127",
+     "track": "1",
+     "alarm_t": 1.1
+    },
+    {
+     "clip": "p8487127",
+     "track": "2",
+     "alarm_t": 9.5
+    }
+   ]
+  }
+ },
+ "True": {
+  "benchmark": {
+   "RF-DETR-M": {
+    "recall": 0.7547,
+    "precision": 0.7188,
+    "fa_per_hour": 139.4,
+    "false_alarms": 18
+   },
+   "YOLO11s": {
+    "recall": 0.6604,
+    "precision": 0.6143,
+    "fa_per_hour": 209.1,
+    "false_alarms": 27
+   }
+  },
+  "footage": {
+   "alarms": 33,
+   "hours": 0.15662307175925924,
+   "list": [
+    {
+     "clip": "p10294764",
+     "track": "1",
+     "alarm_t": 1.1
+    },
+    {
+     "clip": "p10294766",
+     "track": "7",
+     "alarm_t": 9.61
+    },
+    {
+     "clip": "p10294766",
+     "track": "7",
+     "alarm_t": 13.11
+    },
+    {
+     "clip": "p19497509",
+     "track": "2",
+     "alarm_t": 10.28
+    },
+    {
+     "clip": "p19559835",
+     "track": "0",
+     "alarm_t": 1.08
+    },
+    {
+     "clip": "p36601739",
+     "track": "1",
+     "alarm_t": 6.51
+    },
+    {
+     "clip": "p38854078",
+     "track": "0",
+     "alarm_t": 9.08
+    },
+    {
+     "clip": "p38854078",
+     "track": "1",
+     "alarm_t": 13.72
+    },
+    {
+     "clip": "p38885282",
+     "track": "1",
+     "alarm_t": 22.84
+    },
+    {
+     "clip": "p3977979",
+     "track": "0",
+     "alarm_t": 4.13
+    },
+    {
+     "clip": "p40615931",
+     "track": "3",
+     "alarm_t": 7.4
+    },
+    {
+     "clip": "p40615931",
+     "track": "5",
+     "alarm_t": 3.3
+    },
+    {
+     "clip": "p40615931",
+     "track": "6",
+     "alarm_t": 6.7
+    },
+    {
+     "clip": "p5434222",
+     "track": "1",
+     "alarm_t": 3.17
+    },
+    {
+     "clip": "p5434222",
+     "track": "5",
+     "alarm_t": 31.45
+    },
+    {
+     "clip": "p5434222",
+     "track": "10",
+     "alarm_t": 44.71
+    },
+    {
+     "clip": "p7163098",
+     "track": "2",
+     "alarm_t": 5.08
+    },
+    {
+     "clip": "p7163098",
+     "track": "2",
+     "alarm_t": 9.25
+    },
+    {
+     "clip": "p7163098",
+     "track": "2",
+     "alarm_t": 12.25
+    },
+    {
+     "clip": "p7163098",
+     "track": "2",
+     "alarm_t": 16.0
+    },
+    {
+     "clip": "p7163098",
+     "track": "2",
+     "alarm_t": 22.08
+    },
+    {
+     "clip": "p7163098",
+     "track": "2",
+     "alarm_t": 38.42
+    },
+    {
+     "clip": "p7163098",
+     "track": "3",
+     "alarm_t": 17.92
+    },
+    {
+     "clip": "p7163098",
+     "track": "3",
+     "alarm_t": 24.08
+    },
+    {
+     "clip": "p7163098",
+     "track": "4",
+     "alarm_t": 1.08
+    },
+    {
+     "clip": "p7163098",
+     "track": "4",
+     "alarm_t": 6.25
+    },
+    {
+     "clip": "p7163098",
+     "track": "4",
+     "alarm_t": 21.0
+    },
+    {
+     "clip": "p7163098",
+     "track": "5",
+     "alarm_t": 34.92
+    },
+    {
+     "clip": "p7163098",
+     "track": "5",
+     "alarm_t": 38.83
+    },
+    {
+     "clip": "p7163098",
+     "track": "7",
+     "alarm_t": 34.17
+    },
+    {
+     "clip": "p8487127",
+     "track": "1",
+     "alarm_t": 1.1
+    },
+    {
+     "clip": "p8487127",
+     "track": "1",
+     "alarm_t": 10.3
+    },
+    {
+     "clip": "p8487127",
+     "track": "2",
+     "alarm_t": 9.5
+    }
+   ]
+  }
+ }
+}

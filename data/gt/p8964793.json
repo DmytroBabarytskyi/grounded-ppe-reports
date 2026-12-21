@@ -1,0 +1,39 @@
+{
+ "clip": "p8964793",
+ "persons": [
+  {
+   "person": 1,
+   "tracks": [
+    0
+   ],
+   "span": [
+    0.5,
+    13.5
+   ]
+  },
+  {
+   "person": 2,
+   "tracks": [
+    1
+   ],
+   "span": [
+    0.5,
+    13.5
+   ]
+  }
+ ],
+ "events": [
+  {
+   "person": 2,
+   "type": "no_vest",
+   "t0": 0.5,
+   "t1": 13.5
+  }
+ ],
+ "ignore": [],
+ "missed_people": {
+  "a1": [],
+  "a2": []
+ },
+ "open_conflicts": 0
+}

@@ -1,0 +1,185 @@
+{
+ "clip": "p35308546",
+ "persons": [
+  {
+   "person": 1,
+   "tracks": [
+    0
+   ],
+   "span": [
+    0.5,
+    7.5
+   ]
+  },
+  {
+   "person": 2,
+   "tracks": [
+    1
+   ],
+   "span": [
+    0.5,
+    2.0
+   ]
+  },
+  {
+   "person": 3,
+   "tracks": [
+    2
+   ],
+   "span": [
+    0.5,
+    2.0
+   ]
+  },
+  {
+   "person": 4,
+   "tracks": [
+    5
+   ],
+   "span": [
+    1.0,
+    2.5
+   ]
+  },
+  {
+   "person": 5,
+   "tracks": [
+    6
+   ],
+   "span": [
+    2.5,
+    3.5
+   ]
+  },
+  {
+   "person": 6,
+   "tracks": [
+    7
+   ],
+   "span": [
+    2.5,
+    3.5
+   ]
+  },
+  {
+   "person": 7,
+   "tracks": [
+    8
+   ],
+   "span": [
+    4.0,
+    5.0
+   ]
+  }
+ ],
+ "events": [
+  {
+   "person": 1,
+   "type": "no_helmet",
+   "t0": 0.5,
+   "t1": 7.5
+  },
+  {
+   "person": 1,
+   "type": "no_vest",
+   "t0": 0.5,
+   "t1": 7.5
+  },
+  {
+   "person": 3,
+   "type": "no_vest",
+   "t0": 0.5,
+   "t1": 2.0
+  },
+  {
+   "person": 4,
+   "type": "no_helmet",
+   "t0": 1.0,
+   "t1": 2.5
+  },
+  {
+   "person": 4,
+   "type": "no_vest",
+   "t0": 1.0,
+   "t1": 2.5
+  },
+  {
+   "person": 5,
+   "type": "no_vest",
+   "t0": 2.5,
+   "t1": 3.5
+  },
+  {
+   "person": 6,
+   "type": "no_vest",
+   "t0": 2.5,
+   "t1": 3.5
+  },
+  {
+   "person": 7,
+   "type": "no_vest",
+   "t0": 4.0,
+   "t1": 5.0
+  }
+ ],
+ "ignore": [
+  {
+   "person": 2,
+   "attr": "helmet",
+   "t0": 1.5,
+   "t1": 2.0
+  },
+  {
+   "person": 2,
+   "attr": "vest",
+   "t0": 0.5,
+   "t1": 2.0
+  },
+  {
+   "person": 3,
+   "attr": "helmet",
+   "t0": 0.5,
+   "t1": 2.0
+  },
+  {
+   "person": 5,
+   "attr": "helmet",
+   "t0": 2.5,
+   "t1": 3.5
+  },
+  {
+   "person": 6,
+   "attr": "helmet",
+   "t0": 2.5,
+   "t1": 3.5
+  },
+  {
+   "person": 7,
+   "attr": "helmet",
+   "t0": 4.0,
+   "t1": 5.0
+  }
+ ],
+ "missed_people": {
+  "a1": [
+   {
+    "t": 0.0,
+    "where": "top centre, standing behind fence, left of T1 box",
+    "helmet": "unclear"
+   },
+   {
+    "t": 2.0,
+    "where": "top right edge, on motorbike, partly cut off",
+    "helmet": "unclear"
+   }
+  ],
+  "a2": [
+   {
+    "t": 0.0,
+    "where": "top centre, beside T1 near fence, untagged man in striped shirt",
+    "helmet": "unclear"
+   }
+  ]
+ },
+ "open_conflicts": 0
+}

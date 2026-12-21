@@ -1,0 +1,58 @@
+{
+ "source": "yolo11s",
+ "tol_s": 0.6,
+ "methods": {
+  "template": {
+   "claims": 628,
+   "true": 430,
+   "false": 184,
+   "neutral": 14,
+   "precision": 0.7003,
+   "hallucination": 0.2997,
+   "log_support": 1.0,
+   "completeness_gt": 0.5481,
+   "completeness_log": 1.0,
+   "by_kind": {
+    "count": {
+     "true": 130,
+     "false": 86,
+     "neutral": 0
+    },
+    "compliant": {
+     "true": 130,
+     "false": 40,
+     "neutral": 0
+    },
+    "violation": {
+     "true": 170,
+     "false": 58,
+     "neutral": 14
+    }
+   }
+  },
+  "template_agnostic": {
+   "claims": 229,
+   "true": 163,
+   "false": 66,
+   "neutral": 0,
+   "precision": 0.7118,
+   "hallucination": 0.2882,
+   "log_support": null,
+   "completeness_gt": 0.375,
+   "completeness_log": null,
+   "by_kind": {
+    "count": {
+     "true": 66,
+     "false": 42,
+     "neutral": 0
+    },
+    "violation": {
+     "true": 97,
+     "false": 24,
+     "neutral": 0
+    }
+   }
+  }
+ },
+ "verifier_reasons": {}
+}

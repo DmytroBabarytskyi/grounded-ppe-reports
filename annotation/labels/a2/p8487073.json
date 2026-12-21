@@ -1,0 +1,71 @@
+{
+  "clip": "p8487073",
+  "annotator": "a2",
+  "tracks": {
+    "0": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "unclear", "vest": "unclear"},
+        "1.0": {"helmet": "unclear", "vest": "unclear"},
+        "1.5": {"helmet": "unclear", "vest": "unclear"},
+        "2.0": {"helmet": "unclear", "vest": "unclear"},
+        "2.5": {"helmet": "unclear", "vest": "unclear"},
+        "3.0": {"helmet": "yes", "vest": "yes"},
+        "3.5": {"helmet": "yes", "vest": "yes"},
+        "4.0": {"helmet": "yes", "vest": "yes"},
+        "4.5": {"helmet": "yes", "vest": "unclear"},
+        "5.0": {"helmet": "yes", "vest": "unclear"},
+        "5.5": {"helmet": "unclear", "vest": "unclear"},
+        "6.0": {"helmet": "unclear", "vest": "unclear"},
+        "6.5": {"helmet": "unclear", "vest": "unclear"},
+        "7.0": {"helmet": "unclear", "vest": "unclear"},
+        "7.5": {"helmet": "unclear", "vest": "unclear"},
+        "8.0": {"helmet": "unclear", "vest": "unclear"},
+        "8.5": {"helmet": "unclear", "vest": "unclear"},
+        "9.0": {"helmet": "unclear", "vest": "unclear"},
+        "9.5": {"helmet": "unclear", "vest": "unclear"},
+        "10.0": {"helmet": "yes", "vest": "unclear"},
+        "10.5": {"helmet": "yes", "vest": "yes"},
+        "11.0": {"helmet": "yes", "vest": "yes"},
+        "11.5": {"helmet": "yes", "vest": "yes"}
+      },
+      "box_jumps": ["7.0", "7.5", "8.0", "8.5", "9.0", "9.5"]
+    },
+    "1": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "yes", "vest": "yes"},
+        "1.0": {"helmet": "yes", "vest": "yes"},
+        "1.5": {"helmet": "yes", "vest": "yes"},
+        "2.0": {"helmet": "yes", "vest": "yes"},
+        "2.5": {"helmet": "yes", "vest": "yes"},
+        "3.0": {"helmet": "yes", "vest": "yes"},
+        "3.5": {"helmet": "yes", "vest": "yes"},
+        "4.0": {"helmet": "yes", "vest": "yes"},
+        "4.5": {"helmet": "yes", "vest": "yes"},
+        "5.0": {"helmet": "yes", "vest": "yes"},
+        "5.5": {"helmet": "yes", "vest": "yes"},
+        "6.0": {"helmet": "yes", "vest": "yes"},
+        "6.5": {"helmet": "yes", "vest": "yes"},
+        "7.0": {"helmet": "unclear", "vest": "yes"}
+      },
+      "box_jumps": []
+    },
+    "2": {
+      "is_person": true,
+      "samples": {
+        "10.0": {"helmet": "yes", "vest": "unclear"},
+        "10.5": {"helmet": "unclear", "vest": "unclear"},
+        "11.0": {"helmet": "unclear", "vest": "yes"},
+        "11.5": {"helmet": "yes", "vest": "yes"}
+      },
+      "box_jumps": []
+    }
+  },
+  "same_person": [[1, 2]],
+  "missed_people": [
+    {"t": 6.0, "where": "bottom left edge, red vest, head out of frame", "helmet": "unclear"},
+    {"t": 8.0, "where": "bottom left, behind T0, hi-vis stripes", "helmet": "unclear"}
+  ],
+  "notes": "T0 is a mixed track: 0.5-2.5 and 5.5-6.5 show mostly a red-vest man in front and the yellow-helmet woman at the frame edge; 3.0-5.0 and 10.0-11.5 show the yellow-helmet woman (same as T1 and T2); 7.0-9.5 show a different woman in a white helmet and orange vest (labelled unclear, listed as box_jumps). T0 overlaps T1 and T2 in time, so it is not merged. T1 and T2 look like the same woman (yellow helmet, glasses, yellow vest with grey stripes) with non-overlapping spans. T2 cells are mostly hidden by a hand/arm in front."
+}

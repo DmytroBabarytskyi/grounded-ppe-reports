@@ -1,0 +1,75 @@
+{
+ "params": {
+  "tau": 0.3,
+  "smooth_s": 2.0,
+  "n_s": 1
+ },
+ "fragmentation": {
+  "persons": 131,
+  "with_several_tracks": 13,
+  "tracks": 151
+ },
+ "alarms": {
+  "no_helmet": {
+   "incidents_hit": 38,
+   "true_alarms": 45,
+   "incidents_with_several_tracks": 0,
+   "dup_same_track": 7
+  },
+  "no_vest": {
+   "incidents_hit": 42,
+   "true_alarms": 46,
+   "incidents_with_several_tracks": 1,
+   "dup_other_track": 1,
+   "dup_same_track": 3
+  }
+ },
+ "cooldown": {
+  "10.0": {
+   "no_helmet": {
+    "suppressed": 6,
+    "incidents_hit": 37,
+    "true_alarms": 41,
+    "incidents_with_several_tracks": 0,
+    "dup_same_track": 4
+   },
+   "no_vest": {
+    "suppressed": 6,
+    "incidents_hit": 42,
+    "true_alarms": 43,
+    "incidents_with_several_tracks": 1,
+    "dup_other_track": 1
+   }
+  },
+  "30.0": {
+   "no_helmet": {
+    "suppressed": 11,
+    "incidents_hit": 37,
+    "true_alarms": 37,
+    "incidents_with_several_tracks": 0
+   },
+   "no_vest": {
+    "suppressed": 7,
+    "incidents_hit": 42,
+    "true_alarms": 43,
+    "incidents_with_several_tracks": 1,
+    "dup_other_track": 1
+   }
+  },
+  "60.0": {
+   "no_helmet": {
+    "suppressed": 11,
+    "incidents_hit": 37,
+    "true_alarms": 37,
+    "incidents_with_several_tracks": 0
+   },
+   "no_vest": {
+    "suppressed": 7,
+    "incidents_hit": 42,
+    "true_alarms": 43,
+    "incidents_with_several_tracks": 1,
+    "dup_other_track": 1
+   }
+  }
+ }
+}

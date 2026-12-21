@@ -1,0 +1,317 @@
+{
+  "clip": "p39664848",
+  "annotator": "a1",
+  "tracks": {
+    "0": {
+      "is_person": true,
+      "samples": {
+        "0.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "1.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "1.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "2.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "2.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "3.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "3.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "4.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "4.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "5.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "5.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "6.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "6.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "7.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "7.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "8.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "8.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "9.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "9.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "10.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "10.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "11.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "11.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "12.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "12.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "13.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "13.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "14.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "14.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "15.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "15.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "16.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "16.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "17.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "17.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "18.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "18.5": {
+          "helmet": "no",
+          "vest": "no"
+        }
+      },
+      "box_jumps": []
+    },
+    "1": {
+      "is_person": true,
+      "samples": {
+        "0.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "1.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "1.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "2.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "2.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "3.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "3.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "4.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "4.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "5.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "5.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "6.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "6.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "7.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "7.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "8.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "8.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "9.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "9.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "10.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "10.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "11.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "11.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "12.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "12.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "13.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "13.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "14.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "14.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "15.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "15.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "16.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "16.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "17.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "17.5": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "18.0": {
+          "helmet": "no",
+          "vest": "no"
+        },
+        "18.5": {
+          "helmet": "no",
+          "vest": "no"
+        }
+      },
+      "box_jumps": []
+    }
+  },
+  "same_person": [],
+  "missed_people": [],
+  "notes": "Both tracks are continuous and overlap in time (0.5-18.5 s), so no merge. T0: cream wide-brim sun/bucket hat, not a rigid hard hat -> helmet no; grey/dark long-sleeve shirt, no hi-vis -> vest no. T1: green scarf wrapped over the head with a blue-brim cap, not a hard hat -> helmet no; red long-sleeve shirt, no hi-vis -> vest no. Head and torso visible in all cells; no cut-off, occlusion or box jumps. Overview sheets show only T0 and T1."
+}

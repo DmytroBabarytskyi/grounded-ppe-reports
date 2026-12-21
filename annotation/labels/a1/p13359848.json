@@ -1,0 +1,34 @@
+{
+  "clip": "p13359848",
+  "annotator": "a1",
+  "tracks": {
+    "0": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "no", "vest": "no"},
+        "1.0": {"helmet": "no", "vest": "no"},
+        "1.5": {"helmet": "no", "vest": "no"},
+        "2.0": {"helmet": "no", "vest": "no"},
+        "2.5": {"helmet": "no", "vest": "no"},
+        "3.0": {"helmet": "no", "vest": "no"},
+        "3.5": {"helmet": "no", "vest": "no"},
+        "4.0": {"helmet": "no", "vest": "no"},
+        "4.5": {"helmet": "no", "vest": "no"},
+        "5.0": {"helmet": "no", "vest": "no"},
+        "5.5": {"helmet": "no", "vest": "no"},
+        "6.0": {"helmet": "no", "vest": "no"},
+        "6.5": {"helmet": "no", "vest": "no"},
+        "7.0": {"helmet": "no", "vest": "no"},
+        "7.5": {"helmet": "no", "vest": "no"},
+        "8.0": {"helmet": "no", "vest": "no"},
+        "8.5": {"helmet": "no", "vest": "no"},
+        "9.0": {"helmet": "no", "vest": "no"},
+        "9.5": {"helmet": "no", "vest": "no"}
+      },
+      "box_jumps": []
+    }
+  },
+  "same_person": [],
+  "missed_people": [],
+  "notes": "Single track T0, one worker on scaffold. He wears a baseball cap (not a hard hat) in every cell, visible from side or back. Blue T-shirt and blue trousers, no hi-vis vest on torso. A white hard hat lies on the scaffold platform in the overview frames at the right side; it is not on his head, so it is not counted. Yellow-green reflective bands are only on the lower legs/feet. No other people visible in the overview frames."
+}

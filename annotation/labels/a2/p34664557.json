@@ -1,0 +1,32 @@
+{
+  "clip": "p34664557",
+  "annotator": "a2",
+  "tracks": {
+    "0": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "no", "vest": "no"},
+        "1.0": {"helmet": "no", "vest": "no"},
+        "1.5": {"helmet": "no", "vest": "no"},
+        "2.0": {"helmet": "no", "vest": "no"},
+        "2.5": {"helmet": "no", "vest": "no"},
+        "3.0": {"helmet": "no", "vest": "no"},
+        "3.5": {"helmet": "no", "vest": "no"},
+        "4.0": {"helmet": "no", "vest": "no"},
+        "4.5": {"helmet": "no", "vest": "no"},
+        "5.0": {"helmet": "no", "vest": "no"},
+        "5.5": {"helmet": "no", "vest": "no"},
+        "6.0": {"helmet": "no", "vest": "no"},
+        "6.5": {"helmet": "no", "vest": "no"},
+        "7.0": {"helmet": "unclear", "vest": "unclear"},
+        "7.5": {"helmet": "unclear", "vest": "unclear"},
+        "8.0": {"helmet": "unclear", "vest": "unclear"},
+        "8.5": {"helmet": "unclear", "vest": "unclear"}
+      },
+      "box_jumps": []
+    }
+  },
+  "same_person": [],
+  "missed_people": [],
+  "notes": "Single track T0. Head wears a checked cloth head-wrap (not a hard hat) in 0.5-6.5 s; from 7.0 s the head is below the frame or cut off and only legs/trousers are visible, so helmet and vest are unclear. Torso is a grey long-sleeve shirt with no hi-vis garment in 0.5-6.5 s. Overview frames show no other people."
+}

@@ -1,0 +1,54 @@
+{
+ "clip": "p27813411",
+ "persons": [
+  {
+   "person": 1,
+   "tracks": [
+    0
+   ],
+   "span": [
+    0.5,
+    8.5
+   ]
+  }
+ ],
+ "events": [
+  {
+   "person": 1,
+   "type": "no_helmet",
+   "t0": 3.0,
+   "t1": 8.0
+  },
+  {
+   "person": 1,
+   "type": "no_vest",
+   "t0": 0.5,
+   "t1": 8.0
+  }
+ ],
+ "ignore": [
+  {
+   "person": 1,
+   "attr": "helmet",
+   "t0": 0.5,
+   "t1": 3.0
+  },
+  {
+   "person": 1,
+   "attr": "helmet",
+   "t0": 8.0,
+   "t1": 8.5
+  },
+  {
+   "person": 1,
+   "attr": "vest",
+   "t0": 8.0,
+   "t1": 8.5
+  }
+ ],
+ "missed_people": {
+  "a1": [],
+  "a2": []
+ },
+ "open_conflicts": 0
+}

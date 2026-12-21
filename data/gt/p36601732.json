@@ -1,0 +1,22 @@
+{
+ "clip": "p36601732",
+ "persons": [
+  {
+   "person": 1,
+   "tracks": [
+    0
+   ],
+   "span": [
+    0.5,
+    8.5
+   ]
+  }
+ ],
+ "events": [],
+ "ignore": [],
+ "missed_people": {
+  "a1": [],
+  "a2": []
+ },
+ "open_conflicts": 0
+}

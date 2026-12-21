@@ -1,0 +1,213 @@
+{
+ "params": {
+  "tau": 0.3,
+  "smooth_s": 2.0,
+  "n_s": 1
+ },
+ "rows": [
+  {
+   "model": "RF-DETR-M",
+   "rate": "all",
+   "persons_split": null,
+   "no_helmet": {
+    "recall": 0.7451,
+    "precision": 0.9375,
+    "fa_per_hour": 23.2,
+    "false_alarms": 3
+   },
+   "no_vest": {
+    "recall": 0.7925,
+    "precision": 0.6818,
+    "fa_per_hour": 162.6,
+    "false_alarms": 21
+   }
+  },
+  {
+   "model": "YOLO11s",
+   "rate": "all",
+   "persons_split": null,
+   "no_helmet": {
+    "recall": 0.6275,
+    "precision": 0.86,
+    "fa_per_hour": 54.2,
+    "false_alarms": 7
+   },
+   "no_vest": {
+    "recall": 0.717,
+    "precision": 0.5789,
+    "fa_per_hour": 247.8,
+    "false_alarms": 32
+   }
+  },
+  {
+   "model": "RF-DETR-M",
+   "rate": 10,
+   "persons_split": 18,
+   "no_helmet": {
+    "recall": 0.7059,
+    "precision": 0.9348,
+    "fa_per_hour": 23.2,
+    "false_alarms": 3
+   },
+   "no_vest": {
+    "recall": 0.7547,
+    "precision": 0.6667,
+    "fa_per_hour": 162.6,
+    "false_alarms": 21
+   }
+  },
+  {
+   "model": "YOLO11s",
+   "rate": 10,
+   "persons_split": 18,
+   "no_helmet": {
+    "recall": 0.6078,
+    "precision": 0.9545,
+    "fa_per_hour": 15.5,
+    "false_alarms": 2
+   },
+   "no_vest": {
+    "recall": 0.6792,
+    "precision": 0.5882,
+    "fa_per_hour": 216.9,
+    "false_alarms": 28
+   }
+  },
+  {
+   "model": "RF-DETR-M",
+   "rate": 5,
+   "persons_split": 25,
+   "no_helmet": {
+    "recall": 0.6863,
+    "precision": 0.9756,
+    "fa_per_hour": 7.7,
+    "false_alarms": 1
+   },
+   "no_vest": {
+    "recall": 0.6981,
+    "precision": 0.6724,
+    "fa_per_hour": 147.2,
+    "false_alarms": 19
+   }
+  },
+  {
+   "model": "YOLO11s",
+   "rate": 5,
+   "persons_split": 25,
+   "no_helmet": {
+    "recall": 0.6275,
+    "precision": 1.0,
+    "fa_per_hour": 0.0,
+    "false_alarms": 0
+   },
+   "no_vest": {
+    "recall": 0.6226,
+    "precision": 0.5968,
+    "fa_per_hour": 193.6,
+    "false_alarms": 25
+   }
+  },
+  {
+   "model": "RF-DETR-M",
+   "rate": 3,
+   "persons_split": 24,
+   "no_helmet": {
+    "recall": 0.6471,
+    "precision": 0.9524,
+    "fa_per_hour": 15.5,
+    "false_alarms": 2
+   },
+   "no_vest": {
+    "recall": 0.6604,
+    "precision": 0.7708,
+    "fa_per_hour": 85.2,
+    "false_alarms": 11
+   }
+  },
+  {
+   "model": "YOLO11s",
+   "rate": 3,
+   "persons_split": 24,
+   "no_helmet": {
+    "recall": 0.4902,
+    "precision": 1.0,
+    "fa_per_hour": 0.0,
+    "false_alarms": 0
+   },
+   "no_vest": {
+    "recall": 0.566,
+    "precision": 0.6875,
+    "fa_per_hour": 116.2,
+    "false_alarms": 15
+   }
+  },
+  {
+   "model": "RF-DETR-M",
+   "rate": 2,
+   "persons_split": 23,
+   "no_helmet": {
+    "recall": 0.5686,
+    "precision": 1.0,
+    "fa_per_hour": 0.0,
+    "false_alarms": 0
+   },
+   "no_vest": {
+    "recall": 0.6226,
+    "precision": 0.76,
+    "fa_per_hour": 92.9,
+    "false_alarms": 12
+   }
+  },
+  {
+   "model": "YOLO11s",
+   "rate": 2,
+   "persons_split": 23,
+   "no_helmet": {
+    "recall": 0.4706,
+    "precision": 1.0,
+    "fa_per_hour": 0.0,
+    "false_alarms": 0
+   },
+   "no_vest": {
+    "recall": 0.5849,
+    "precision": 0.7447,
+    "fa_per_hour": 92.9,
+    "false_alarms": 12
+   }
+  },
+  {
+   "model": "RF-DETR-M",
+   "rate": 1,
+   "persons_split": 17,
+   "no_helmet": {
+    "recall": 0.3529,
+    "precision": 1.0,
+    "fa_per_hour": 0.0,
+    "false_alarms": 0
+   },
+   "no_vest": {
+    "recall": 0.4906,
+    "precision": 0.8378,
+    "fa_per_hour": 46.5,
+    "false_alarms": 6
+   }
+  },
+  {
+   "model": "YOLO11s",
+   "rate": 1,
+   "persons_split": 17,
+   "no_helmet": {
+    "recall": 0.3333,
+    "precision": 1.0,
+    "fa_per_hour": 0.0,
+    "false_alarms": 0
+   },
+   "no_vest": {
+    "recall": 0.4151,
+    "precision": 0.7812,
+    "fa_per_hour": 54.2,
+    "false_alarms": 7
+   }
+  }
+ ]
+}

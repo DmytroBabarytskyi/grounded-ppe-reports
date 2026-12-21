@@ -1,0 +1,1 @@
+{"clip": "p24906853", "model": "rfdetr_m_vest", "fps": 60.0, "frames": 1218, "classes": ["vest"], "conf_min": 0.1, "columns": ["frame", "cls", "conf", "x1", "y1", "x2", "y2"], "detections": []}

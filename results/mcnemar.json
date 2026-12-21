@@ -1,0 +1,34 @@
+{
+ "no_helmet": {
+  "n": 51,
+  "rf": 38,
+  "yolo": 32,
+  "rf_only": 10,
+  "yolo_only": 4,
+  "mcnemar_exact_p": 0.1796,
+  "rf_ci": [
+   0.61,
+   0.84
+  ],
+  "yolo_ci": [
+   0.49,
+   0.75
+  ]
+ },
+ "no_vest": {
+  "n": 53,
+  "rf": 42,
+  "yolo": 38,
+  "rf_only": 4,
+  "yolo_only": 0,
+  "mcnemar_exact_p": 0.125,
+  "rf_ci": [
+   0.67,
+   0.88
+  ],
+  "yolo_ci": [
+   0.58,
+   0.82
+  ]
+ }
+}

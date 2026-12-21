@@ -1,0 +1,69 @@
+{
+  "clip": "p32243654",
+  "annotator": "a1",
+  "tracks": {
+    "0": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "no", "vest": "no"},
+        "1.0": {"helmet": "no", "vest": "no"},
+        "1.5": {"helmet": "no", "vest": "no"},
+        "2.0": {"helmet": "no", "vest": "no"},
+        "2.5": {"helmet": "no", "vest": "no"},
+        "3.0": {"helmet": "no", "vest": "no"},
+        "3.5": {"helmet": "no", "vest": "no"},
+        "4.0": {"helmet": "no", "vest": "no"},
+        "4.5": {"helmet": "no", "vest": "no"},
+        "5.0": {"helmet": "no", "vest": "no"},
+        "5.5": {"helmet": "no", "vest": "no"},
+        "6.0": {"helmet": "no", "vest": "no"},
+        "6.5": {"helmet": "no", "vest": "no"},
+        "7.0": {"helmet": "no", "vest": "no"},
+        "7.5": {"helmet": "no", "vest": "no"},
+        "8.0": {"helmet": "no", "vest": "no"},
+        "8.5": {"helmet": "no", "vest": "no"},
+        "9.0": {"helmet": "no", "vest": "no"},
+        "9.5": {"helmet": "no", "vest": "no"},
+        "10.0": {"helmet": "no", "vest": "no"},
+        "10.5": {"helmet": "no", "vest": "no"},
+        "11.0": {"helmet": "no", "vest": "no"},
+        "11.5": {"helmet": "no", "vest": "no"},
+        "12.0": {"helmet": "no", "vest": "no"}
+      },
+      "box_jumps": []
+    },
+    "1": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "yes", "vest": "no"},
+        "1.0": {"helmet": "yes", "vest": "no"},
+        "1.5": {"helmet": "yes", "vest": "no"},
+        "2.0": {"helmet": "yes", "vest": "no"},
+        "2.5": {"helmet": "yes", "vest": "no"},
+        "3.0": {"helmet": "yes", "vest": "no"},
+        "3.5": {"helmet": "yes", "vest": "no"},
+        "4.0": {"helmet": "yes", "vest": "no"},
+        "4.5": {"helmet": "yes", "vest": "no"},
+        "5.0": {"helmet": "yes", "vest": "no"},
+        "5.5": {"helmet": "yes", "vest": "no"},
+        "6.0": {"helmet": "yes", "vest": "no"},
+        "6.5": {"helmet": "yes", "vest": "no"},
+        "7.0": {"helmet": "yes", "vest": "no"},
+        "7.5": {"helmet": "yes", "vest": "no"},
+        "8.0": {"helmet": "yes", "vest": "no"},
+        "8.5": {"helmet": "yes", "vest": "no"},
+        "9.0": {"helmet": "yes", "vest": "no"},
+        "9.5": {"helmet": "yes", "vest": "no"},
+        "10.0": {"helmet": "yes", "vest": "no"},
+        "10.5": {"helmet": "yes", "vest": "no"},
+        "11.0": {"helmet": "yes", "vest": "no"},
+        "11.5": {"helmet": "yes", "vest": "no"},
+        "12.0": {"helmet": "yes", "vest": "no"}
+      },
+      "box_jumps": []
+    }
+  },
+  "same_person": [],
+  "missed_people": [],
+  "notes": "T0 is a man in a pink polo and jeans, always from behind or side, bare dark hair, no hi-vis. T1 is a forklift driver in a white T-shirt with a red hard hat; at 2.5 the pillar hides most of him and the helmet is read from its red top at the crop edge. Tracks overlap in time, so no same_person groups. Overviews show no other people."
+}

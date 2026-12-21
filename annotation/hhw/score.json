@@ -1,0 +1,36 @@
+{
+ "a1": {
+  "n_labelled": 300,
+  "n_key": 300,
+  "coverage": 0.9133,
+  "accuracy_on_covered": 0.9891,
+  "recall_no": 1.0,
+  "precision_no": 0.9786,
+  "errors": [
+   "33",
+   "64",
+   "283"
+  ]
+ },
+ "a2": {
+  "n_labelled": 300,
+  "n_key": 300,
+  "coverage": 0.9,
+  "accuracy_on_covered": 0.9963,
+  "recall_no": 1.0,
+  "precision_no": 0.9926,
+  "errors": [
+   "64"
+  ]
+ },
+ "shared_errors": {
+  "pair": [
+   "a1",
+   "a2"
+  ],
+  "n": 1,
+  "idx": [
+   "64"
+  ]
+ }
+}

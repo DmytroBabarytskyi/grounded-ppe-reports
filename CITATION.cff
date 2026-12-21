@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this benchmark or code, please cite the paper."
+title: "Grounded PPE Incident Reports from Video: Temporal Confirmation and Deterministic Verification of Track-Cited Claims"
+authors:
+  - family-names: Babarytskyi
+    given-names: Dmytro
+    orcid: "https://orcid.org/0009-0009-3614-9601"
+    affiliation: "Kharkiv National University of Radio Electronics"
+  - family-names: Ivanov
+    given-names: Valerii H.
+    orcid: "https://orcid.org/0000-0002-6419-3759"
+    affiliation: "Kharkiv National University of Radio Electronics"
+year: 2026
+url: "https://github.com/DmytroBabarytskyi/grounded-ppe-reports"

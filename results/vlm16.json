@@ -1,0 +1,14 @@
+{
+ "vlm": {
+  "claims": 150,
+  "hallucination": 0.3379,
+  "completeness_gt": 0.5577,
+  "parse_fail": 0.0
+ },
+ "vlm16": {
+  "claims": 132.3333,
+  "hallucination": 0.3366,
+  "completeness_gt": 0.5224,
+  "parse_fail": 0.0
+ }
+}

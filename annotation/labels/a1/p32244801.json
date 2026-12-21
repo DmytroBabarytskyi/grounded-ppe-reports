@@ -1,0 +1,53 @@
+{
+  "clip": "p32244801",
+  "annotator": "a1",
+  "tracks": {
+    "0": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "yes", "vest": "unclear"},
+        "1.0": {"helmet": "yes", "vest": "unclear"},
+        "1.5": {"helmet": "yes", "vest": "unclear"},
+        "2.0": {"helmet": "yes", "vest": "unclear"},
+        "2.5": {"helmet": "yes", "vest": "unclear"},
+        "3.0": {"helmet": "yes", "vest": "unclear"},
+        "3.5": {"helmet": "yes", "vest": "unclear"},
+        "4.0": {"helmet": "yes", "vest": "unclear"},
+        "4.5": {"helmet": "yes", "vest": "unclear"},
+        "5.0": {"helmet": "yes", "vest": "unclear"},
+        "5.5": {"helmet": "yes", "vest": "unclear"},
+        "6.0": {"helmet": "yes", "vest": "unclear"},
+        "6.5": {"helmet": "yes", "vest": "unclear"},
+        "7.0": {"helmet": "yes", "vest": "unclear"},
+        "7.5": {"helmet": "yes", "vest": "unclear"},
+        "8.0": {"helmet": "yes", "vest": "unclear"}
+      },
+      "box_jumps": []
+    },
+    "1": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "unclear", "vest": "unclear"},
+        "1.0": {"helmet": "unclear", "vest": "unclear"},
+        "1.5": {"helmet": "unclear", "vest": "unclear"},
+        "2.0": {"helmet": "unclear", "vest": "unclear"},
+        "2.5": {"helmet": "unclear", "vest": "unclear"},
+        "3.0": {"helmet": "unclear", "vest": "unclear"},
+        "3.5": {"helmet": "unclear", "vest": "unclear"},
+        "4.0": {"helmet": "unclear", "vest": "unclear"},
+        "4.5": {"helmet": "unclear", "vest": "unclear"},
+        "5.0": {"helmet": "unclear", "vest": "unclear"},
+        "5.5": {"helmet": "yes", "vest": "no"},
+        "6.0": {"helmet": "yes", "vest": "no"},
+        "6.5": {"helmet": "yes", "vest": "no"},
+        "7.0": {"helmet": "yes", "vest": "no"},
+        "7.5": {"helmet": "yes", "vest": "no"},
+        "8.0": {"helmet": "yes", "vest": "no"}
+      },
+      "box_jumps": []
+    }
+  },
+  "same_person": [],
+  "missed_people": [],
+  "notes": "T0: man in a red vest with silver reflective stripes and a blue hard hat. The vest is red, not fluorescent yellow/orange/green, so the guide does not clearly make it hi-vis; vest labelled unclear in all cells for the adjudicator to decide. T1 0.5-5.0: box covers only a grey sleeve and an orange container, head and torso not visible, so unclear; the grey sleeve appears to belong to the same woman as T1 from 5.5 on, so no box jump is recorded. T1 5.5-8.0: woman in a grey sheer top with blue hard hat, no hi-vis seen on the torso. T0 and T1 overlap in time, so no same_person merge. Overview frames show no clearly visible untracked person."
+}

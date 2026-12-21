@@ -1,0 +1,129 @@
+{
+  "clip": "p13569683",
+  "annotator": "a1",
+  "tracks": {
+    "0": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "yes", "vest": "yes"},
+        "1.0": {"helmet": "yes", "vest": "yes"},
+        "1.5": {"helmet": "yes", "vest": "yes"},
+        "2.0": {"helmet": "yes", "vest": "yes"},
+        "2.5": {"helmet": "yes", "vest": "yes"},
+        "3.0": {"helmet": "yes", "vest": "yes"},
+        "3.5": {"helmet": "yes", "vest": "yes"},
+        "4.0": {"helmet": "yes", "vest": "yes"},
+        "4.5": {"helmet": "yes", "vest": "yes"},
+        "5.0": {"helmet": "yes", "vest": "yes"},
+        "5.5": {"helmet": "yes", "vest": "yes"},
+        "6.0": {"helmet": "yes", "vest": "yes"},
+        "6.5": {"helmet": "yes", "vest": "yes"},
+        "7.0": {"helmet": "yes", "vest": "yes"},
+        "7.5": {"helmet": "yes", "vest": "yes"},
+        "8.0": {"helmet": "yes", "vest": "yes"},
+        "8.5": {"helmet": "yes", "vest": "yes"},
+        "9.0": {"helmet": "yes", "vest": "yes"},
+        "9.5": {"helmet": "yes", "vest": "unclear"},
+        "10.0": {"helmet": "unclear", "vest": "unclear"}
+      },
+      "box_jumps": []
+    },
+    "1": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "yes", "vest": "yes"},
+        "1.0": {"helmet": "yes", "vest": "yes"},
+        "1.5": {"helmet": "yes", "vest": "yes"},
+        "2.0": {"helmet": "yes", "vest": "yes"},
+        "2.5": {"helmet": "yes", "vest": "yes"},
+        "3.0": {"helmet": "yes", "vest": "yes"},
+        "3.5": {"helmet": "yes", "vest": "yes"},
+        "4.0": {"helmet": "yes", "vest": "yes"},
+        "4.5": {"helmet": "yes", "vest": "yes"},
+        "5.0": {"helmet": "yes", "vest": "yes"},
+        "5.5": {"helmet": "yes", "vest": "yes"},
+        "6.0": {"helmet": "yes", "vest": "yes"},
+        "6.5": {"helmet": "yes", "vest": "yes"},
+        "7.0": {"helmet": "yes", "vest": "yes"},
+        "7.5": {"helmet": "yes", "vest": "yes"},
+        "8.0": {"helmet": "yes", "vest": "yes"},
+        "8.5": {"helmet": "yes", "vest": "yes"}
+      },
+      "box_jumps": []
+    },
+    "2": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "unclear", "vest": "yes"},
+        "1.0": {"helmet": "unclear", "vest": "yes"},
+        "1.5": {"helmet": "unclear", "vest": "yes"},
+        "2.0": {"helmet": "unclear", "vest": "yes"},
+        "2.5": {"helmet": "unclear", "vest": "unclear"},
+        "3.0": {"helmet": "unclear", "vest": "yes"},
+        "3.5": {"helmet": "unclear", "vest": "yes"},
+        "4.0": {"helmet": "unclear", "vest": "yes"},
+        "4.5": {"helmet": "unclear", "vest": "yes"},
+        "5.0": {"helmet": "unclear", "vest": "yes"},
+        "5.5": {"helmet": "unclear", "vest": "yes"},
+        "6.0": {"helmet": "unclear", "vest": "yes"},
+        "6.5": {"helmet": "unclear", "vest": "yes"},
+        "7.0": {"helmet": "unclear", "vest": "yes"},
+        "8.5": {"helmet": "unclear", "vest": "yes"},
+        "9.0": {"helmet": "unclear", "vest": "yes"},
+        "9.5": {"helmet": "unclear", "vest": "yes"},
+        "10.0": {"helmet": "unclear", "vest": "yes"},
+        "10.5": {"helmet": "unclear", "vest": "yes"},
+        "11.0": {"helmet": "unclear", "vest": "yes"},
+        "11.5": {"helmet": "unclear", "vest": "yes"},
+        "12.0": {"helmet": "unclear", "vest": "yes"}
+      },
+      "box_jumps": []
+    },
+    "4": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "no", "vest": "unclear"},
+        "1.0": {"helmet": "no", "vest": "unclear"},
+        "1.5": {"helmet": "no", "vest": "unclear"},
+        "2.0": {"helmet": "no", "vest": "unclear"},
+        "2.5": {"helmet": "no", "vest": "unclear"},
+        "3.0": {"helmet": "no", "vest": "unclear"},
+        "3.5": {"helmet": "no", "vest": "unclear"},
+        "4.0": {"helmet": "no", "vest": "unclear"},
+        "4.5": {"helmet": "no", "vest": "unclear"},
+        "5.0": {"helmet": "no", "vest": "unclear"},
+        "5.5": {"helmet": "no", "vest": "unclear"},
+        "6.0": {"helmet": "no", "vest": "unclear"},
+        "6.5": {"helmet": "no", "vest": "unclear"}
+      },
+      "box_jumps": []
+    },
+    "5": {
+      "is_person": true,
+      "samples": {
+        "10.0": {"helmet": "no", "vest": "unclear"},
+        "10.5": {"helmet": "no", "vest": "unclear"},
+        "11.0": {"helmet": "no", "vest": "unclear"},
+        "11.5": {"helmet": "no", "vest": "unclear"},
+        "12.0": {"helmet": "no", "vest": "unclear"},
+        "12.5": {"helmet": "no", "vest": "unclear"},
+        "13.0": {"helmet": "unclear", "vest": "unclear"}
+      },
+      "box_jumps": []
+    },
+    "6": {
+      "is_person": true,
+      "samples": {
+        "12.0": {"helmet": "no", "vest": "yes"},
+        "12.5": {"helmet": "no", "vest": "yes"},
+        "13.0": {"helmet": "no", "vest": "yes"},
+        "13.5": {"helmet": "no", "vest": "yes"},
+        "14.0": {"helmet": "no", "vest": "yes"}
+      },
+      "box_jumps": []
+    }
+  },
+  "same_person": [],
+  "missed_people": [],
+  "notes": "Hardest: T2, T4 and T5 are small, far and blurred; T2 helmet cannot be confirmed (pale blob only), so unclear throughout. T4 and T5 heads are dark with no hat, labelled no; their torsos are not readable, so vest unclear. T4 and T5 both have dark clothing and a yellow-green item at the right side and could be one person, but their time spans are separated by 3.5 s and they look different enough at this resolution, so not merged. T0 at 10.0 is a close-up at the left frame edge with a white helmet partly in frame; no box jump, but helmet and vest unclear. Small figures on the scaffold near the building (about t=10.0 and t=12.0 on the overview) are under a fingertip on the sheet and not listed as missed people."
+}

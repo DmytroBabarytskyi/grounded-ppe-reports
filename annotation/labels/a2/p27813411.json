@@ -1,0 +1,31 @@
+{
+  "clip": "p27813411",
+  "annotator": "a2",
+  "tracks": {
+    "0": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "unclear", "vest": "no"},
+        "1.0": {"helmet": "unclear", "vest": "no"},
+        "1.5": {"helmet": "unclear", "vest": "no"},
+        "2.0": {"helmet": "unclear", "vest": "no"},
+        "2.5": {"helmet": "unclear", "vest": "no"},
+        "3.0": {"helmet": "no", "vest": "no"},
+        "3.5": {"helmet": "no", "vest": "no"},
+        "4.0": {"helmet": "no", "vest": "no"},
+        "4.5": {"helmet": "no", "vest": "no"},
+        "5.0": {"helmet": "no", "vest": "no"},
+        "5.5": {"helmet": "no", "vest": "no"},
+        "6.0": {"helmet": "no", "vest": "no"},
+        "6.5": {"helmet": "no", "vest": "no"},
+        "7.0": {"helmet": "no", "vest": "no"},
+        "7.5": {"helmet": "no", "vest": "no"},
+        "8.0": {"helmet": "unclear", "vest": "unclear"}
+      },
+      "box_jumps": []
+    }
+  },
+  "same_person": [],
+  "missed_people": [],
+  "notes": "Single track T0 (0.5-8.0 s), one man in grey T-shirt and jeans. 0.5-2.5 s: he carries a bucket on his head, which hides the head, so helmet is unclear; the shirt is plain grey, no hi-vis. 3.0-7.5 s: tan baseball-style cap, clearly not a hard hat. 8.0 s: he is cut off at the left frame edge, head and torso mostly out of the crop. No other people visible on the overview sheets."
+}

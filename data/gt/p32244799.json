@@ -1,0 +1,51 @@
+{
+ "clip": "p32244799",
+ "persons": [
+  {
+   "person": 1,
+   "tracks": [
+    0
+   ],
+   "span": [
+    0.5,
+    7.0
+   ]
+  },
+  {
+   "person": 2,
+   "tracks": [
+    1
+   ],
+   "span": [
+    0.5,
+    10.5
+   ]
+  }
+ ],
+ "events": [],
+ "ignore": [
+  {
+   "person": 1,
+   "attr": "helmet",
+   "t0": 5.5,
+   "t1": 7.0
+  },
+  {
+   "person": 1,
+   "attr": "vest",
+   "t0": 5.5,
+   "t1": 7.0
+  }
+ ],
+ "missed_people": {
+  "a1": [
+   {
+    "t": 10.0,
+    "where": "behind T1, left shoulder, mostly hidden",
+    "helmet": "yes"
+   }
+  ],
+  "a2": []
+ },
+ "open_conflicts": 0
+}

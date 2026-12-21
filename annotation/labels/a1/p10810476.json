@@ -1,0 +1,1505 @@
+{
+ "clip": "p10810476",
+ "annotator": "a1",
+ "tracks": {
+  "0": {
+   "is_person": true,
+   "samples": {
+    "0.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "1.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "1.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "2.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "2.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "3.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "3.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "4.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "4.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "5.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "5.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "6.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    }
+   },
+   "box_jumps": []
+  },
+  "1": {
+   "is_person": true,
+   "samples": {
+    "0.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "1.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "1.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "2.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    }
+   },
+   "box_jumps": []
+  },
+  "2": {
+   "is_person": true,
+   "samples": {
+    "0.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "1.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "1.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "2.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "2.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "3.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "3.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "4.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "4.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "5.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "5.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "6.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "6.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "7.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "7.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "8.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "8.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "9.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "9.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "10.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "10.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "11.0": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    },
+    "11.5": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    },
+    "12.0": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    },
+    "12.5": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    },
+    "13.0": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    },
+    "13.5": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    },
+    "14.0": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    },
+    "14.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "15.0": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    },
+    "15.5": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    },
+    "16.0": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    },
+    "16.5": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    },
+    "17.0": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    },
+    "17.5": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    },
+    "18.0": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    },
+    "18.5": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    },
+    "19.0": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    },
+    "19.5": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    },
+    "20.0": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    },
+    "20.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "21.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "21.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "22.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    }
+   },
+   "box_jumps": [
+    "11.0",
+    "11.5",
+    "12.0",
+    "12.5",
+    "13.0",
+    "13.5",
+    "14.0",
+    "15.0",
+    "15.5",
+    "16.0",
+    "16.5",
+    "17.0",
+    "17.5",
+    "18.0",
+    "18.5",
+    "19.0",
+    "19.5",
+    "20.0"
+   ]
+  },
+  "3": {
+   "is_person": true,
+   "samples": {
+    "0.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "1.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "1.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    }
+   },
+   "box_jumps": []
+  },
+  "4": {
+   "is_person": true,
+   "samples": {
+    "0.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "1.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "1.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "2.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    }
+   },
+   "box_jumps": []
+  },
+  "5": {
+   "is_person": true,
+   "samples": {
+    "0.5": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    },
+    "1.0": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    },
+    "1.5": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    }
+   },
+   "box_jumps": []
+  },
+  "6": {
+   "is_person": true,
+   "samples": {
+    "0.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "1.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    }
+   },
+   "box_jumps": []
+  },
+  "7": {
+   "is_person": true,
+   "samples": {
+    "0.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "1.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "1.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "2.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "2.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "3.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "3.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "4.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "4.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "5.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "5.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "6.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "6.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "7.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "7.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "8.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "8.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "9.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "9.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "10.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "10.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "11.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "11.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "12.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "12.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "13.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "13.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "14.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "14.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "15.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "15.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "16.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "16.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "17.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "17.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "18.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "18.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "19.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "19.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "20.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "20.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "21.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "21.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "22.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    }
+   },
+   "box_jumps": []
+  },
+  "9": {
+   "is_person": true,
+   "samples": {
+    "2.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "2.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    }
+   },
+   "box_jumps": []
+  },
+  "10": {
+   "is_person": true,
+   "samples": {
+    "2.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "2.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "3.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "3.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "4.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "4.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "5.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "5.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "6.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "6.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "7.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    }
+   },
+   "box_jumps": []
+  },
+  "11": {
+   "is_person": true,
+   "samples": {
+    "2.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "3.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "3.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    }
+   },
+   "box_jumps": []
+  },
+  "13": {
+   "is_person": true,
+   "samples": {
+    "3.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "4.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "4.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "5.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "5.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "6.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "6.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "7.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "7.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "8.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "8.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "9.0": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    },
+    "9.5": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    },
+    "10.0": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    },
+    "10.5": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    },
+    "11.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "11.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "12.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "12.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "13.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "13.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "14.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "14.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "15.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "15.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "16.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "16.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "17.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "17.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "18.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "18.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "19.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "19.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "20.0": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    },
+    "20.5": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    },
+    "21.0": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    },
+    "21.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "22.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    }
+   },
+   "box_jumps": [
+    "20.5",
+    "21.0"
+   ]
+  },
+  "14": {
+   "is_person": true,
+   "samples": {
+    "3.5": {
+     "helmet": "yes",
+     "vest": "unclear"
+    },
+    "4.0": {
+     "helmet": "yes",
+     "vest": "unclear"
+    },
+    "4.5": {
+     "helmet": "yes",
+     "vest": "unclear"
+    },
+    "5.0": {
+     "helmet": "yes",
+     "vest": "unclear"
+    }
+   },
+   "box_jumps": []
+  },
+  "15": {
+   "is_person": true,
+   "samples": {
+    "4.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "4.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "5.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "5.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "6.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "6.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "7.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    }
+   },
+   "box_jumps": []
+  },
+  "16": {
+   "is_person": true,
+   "samples": {
+    "4.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "5.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "5.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "6.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "6.5": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    },
+    "7.0": {
+     "helmet": "unclear",
+     "vest": "unclear"
+    }
+   },
+   "box_jumps": [
+    "6.5",
+    "7.0"
+   ]
+  },
+  "17": {
+   "is_person": true,
+   "samples": {
+    "5.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "5.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    }
+   },
+   "box_jumps": []
+  },
+  "23": {
+   "is_person": true,
+   "samples": {
+    "7.0": {
+     "helmet": "yes",
+     "vest": "no"
+    },
+    "7.5": {
+     "helmet": "yes",
+     "vest": "no"
+    },
+    "8.0": {
+     "helmet": "yes",
+     "vest": "no"
+    },
+    "8.5": {
+     "helmet": "yes",
+     "vest": "no"
+    },
+    "9.0": {
+     "helmet": "yes",
+     "vest": "no"
+    },
+    "9.5": {
+     "helmet": "yes",
+     "vest": "no"
+    },
+    "10.0": {
+     "helmet": "yes",
+     "vest": "no"
+    },
+    "10.5": {
+     "helmet": "yes",
+     "vest": "no"
+    },
+    "11.0": {
+     "helmet": "yes",
+     "vest": "no"
+    },
+    "11.5": {
+     "helmet": "yes",
+     "vest": "no"
+    },
+    "12.0": {
+     "helmet": "yes",
+     "vest": "no"
+    },
+    "12.5": {
+     "helmet": "yes",
+     "vest": "no"
+    },
+    "13.0": {
+     "helmet": "yes",
+     "vest": "no"
+    }
+   },
+   "box_jumps": []
+  },
+  "24": {
+   "is_person": true,
+   "samples": {
+    "8.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "9.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "9.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "10.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "10.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "11.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "11.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "12.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "12.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "13.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "13.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "14.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "14.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "15.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "15.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "16.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    }
+   },
+   "box_jumps": []
+  },
+  "25": {
+   "is_person": true,
+   "samples": {
+    "8.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "9.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "9.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "10.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "10.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "11.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "11.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "12.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "12.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "13.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "13.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "14.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "14.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "15.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "15.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "16.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "16.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "17.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "17.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "18.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "18.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "19.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "19.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "20.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "20.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "21.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "21.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "22.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    }
+   },
+   "box_jumps": []
+  },
+  "26": {
+   "is_person": true,
+   "samples": {
+    "9.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "9.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "10.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "10.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "11.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "11.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "12.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "12.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    }
+   },
+   "box_jumps": []
+  },
+  "27": {
+   "is_person": true,
+   "samples": {
+    "9.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "10.0": {
+     "helmet": "no",
+     "vest": "yes"
+    },
+    "10.5": {
+     "helmet": "no",
+     "vest": "yes"
+    },
+    "11.0": {
+     "helmet": "no",
+     "vest": "yes"
+    },
+    "11.5": {
+     "helmet": "no",
+     "vest": "yes"
+    },
+    "12.0": {
+     "helmet": "no",
+     "vest": "yes"
+    },
+    "12.5": {
+     "helmet": "no",
+     "vest": "yes"
+    },
+    "13.0": {
+     "helmet": "no",
+     "vest": "yes"
+    },
+    "13.5": {
+     "helmet": "no",
+     "vest": "yes"
+    },
+    "14.0": {
+     "helmet": "no",
+     "vest": "yes"
+    },
+    "14.5": {
+     "helmet": "no",
+     "vest": "yes"
+    },
+    "15.0": {
+     "helmet": "no",
+     "vest": "yes"
+    },
+    "15.5": {
+     "helmet": "no",
+     "vest": "yes"
+    },
+    "16.0": {
+     "helmet": "no",
+     "vest": "yes"
+    },
+    "16.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "17.0": {
+     "helmet": "no",
+     "vest": "yes"
+    },
+    "17.5": {
+     "helmet": "no",
+     "vest": "yes"
+    },
+    "18.0": {
+     "helmet": "no",
+     "vest": "yes"
+    },
+    "18.5": {
+     "helmet": "no",
+     "vest": "yes"
+    },
+    "19.0": {
+     "helmet": "no",
+     "vest": "yes"
+    },
+    "19.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "20.0": {
+     "helmet": "no",
+     "vest": "yes"
+    },
+    "20.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "21.0": {
+     "helmet": "unclear",
+     "vest": "yes"
+    }
+   },
+   "box_jumps": []
+  },
+  "28": {
+   "is_person": true,
+   "samples": {
+    "9.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "10.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "10.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "11.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "11.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    }
+   },
+   "box_jumps": []
+  },
+  "29": {
+   "is_person": true,
+   "samples": {
+    "14.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "14.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "15.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    }
+   },
+   "box_jumps": []
+  },
+  "30": {
+   "is_person": true,
+   "samples": {
+    "14.0": {
+     "helmet": "yes",
+     "vest": "no"
+    },
+    "14.5": {
+     "helmet": "yes",
+     "vest": "no"
+    },
+    "15.0": {
+     "helmet": "yes",
+     "vest": "no"
+    }
+   },
+   "box_jumps": []
+  },
+  "31": {
+   "is_person": true,
+   "samples": {
+    "15.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "16.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "16.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "17.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "17.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "18.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "18.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "19.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "19.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "20.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    }
+   },
+   "box_jumps": []
+  },
+  "32": {
+   "is_person": true,
+   "samples": {
+    "16.0": {
+     "helmet": "yes",
+     "vest": "no"
+    },
+    "16.5": {
+     "helmet": "yes",
+     "vest": "no"
+    },
+    "17.0": {
+     "helmet": "yes",
+     "vest": "no"
+    },
+    "17.5": {
+     "helmet": "yes",
+     "vest": "no"
+    },
+    "18.0": {
+     "helmet": "yes",
+     "vest": "no"
+    },
+    "18.5": {
+     "helmet": "yes",
+     "vest": "no"
+    },
+    "19.0": {
+     "helmet": "yes",
+     "vest": "no"
+    },
+    "19.5": {
+     "helmet": "yes",
+     "vest": "no"
+    },
+    "20.0": {
+     "helmet": "yes",
+     "vest": "no"
+    }
+   },
+   "box_jumps": []
+  },
+  "34": {
+   "is_person": true,
+   "samples": {
+    "18.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "19.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "19.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "20.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    }
+   },
+   "box_jumps": []
+  },
+  "35": {
+   "is_person": true,
+   "samples": {
+    "20.5": {
+     "helmet": "unclear",
+     "vest": "yes"
+    },
+    "21.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "21.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "22.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    }
+   },
+   "box_jumps": []
+  },
+  "37": {
+   "is_person": true,
+   "samples": {
+    "21.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "21.5": {
+     "helmet": "yes",
+     "vest": "yes"
+    },
+    "22.0": {
+     "helmet": "yes",
+     "vest": "yes"
+    }
+   },
+   "box_jumps": []
+  }
+ },
+ "same_person": [
+  [
+   3,
+   11,
+   17
+  ],
+  [
+   9,
+   14,
+   26
+  ],
+  [
+   30,
+   32
+  ]
+ ],
+ "missed_people": [
+  {
+   "t": 0.0,
+   "where": "far top-left background, small, by scaffold",
+   "helmet": "unclear"
+  }
+ ],
+ "notes": "Tracks 2 and 7 overlap in time and both cover the same yellow-shirt worker from about 10.5 s on; T2 cells 11.0-20.0 are marked as box jumps. T2 head is bent down in 0.5-2.0 and 7.0-10.5 (helmet unclear). T13 head leaves the crop after 7.0 (helmet unclear). T25 helmet looks grey/blurred after 12.0 (unclear). T27 is bareheaded from 10.0 to 20.0. T5 is too overlapped by other workers to judge. Vest for T30, T32, T23 is a plain blue coverall with no hi-vis (no). Same-person groups are tentative."
+}

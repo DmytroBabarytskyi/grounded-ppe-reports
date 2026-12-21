@@ -1,0 +1,666 @@
+{
+ "cv_repeat": {
+  "RF-DETR-M": {
+   "repeats": [
+    {
+     "seed": 0,
+     "params": [
+      [
+       0.3,
+       2.0,
+       0.5
+      ],
+      [
+       0.3,
+       2.0,
+       1
+      ]
+     ],
+     "no_helmet": {
+      "recall": 0.745,
+      "precision": 0.938,
+      "fa_per_hour": 23.2,
+      "f1": 0.83
+     },
+     "no_vest": {
+      "recall": 0.792,
+      "precision": 0.672,
+      "fa_per_hour": 170.3,
+      "f1": 0.727
+     }
+    },
+    {
+     "seed": 1,
+     "params": [
+      [
+       0.3,
+       0.0,
+       0.5
+      ],
+      [
+       0.3,
+       2.0,
+       1
+      ]
+     ],
+     "no_helmet": {
+      "recall": 0.725,
+      "precision": 0.965,
+      "fa_per_hour": 15.5,
+      "f1": 0.828
+     },
+     "no_vest": {
+      "recall": 0.698,
+      "precision": 0.628,
+      "fa_per_hour": 247.7,
+      "f1": 0.661
+     }
+    },
+    {
+     "seed": 2,
+     "params": [
+      [
+       0.3,
+       1.0,
+       0.5
+      ],
+      [
+       0.3,
+       2.0,
+       0.5
+      ]
+     ],
+     "no_helmet": {
+      "recall": 0.804,
+      "precision": 0.93,
+      "fa_per_hour": 31.0,
+      "f1": 0.862
+     },
+     "no_vest": {
+      "recall": 0.792,
+      "precision": 0.613,
+      "fa_per_hour": 239.9,
+      "f1": 0.691
+     }
+    },
+    {
+     "seed": 3,
+     "params": [
+      [
+       0.3,
+       1.0,
+       2
+      ],
+      [
+       0.3,
+       2.0,
+       1
+      ]
+     ],
+     "no_helmet": {
+      "recall": 0.627,
+      "precision": 0.95,
+      "fa_per_hour": 15.5,
+      "f1": 0.756
+     },
+     "no_vest": {
+      "recall": 0.642,
+      "precision": 0.643,
+      "fa_per_hour": 154.8,
+      "f1": 0.642
+     }
+    },
+    {
+     "seed": 4,
+     "params": [
+      [
+       0.3,
+       2.0,
+       0.5
+      ],
+      [
+       0.3,
+       2.0,
+       0.5
+      ]
+     ],
+     "no_helmet": {
+      "recall": 0.784,
+      "precision": 0.942,
+      "fa_per_hour": 23.2,
+      "f1": 0.856
+     },
+     "no_vest": {
+      "recall": 0.792,
+      "precision": 0.657,
+      "fa_per_hour": 185.8,
+      "f1": 0.718
+     }
+    }
+   ],
+   "loo": {
+    "no_helmet": {
+     "recall": 0.745,
+     "precision": 0.941,
+     "fa_per_hour": 23.2,
+     "f1": 0.832
+    },
+    "no_vest": {
+     "recall": 0.792,
+     "precision": 0.597,
+     "fa_per_hour": 239.9,
+     "f1": 0.681
+    }
+   },
+   "loo_params": [
+    [
+     "(0.3, 2.0, 0.5)",
+     32
+    ],
+    [
+     "(0.3, 1.0, 0.5)",
+     2
+    ],
+    [
+     "(0.3, 2.0, 1)",
+     2
+    ]
+   ],
+   "no_helmet_range": {
+    "recall": [
+     0.627,
+     0.804
+    ],
+    "fa_per_hour": [
+     15.5,
+     31.0
+    ],
+    "recall_mean": 0.737,
+    "fa_mean": 21.7
+   },
+   "no_vest_range": {
+    "recall": [
+     0.642,
+     0.792
+    ],
+    "fa_per_hour": [
+     154.8,
+     247.7
+    ],
+    "recall_mean": 0.743,
+    "fa_mean": 199.7
+   }
+  },
+  "YOLO11s": {
+   "repeats": [
+    {
+     "seed": 0,
+     "params": [
+      [
+       0.3,
+       0.0,
+       0.5
+      ],
+      [
+       0.4,
+       1.0,
+       0.5
+      ]
+     ],
+     "no_helmet": {
+      "recall": 0.647,
+      "precision": 0.912,
+      "fa_per_hour": 38.7,
+      "f1": 0.757
+     },
+     "no_vest": {
+      "recall": 0.66,
+      "precision": 0.566,
+      "fa_per_hour": 332.8,
+      "f1": 0.609
+     }
+    },
+    {
+     "seed": 1,
+     "params": [
+      [
+       0.3,
+       0.0,
+       0.5
+      ],
+      [
+       0.4,
+       1.0,
+       0.5
+      ]
+     ],
+     "no_helmet": {
+      "recall": 0.608,
+      "precision": 0.93,
+      "fa_per_hour": 31.0,
+      "f1": 0.735
+     },
+     "no_vest": {
+      "recall": 0.642,
+      "precision": 0.511,
+      "fa_per_hour": 340.6,
+      "f1": 0.569
+     }
+    },
+    {
+     "seed": 2,
+     "params": [
+      [
+       0.3,
+       2.0,
+       0.5
+      ],
+      [
+       0.4,
+       1.0,
+       1
+      ]
+     ],
+     "no_helmet": {
+      "recall": 0.588,
+      "precision": 0.915,
+      "fa_per_hour": 31.0,
+      "f1": 0.716
+     },
+     "no_vest": {
+      "recall": 0.717,
+      "precision": 0.541,
+      "fa_per_hour": 301.9,
+      "f1": 0.617
+     }
+    },
+    {
+     "seed": 3,
+     "params": [
+      [
+       0.3,
+       0.0,
+       1
+      ],
+      [
+       0.4,
+       1.0,
+       0.5
+      ]
+     ],
+     "no_helmet": {
+      "recall": 0.588,
+      "precision": 0.935,
+      "fa_per_hour": 23.2,
+      "f1": 0.722
+     },
+     "no_vest": {
+      "recall": 0.585,
+      "precision": 0.521,
+      "fa_per_hour": 356.0,
+      "f1": 0.551
+     }
+    },
+    {
+     "seed": 4,
+     "params": [
+      [
+       0.3,
+       0.0,
+       0.5
+      ],
+      [
+       0.4,
+       1.0,
+       0.5
+      ]
+     ],
+     "no_helmet": {
+      "recall": 0.627,
+      "precision": 0.92,
+      "fa_per_hour": 31.0,
+      "f1": 0.746
+     },
+     "no_vest": {
+      "recall": 0.66,
+      "precision": 0.588,
+      "fa_per_hour": 325.1,
+      "f1": 0.622
+     }
+    }
+   ],
+   "loo": {
+    "no_helmet": {
+     "recall": 0.588,
+     "precision": 0.907,
+     "fa_per_hour": 38.7,
+     "f1": 0.714
+    },
+    "no_vest": {
+     "recall": 0.66,
+     "precision": 0.466,
+     "fa_per_hour": 363.8,
+     "f1": 0.546
+    }
+   },
+   "loo_params": [
+    [
+     "(0.3, 1.0, 1)",
+     22
+    ],
+    [
+     "(0.4, 1.0, 0.5)",
+     10
+    ],
+    [
+     "(0.4, 0.0, 0.5)",
+     2
+    ],
+    [
+     "(0.3, 0.0, 0.5)",
+     2
+    ]
+   ],
+   "no_helmet_range": {
+    "recall": [
+     0.588,
+     0.647
+    ],
+    "fa_per_hour": [
+     23.2,
+     38.7
+    ],
+    "recall_mean": 0.612,
+    "fa_mean": 31.0
+   },
+   "no_vest_range": {
+    "recall": [
+     0.585,
+     0.717
+    ],
+    "fa_per_hour": [
+     301.9,
+     356.0
+    ],
+    "recall_mean": 0.653,
+    "fa_mean": 331.3
+   }
+  }
+ },
+ "footage": {
+  "no_helmet": {
+   "rule0_cd0": {
+    "alarms": 11,
+    "false": 8,
+    "hours": 0.1276,
+    "per_hour": 62.7,
+    "boot_ci": [
+     0.0,
+     123.7
+    ],
+    "person_hours": 0.181,
+    "per_person_hour": 44.2,
+    "top_clips": [
+     [
+      3,
+      "p6473959"
+     ],
+     [
+      3,
+      "p5434222"
+     ],
+     [
+      2,
+      "p8487864"
+     ]
+    ]
+   },
+   "rule0_cd30": {
+    "alarms": 6,
+    "false": 4,
+    "hours": 0.1276,
+    "per_hour": 31.3,
+    "boot_ci": [
+     0.0,
+     63.3
+    ],
+    "person_hours": 0.181,
+    "per_person_hour": 22.1,
+    "top_clips": [
+     [
+      2,
+      "p5434222"
+     ],
+     [
+      1,
+      "p8487864"
+     ],
+     [
+      1,
+      "p6473959"
+     ]
+    ]
+   },
+   "rule1_cd0": {
+    "alarms": 11,
+    "false": 8,
+    "hours": 0.1276,
+    "per_hour": 62.7,
+    "boot_ci": [
+     0.0,
+     123.7
+    ],
+    "person_hours": 0.181,
+    "per_person_hour": 44.2,
+    "top_clips": [
+     [
+      3,
+      "p6473959"
+     ],
+     [
+      3,
+      "p5434222"
+     ],
+     [
+      2,
+      "p8487864"
+     ]
+    ]
+   },
+   "rule1_cd30": {
+    "alarms": 6,
+    "false": 4,
+    "hours": 0.1276,
+    "per_hour": 31.3,
+    "boot_ci": [
+     0.0,
+     63.3
+    ],
+    "person_hours": 0.181,
+    "per_person_hour": 22.1,
+    "top_clips": [
+     [
+      2,
+      "p5434222"
+     ],
+     [
+      1,
+      "p8487864"
+     ],
+     [
+      1,
+      "p6473959"
+     ]
+    ]
+   }
+  },
+  "no_vest": {
+   "rule0_cd0": {
+    "alarms": 50,
+    "false": 49,
+    "hours": 0.1566,
+    "per_hour": 312.9,
+    "boot_ci": [
+     148.6,
+     505.3
+    ],
+    "person_hours": 0.327,
+    "per_person_hour": 149.7,
+    "top_clips": [
+     [
+      15,
+      "p7163098"
+     ],
+     [
+      7,
+      "p40615931"
+     ],
+     [
+      6,
+      "p5434222"
+     ]
+    ]
+   },
+   "rule0_cd30": {
+    "alarms": 35,
+    "false": 34,
+    "hours": 0.1566,
+    "per_hour": 217.1,
+    "boot_ci": [
+     117.3,
+     333.2
+    ],
+    "person_hours": 0.327,
+    "per_person_hour": 103.9,
+    "top_clips": [
+     [
+      7,
+      "p7163098"
+     ],
+     [
+      6,
+      "p40615931"
+     ],
+     [
+      4,
+      "p5434222"
+     ]
+    ]
+   },
+   "rule1_cd0": {
+    "alarms": 33,
+    "false": 32,
+    "hours": 0.1566,
+    "per_hour": 204.3,
+    "boot_ci": [
+     77.4,
+     387.2
+    ],
+    "person_hours": 0.327,
+    "per_person_hour": 97.7,
+    "top_clips": [
+     [
+      14,
+      "p7163098"
+     ],
+     [
+      3,
+      "p8487127"
+     ],
+     [
+      3,
+      "p40615931"
+     ]
+    ]
+   },
+   "rule1_cd30": {
+    "alarms": 23,
+    "false": 22,
+    "hours": 0.1566,
+    "per_hour": 140.5,
+    "boot_ci": [
+     70.9,
+     221.7
+    ],
+    "person_hours": 0.327,
+    "per_person_hour": 67.2,
+    "top_clips": [
+     [
+      6,
+      "p7163098"
+     ],
+     [
+      3,
+      "p40615931"
+     ],
+     [
+      2,
+      "p8487127"
+     ]
+    ]
+   }
+  }
+ },
+ "benchmark_combined": {
+  "rule0_cd0": {
+   "no_helmet": {
+    "recall": 0.745,
+    "fa": 3,
+    "fa_per_hour": 23.2,
+    "fa_per_person_hour": 9.3
+   },
+   "no_vest": {
+    "recall": 0.792,
+    "fa": 21,
+    "fa_per_hour": 162.6,
+    "fa_per_person_hour": 65.3
+   },
+   "person_hours": 0.322
+  },
+  "rule0_cd30": {
+   "no_helmet": {
+    "recall": 0.725,
+    "fa": 3,
+    "fa_per_hour": 23.2,
+    "fa_per_person_hour": 9.3
+   },
+   "no_vest": {
+    "recall": 0.792,
+    "fa": 18,
+    "fa_per_hour": 139.4,
+    "fa_per_person_hour": 56.0
+   },
+   "person_hours": 0.322
+  },
+  "rule1_cd0": {
+   "no_helmet": {
+    "recall": 0.745,
+    "fa": 3,
+    "fa_per_hour": 23.2,
+    "fa_per_person_hour": 9.3
+   },
+   "no_vest": {
+    "recall": 0.755,
+    "fa": 18,
+    "fa_per_hour": 139.4,
+    "fa_per_person_hour": 56.0
+   },
+   "person_hours": 0.322
+  },
+  "rule1_cd30": {
+   "no_helmet": {
+    "recall": 0.725,
+    "fa": 3,
+    "fa_per_hour": 23.2,
+    "fa_per_person_hour": 9.3
+   },
+   "no_vest": {
+    "recall": 0.755,
+    "fa": 16,
+    "fa_per_hour": 123.9,
+    "fa_per_person_hour": 49.7
+   },
+   "person_hours": 0.322
+  }
+ }
+}

@@ -1,0 +1,1086 @@
+{
+ "smoke": false,
+ "clips": {
+  "1197803": {
+   "seconds": 120.0,
+   "fps": 25.0,
+   "step": 2,
+   "tracks": 830,
+   "hh_dets": 53690,
+   "vest_dets": 3083,
+   "slug": "asphalt-work",
+   "min": 3.7
+  },
+  "34831845": {
+   "seconds": 83.6,
+   "fps": 23.976023976023978,
+   "step": 2,
+   "tracks": 33,
+   "hh_dets": 19183,
+   "vest_dets": 3452,
+   "slug": "construction-site-with-workers-pouring-concrete",
+   "min": 2.4
+  },
+  "10010480": {
+   "seconds": 71.6,
+   "fps": 29.97002997002997,
+   "step": 3,
+   "tracks": 15,
+   "hh_dets": 144,
+   "vest_dets": 496,
+   "slug": "workers-working-on-building-construction",
+   "min": 1.7
+  },
+  "30037263": {
+   "seconds": 60.0,
+   "fps": 25.0,
+   "step": 2,
+   "tracks": 5,
+   "hh_dets": 312,
+   "vest_dets": 275,
+   "slug": "stage1",
+   "min": 1.8
+  },
+  "9991144": {
+   "seconds": 56.9,
+   "fps": 23.976023976023978,
+   "step": 2,
+   "tracks": 7,
+   "hh_dets": 3704,
+   "vest_dets": 1640,
+   "slug": "people-working-on-a-construction-site",
+   "min": 1.6
+  },
+  "7702754": {
+   "seconds": 56.3,
+   "fps": 29.97002997002997,
+   "step": 3,
+   "tracks": 15,
+   "hh_dets": 3815,
+   "vest_dets": 1437,
+   "slug": "people-working-in-a-construction-site",
+   "min": 1.4
+  },
+  "36021065": {
+   "seconds": 53.0,
+   "fps": 30.0,
+   "step": 3,
+   "tracks": 9,
+   "hh_dets": 4728,
+   "vest_dets": 1277,
+   "slug": "construction-workers-using-cement-mixer-outdoors",
+   "min": 1.3
+  },
+  "38854078": {
+   "seconds": 52.1,
+   "fps": 25.0,
+   "step": 2,
+   "tracks": 4,
+   "hh_dets": 1473,
+   "vest_dets": 935,
+   "slug": "telecom-tower-installation-with-workers-on-scaffolding",
+   "min": 1.6
+  },
+  "5434222": {
+   "seconds": 46.5,
+   "fps": 23.976023976023978,
+   "step": 2,
+   "tracks": 11,
+   "hh_dets": 1879,
+   "vest_dets": 976,
+   "slug": "construction-workers-using-shovels-and-wheelbarrow",
+   "min": 1.3
+  },
+  "7163103": {
+   "seconds": 47.3,
+   "fps": 24.0,
+   "step": 2,
+   "tracks": 11,
+   "hh_dets": 7123,
+   "vest_dets": 3681,
+   "slug": "stage1",
+   "min": 1.4
+  },
+  "34831843": {
+   "seconds": 45.5,
+   "fps": 23.976023976023978,
+   "step": 2,
+   "tracks": 33,
+   "hh_dets": 22669,
+   "vest_dets": 456,
+   "slug": "construction-site-with-cement-trucks-and-crew",
+   "min": 1.3
+  },
+  "20109885": {
+   "seconds": 44.4,
+   "fps": 25.0,
+   "step": 2,
+   "tracks": 11,
+   "hh_dets": 6570,
+   "vest_dets": 5915,
+   "slug": "workers-are-working-on-a-concrete-slab",
+   "min": 1.3
+  },
+  "30539909": {
+   "seconds": 44.8,
+   "fps": 30.0,
+   "step": 3,
+   "tracks": 9,
+   "hh_dets": 1682,
+   "vest_dets": 623,
+   "slug": "construction-team-planning-near-beachside-location",
+   "min": 1.1
+  },
+  "24906849": {
+   "seconds": 44.8,
+   "fps": 60.0,
+   "step": 6,
+   "tracks": 8,
+   "hh_dets": 318,
+   "vest_dets": 107,
+   "slug": "stage1",
+   "min": 1.9
+  },
+  "40615774": {
+   "seconds": 41.9,
+   "fps": 100.0,
+   "step": 10,
+   "tracks": 11,
+   "hh_dets": 5376,
+   "vest_dets": 1985,
+   "slug": "road-construction-with-heavy-machinery",
+   "min": 1.1
+  },
+  "7163098": {
+   "seconds": 38.9,
+   "fps": 24.0,
+   "step": 2,
+   "tracks": 9,
+   "hh_dets": 4453,
+   "vest_dets": 2882,
+   "slug": "construction-workers-fixing-a-road",
+   "min": 1.1
+  },
+  "38587182": {
+   "seconds": 39.2,
+   "fps": 23.976023976023978,
+   "step": 2,
+   "tracks": 1,
+   "hh_dets": 1950,
+   "vest_dets": 183,
+   "slug": "urban-construction-site-in-progress",
+   "min": 1.1
+  },
+  "38885276": {
+   "seconds": 39.1,
+   "fps": 25.0,
+   "step": 2,
+   "tracks": 1,
+   "hh_dets": 528,
+   "vest_dets": 489,
+   "slug": "urban-construction-worker-on-site-in-auckland",
+   "min": 1.2
+  },
+  "20652974": {
+   "seconds": 38.2,
+   "fps": 29.97002997002997,
+   "step": 3,
+   "tracks": 18,
+   "hh_dets": 3814,
+   "vest_dets": 1197,
+   "slug": "engineers-discussing-360-drone",
+   "min": 0.9
+  },
+  "4271760": {
+   "seconds": 37.4,
+   "fps": 29.97002997002997,
+   "step": 3,
+   "tracks": 10,
+   "hh_dets": 1711,
+   "vest_dets": 711,
+   "slug": "road-construction",
+   "min": 0.9
+  },
+  "27808935": {
+   "seconds": 37.4,
+   "fps": 29.97002997002997,
+   "step": 3,
+   "tracks": 10,
+   "hh_dets": 1747,
+   "vest_dets": 725,
+   "slug": "operarios-viales",
+   "min": 0.9
+  },
+  "38885282": {
+   "seconds": 34.7,
+   "fps": 25.0,
+   "step": 2,
+   "tracks": 6,
+   "hh_dets": 1324,
+   "vest_dets": 1357,
+   "slug": "urban-construction-workers-on-site-in-city-center",
+   "min": 1.0
+  },
+  "37256637": {
+   "seconds": 34.0,
+   "fps": 25.0,
+   "step": 2,
+   "tracks": 15,
+   "hh_dets": 1538,
+   "vest_dets": 529,
+   "slug": "urban-construction-worker-at-city-site-in-munich",
+   "min": 1.0
+  },
+  "34037856": {
+   "seconds": 33.9,
+   "fps": 29.97002997002997,
+   "step": 3,
+   "tracks": 18,
+   "hh_dets": 14321,
+   "vest_dets": 1627,
+   "slug": "teamwork-in-construction-workers-laying-concrete-floor",
+   "min": 0.8
+  },
+  "36290717": {
+   "seconds": 33.2,
+   "fps": 29.97002997002997,
+   "step": 3,
+   "tracks": 1,
+   "hh_dets": 577,
+   "vest_dets": 710,
+   "slug": "construction-site-worker-inspecting-building-project",
+   "min": 0.8
+  },
+  "34199760": {
+   "seconds": 31.7,
+   "fps": 29.97002997002997,
+   "step": 3,
+   "tracks": 17,
+   "hh_dets": 11030,
+   "vest_dets": 423,
+   "slug": "construction-site-activity-with-workers-outdoors",
+   "min": 0.8
+  },
+  "13921039": {
+   "seconds": 30.0,
+   "fps": 29.97002997002997,
+   "step": 3,
+   "tracks": 19,
+   "hh_dets": 5154,
+   "vest_dets": 329,
+   "slug": "labourers-at-construction-site",
+   "min": 0.7
+  },
+  "6473959": {
+   "seconds": 30.1,
+   "fps": 25.0,
+   "step": 2,
+   "tracks": 1,
+   "hh_dets": 559,
+   "vest_dets": 163,
+   "slug": "man-using-digital-tablet",
+   "min": 0.9
+  },
+  "13921036": {
+   "seconds": 30.0,
+   "fps": 29.97002997002997,
+   "step": 3,
+   "tracks": 20,
+   "hh_dets": 5831,
+   "vest_dets": 400,
+   "slug": "workers-with-shovels-at-construction-site",
+   "min": 0.7
+  },
+  "14117669": {
+   "seconds": 30.0,
+   "fps": 29.97002997002997,
+   "step": 3,
+   "tracks": 18,
+   "hh_dets": 5133,
+   "vest_dets": 322,
+   "slug": "men-putting-cement-on-the-second-the-floor",
+   "min": 0.7
+  },
+  "14117667": {
+   "seconds": 30.0,
+   "fps": 29.97002997002997,
+   "step": 3,
+   "tracks": 21,
+   "hh_dets": 5874,
+   "vest_dets": 394,
+   "slug": "men-at-the-construction-site",
+   "min": 0.7
+  },
+  "8792814": {
+   "seconds": 30.0,
+   "fps": 60.0,
+   "step": 6,
+   "tracks": 9,
+   "hh_dets": 6520,
+   "vest_dets": 265,
+   "slug": "working-on-construction-site-in-hong-kong",
+   "min": 0.8
+  },
+  "4430490": {
+   "seconds": 28.6,
+   "fps": 24.0,
+   "step": 2,
+   "tracks": 20,
+   "hh_dets": 6197,
+   "vest_dets": 2937,
+   "slug": "people-doing-road-maintenance",
+   "min": 0.8
+  },
+  "19559851": {
+   "seconds": 29.9,
+   "fps": 23.976023976023978,
+   "step": 2,
+   "tracks": 4,
+   "hh_dets": 3717,
+   "vest_dets": 1947,
+   "slug": "a-group-of-construction-workers-standing-on-the-side-of-the-road",
+   "min": 0.9
+  },
+  "6160047": {
+   "seconds": 28.5,
+   "fps": 24.0,
+   "step": 2,
+   "tracks": 3,
+   "hh_dets": 2757,
+   "vest_dets": 834,
+   "slug": "people-transferring-sand-using-wheelbarrow",
+   "min": 0.8
+  },
+  "29888510": {
+   "seconds": 29.1,
+   "fps": 30.0,
+   "step": 3,
+   "tracks": 9,
+   "hh_dets": 1824,
+   "vest_dets": 1578,
+   "slug": "construction-workers-building-urban-skyscraper",
+   "min": 0.7
+  },
+  "4430428": {
+   "seconds": 27.8,
+   "fps": 24.0,
+   "step": 2,
+   "tracks": 0,
+   "hh_dets": 5641,
+   "vest_dets": 885,
+   "slug": "footage-of-people-working-on-a-construction-site",
+   "min": 0.8
+  },
+  "38588484": {
+   "seconds": 27.0,
+   "fps": 25.0,
+   "step": 2,
+   "tracks": 5,
+   "hh_dets": 1164,
+   "vest_dets": 480,
+   "slug": "construction-site-with-workers-and-steel-rods",
+   "min": 0.8
+  },
+  "10810472": {
+   "seconds": 26.8,
+   "fps": 29.97002997002997,
+   "step": 3,
+   "tracks": 4,
+   "hh_dets": 7515,
+   "vest_dets": 368,
+   "slug": "new-building-construction-site",
+   "min": 0.7
+  },
+  "5100048": {
+   "seconds": 26.0,
+   "fps": 29.97002997002997,
+   "step": 3,
+   "tracks": 1,
+   "hh_dets": 260,
+   "vest_dets": 341,
+   "slug": "man-with-orange-helmet-getting-into-forklift",
+   "min": 0.6
+  },
+  "3620821": {
+   "seconds": 25.0,
+   "fps": 25.0,
+   "step": 2,
+   "tracks": 2,
+   "hh_dets": 1144,
+   "vest_dets": 1098,
+   "slug": "people-on-a-construction-elevator-lift",
+   "min": 0.7
+  },
+  "16393893": {
+   "seconds": 25.7,
+   "fps": 29.97002997002997,
+   "step": 3,
+   "tracks": 5,
+   "hh_dets": 1585,
+   "vest_dets": 363,
+   "slug": "stage1",
+   "min": 0.6
+  },
+  "39265936": {
+   "seconds": 25.9,
+   "fps": 30.0,
+   "step": 3,
+   "tracks": 5,
+   "hh_dets": 1072,
+   "vest_dets": 636,
+   "slug": "stage1",
+   "min": 0.6
+  },
+  "3977979": {
+   "seconds": 25.5,
+   "fps": 47.952047952047955,
+   "step": 5,
+   "tracks": 3,
+   "hh_dets": 489,
+   "vest_dets": 322,
+   "slug": "stage1",
+   "min": 0.6
+  },
+  "4430486": {
+   "seconds": 25.6,
+   "fps": 24.0,
+   "step": 2,
+   "tracks": 7,
+   "hh_dets": 3300,
+   "vest_dets": 1279,
+   "slug": "stage1",
+   "min": 0.7
+  },
+  "20663033": {
+   "seconds": 24.1,
+   "fps": 23.976023976023978,
+   "step": 2,
+   "tracks": 2,
+   "hh_dets": 848,
+   "vest_dets": 698,
+   "slug": "stage1",
+   "min": 0.7
+  },
+  "8829707": {
+   "seconds": 22.4,
+   "fps": 25.0,
+   "step": 2,
+   "tracks": 3,
+   "hh_dets": 684,
+   "vest_dets": 298,
+   "slug": "stage1",
+   "min": 0.7
+  },
+  "19563153": {
+   "seconds": 21.6,
+   "fps": 23.976023976023978,
+   "step": 2,
+   "tracks": 5,
+   "hh_dets": 1900,
+   "vest_dets": 772,
+   "slug": "a-worker-is-working-on-a-construction-site",
+   "min": 0.6
+  },
+  "33408102": {
+   "seconds": 21.1,
+   "fps": 29.97002997002997,
+   "step": 3,
+   "tracks": 11,
+   "hh_dets": 4249,
+   "vest_dets": 758,
+   "slug": "construction-workers-pouring-concrete-on-high-rise",
+   "min": 0.5
+  },
+  "19559835": {
+   "seconds": 20.0,
+   "fps": 23.976023976023978,
+   "step": 2,
+   "tracks": 6,
+   "hh_dets": 2425,
+   "vest_dets": 1390,
+   "slug": "construction-workers-are-working-on-a-street",
+   "min": 0.6
+  },
+  "11567463": {
+   "seconds": 20.2,
+   "fps": 29.97002997002997,
+   "step": 3,
+   "tracks": 12,
+   "hh_dets": 6358,
+   "vest_dets": 519,
+   "slug": "stage1",
+   "min": 0.5
+  },
+  "13921040": {
+   "seconds": 20.3,
+   "fps": 29.97002997002997,
+   "step": 3,
+   "tracks": 43,
+   "hh_dets": 4366,
+   "vest_dets": 293,
+   "slug": "stage1",
+   "min": 0.5
+  },
+  "24906853": {
+   "seconds": 20.3,
+   "fps": 60.0,
+   "step": 6,
+   "tracks": 2,
+   "hh_dets": 159,
+   "vest_dets": 0,
+   "slug": "stage1",
+   "min": 0.9
+  },
+  "31352807": {
+   "seconds": 20.6,
+   "fps": 25.0,
+   "step": 2,
+   "tracks": 1,
+   "hh_dets": 1307,
+   "vest_dets": 858,
+   "slug": "stage1",
+   "min": 0.6
+  },
+  "39576115": {
+   "seconds": 20.8,
+   "fps": 30.0,
+   "step": 3,
+   "tracks": 1,
+   "hh_dets": 424,
+   "vest_dets": 188,
+   "slug": "stage1",
+   "min": 0.5
+  },
+  "10294764": {
+   "seconds": 18.4,
+   "fps": 29.97002997002997,
+   "step": 3,
+   "tracks": 2,
+   "hh_dets": 500,
+   "vest_dets": 376,
+   "slug": "two-construction-workers-working-with-rebars",
+   "min": 0.5
+  },
+  "16222743": {
+   "seconds": 18.4,
+   "fps": 24.0,
+   "step": 2,
+   "tracks": 6,
+   "hh_dets": 1675,
+   "vest_dets": 747,
+   "slug": "two-men-are-working-on-the-railroad-tracks",
+   "min": 0.5
+  },
+  "40773981": {
+   "seconds": 18.8,
+   "fps": 29.97002997002997,
+   "step": 3,
+   "tracks": 11,
+   "hh_dets": 1072,
+   "vest_dets": 472,
+   "slug": "construction-workers-operating-industrial-lift",
+   "min": 0.5
+  },
+  "19497509": {
+   "seconds": 17.8,
+   "fps": 25.0,
+   "step": 2,
+   "tracks": 3,
+   "hh_dets": 1044,
+   "vest_dets": 513,
+   "slug": "two-workers-at-a-railroad-crossing-fixing-the-rails",
+   "min": 0.5
+  },
+  "31651129": {
+   "seconds": 17.0,
+   "fps": 60.0,
+   "step": 6,
+   "tracks": 5,
+   "hh_dets": 330,
+   "vest_dets": 203,
+   "slug": "electrical-technicians-working-on-utility-pole",
+   "min": 0.4
+  },
+  "8482303": {
+   "seconds": 17.1,
+   "fps": 25.0,
+   "step": 2,
+   "tracks": 1,
+   "hh_dets": 234,
+   "vest_dets": 54,
+   "slug": "engineer-measuring-the-spirit-level-of-the-wall",
+   "min": 0.5
+  },
+  "32228166": {
+   "seconds": 17.1,
+   "fps": 29.97002997002997,
+   "step": 3,
+   "tracks": 1,
+   "hh_dets": 316,
+   "vest_dets": 412,
+   "slug": "stage1",
+   "min": 0.4
+  },
+  "39356672": {
+   "seconds": 17.4,
+   "fps": 30.0,
+   "step": 3,
+   "tracks": 4,
+   "hh_dets": 577,
+   "vest_dets": 308,
+   "slug": "stage1",
+   "min": 0.4
+  },
+  "5423610": {
+   "seconds": 16.0,
+   "fps": 59.94005994005994,
+   "step": 6,
+   "tracks": 1,
+   "hh_dets": 195,
+   "vest_dets": 160,
+   "slug": "a-construction-worker-walking-inside-a-building",
+   "min": 0.4
+  },
+  "5434217": {
+   "seconds": 16.2,
+   "fps": 23.976023976023978,
+   "step": 2,
+   "tracks": 1,
+   "hh_dets": 253,
+   "vest_dets": 195,
+   "slug": "a-construction-worker-entering-a-building-basement",
+   "min": 0.5
+  },
+  "10294766": {
+   "seconds": 15.6,
+   "fps": 29.97002997002997,
+   "step": 3,
+   "tracks": 8,
+   "hh_dets": 928,
+   "vest_dets": 908,
+   "slug": "construction-workers-at-construction-site",
+   "min": 0.4
+  },
+  "32244800": {
+   "seconds": 16.2,
+   "fps": 50.0,
+   "step": 5,
+   "tracks": 2,
+   "hh_dets": 298,
+   "vest_dets": 189,
+   "slug": "construction-worker-sorting-metal-in-dumpster",
+   "min": 0.4
+  },
+  "40615976": {
+   "seconds": 16.4,
+   "fps": 100.0,
+   "step": 10,
+   "tracks": 16,
+   "hh_dets": 3409,
+   "vest_dets": 642,
+   "slug": "mountain-road-construction-labor",
+   "min": 0.4
+  },
+  "31352810": {
+   "seconds": 16.0,
+   "fps": 25.0,
+   "step": 2,
+   "tracks": 20,
+   "hh_dets": 760,
+   "vest_dets": 317,
+   "slug": "stage1",
+   "min": 0.5
+  },
+  "8487127": {
+   "seconds": 14.9,
+   "fps": 30.0,
+   "step": 3,
+   "tracks": 4,
+   "hh_dets": 774,
+   "vest_dets": 377,
+   "slug": "female-engineers-having-a-discussion",
+   "min": 0.4
+  },
+  "8487985": {
+   "seconds": 14.6,
+   "fps": 30.0,
+   "step": 3,
+   "tracks": 2,
+   "hh_dets": 294,
+   "vest_dets": 294,
+   "slug": "female-engineers-having-a-discussion",
+   "min": 0.4
+  },
+  "8487076": {
+   "seconds": 14.9,
+   "fps": 30.0,
+   "step": 3,
+   "tracks": 2,
+   "hh_dets": 298,
+   "vest_dets": 298,
+   "slug": "women-looking-at-electrical-wires",
+   "min": 0.4
+  },
+  "16222745": {
+   "seconds": 15.5,
+   "fps": 24.0,
+   "step": 2,
+   "tracks": 11,
+   "hh_dets": 2997,
+   "vest_dets": 1036,
+   "slug": "workers-are-working-on-the-railroad-tracks",
+   "min": 0.4
+  },
+  "16222742": {
+   "seconds": 15.8,
+   "fps": 24.0,
+   "step": 2,
+   "tracks": 16,
+   "hh_dets": 1358,
+   "vest_dets": 425,
+   "slug": "workers-are-working-on-a-railroad-track",
+   "min": 0.5
+  },
+  "32268405": {
+   "seconds": 15.1,
+   "fps": 59.94005994005994,
+   "step": 6,
+   "tracks": 2,
+   "hh_dets": 359,
+   "vest_dets": 194,
+   "slug": "construction-site-with-cement-truck-and-worker",
+   "min": 0.4
+  },
+  "37839199": {
+   "seconds": 15.4,
+   "fps": 59.87027027027027,
+   "step": 6,
+   "tracks": 25,
+   "hh_dets": 6870,
+   "vest_dets": 877,
+   "slug": "busy-road-construction-workers-in-urban-setting",
+   "min": 0.4
+  },
+  "8964731": {
+   "seconds": 14.4,
+   "fps": 50.0,
+   "step": 5,
+   "tracks": 5,
+   "hh_dets": 313,
+   "vest_dets": 283,
+   "slug": "a-man-and-woman-walking-at-the-construction-site",
+   "min": 0.4
+  },
+  "8486730": {
+   "seconds": 14.3,
+   "fps": 30.0,
+   "step": 3,
+   "tracks": 1,
+   "hh_dets": 143,
+   "vest_dets": 143,
+   "slug": "femeal-engineer-in-yellow-hardhat",
+   "min": 0.3
+  },
+  "28670311": {
+   "seconds": 14.8,
+   "fps": 30.0,
+   "step": 3,
+   "tracks": 24,
+   "hh_dets": 2122,
+   "vest_dets": 706,
+   "slug": "road-construction-crew-working-with-paver",
+   "min": 0.4
+  },
+  "31025072": {
+   "seconds": 14.1,
+   "fps": 24.0,
+   "step": 2,
+   "tracks": 4,
+   "hh_dets": 1896,
+   "vest_dets": 590,
+   "slug": "skilled-workers-constructing-a-wooden-frame-house",
+   "min": 0.4
+  },
+  "40615931": {
+   "seconds": 15.0,
+   "fps": 100.0,
+   "step": 10,
+   "tracks": 9,
+   "hh_dets": 500,
+   "vest_dets": 1071,
+   "slug": "road-construction-workers-laying-asphalt",
+   "min": 0.4
+  },
+  "40615969": {
+   "seconds": 14.7,
+   "fps": 100.0,
+   "step": 10,
+   "tracks": 8,
+   "hh_dets": 1028,
+   "vest_dets": 130,
+   "slug": "mountain-road-construction-laborers-at-work",
+   "min": 0.4
+  },
+  "40615961": {
+   "seconds": 14.8,
+   "fps": 100.0,
+   "step": 10,
+   "tracks": 5,
+   "hh_dets": 42,
+   "vest_dets": 406,
+   "slug": "rural-road-construction-with-workers-applying-asphalt",
+   "min": 0.4
+  },
+  "39924262": {
+   "seconds": 14.0,
+   "fps": 29.97002997002997,
+   "step": 3,
+   "tracks": 1,
+   "hh_dets": 143,
+   "vest_dets": 264,
+   "slug": "concrete-pouring-process-in-construction-site",
+   "min": 0.3
+  },
+  "13422071": {
+   "seconds": 14.5,
+   "fps": 29.97002997002997,
+   "step": 3,
+   "tracks": 3,
+   "hh_dets": 222,
+   "vest_dets": 126,
+   "slug": "stage1",
+   "min": 0.3
+  },
+  "8964772": {
+   "seconds": 12.6,
+   "fps": 25.0,
+   "step": 2,
+   "tracks": 2,
+   "hh_dets": 365,
+   "vest_dets": 165,
+   "slug": "engineers-looking-at-the-construction-site-while-having-a-discussion",
+   "min": 0.4
+  },
+  "31193232": {
+   "seconds": 13.8,
+   "fps": 25.0,
+   "step": 2,
+   "tracks": 1,
+   "hh_dets": 377,
+   "vest_dets": 173,
+   "slug": "construction-worker-operating-concrete-trowel",
+   "min": 0.4
+  },
+  "5100045": {
+   "seconds": 13.7,
+   "fps": 29.97002997002997,
+   "step": 3,
+   "tracks": 1,
+   "hh_dets": 137,
+   "vest_dets": 328,
+   "slug": "stage1",
+   "min": 0.3
+  },
+  "8487864": {
+   "seconds": 11.6,
+   "fps": 30.0,
+   "step": 3,
+   "tracks": 3,
+   "hh_dets": 412,
+   "vest_dets": 270,
+   "slug": "female-workers-at-a-construction-site",
+   "min": 0.3
+  },
+  "19478306": {
+   "seconds": 12.6,
+   "fps": 25.0,
+   "step": 2,
+   "tracks": 6,
+   "hh_dets": 1716,
+   "vest_dets": 753,
+   "slug": "workers-repair-sleepers-at-a-railroad-crossing",
+   "min": 0.4
+  },
+  "36034181": {
+   "seconds": 12.7,
+   "fps": 29.97002997002997,
+   "step": 3,
+   "tracks": 5,
+   "hh_dets": 5955,
+   "vest_dets": 241,
+   "slug": "safety-briefing-for-construction-team-outdoors",
+   "min": 0.3
+  },
+  "8964931": {
+   "seconds": 11.1,
+   "fps": 25.0,
+   "step": 2,
+   "tracks": 2,
+   "hh_dets": 278,
+   "vest_dets": 542,
+   "slug": "men-wearing-harness-having-a-conversation",
+   "min": 0.3
+  },
+  "4281405": {
+   "seconds": 10.2,
+   "fps": 50.0,
+   "step": 5,
+   "tracks": 3,
+   "hh_dets": 413,
+   "vest_dets": 257,
+   "slug": "stage1",
+   "min": 0.2
+  },
+  "11798561": {
+   "seconds": 9.7,
+   "fps": 50.0,
+   "step": 5,
+   "tracks": 15,
+   "hh_dets": 1550,
+   "vest_dets": 630,
+   "slug": "stage1",
+   "min": 0.2
+  },
+  "36236832": {
+   "seconds": 9.8,
+   "fps": 23.976023976023978,
+   "step": 2,
+   "tracks": 2,
+   "hh_dets": 370,
+   "vest_dets": 93,
+   "slug": "stage1",
+   "min": 0.4
+  },
+  "40774730": {
+   "seconds": 9.1,
+   "fps": 59.94005994005994,
+   "step": 6,
+   "tracks": 1,
+   "hh_dets": 147,
+   "vest_dets": 136,
+   "slug": "stage1",
+   "min": 0.2
+  },
+  "4292900": {
+   "seconds": 9.3,
+   "fps": 50.0,
+   "step": 5,
+   "tracks": 9,
+   "hh_dets": 297,
+   "vest_dets": 153,
+   "slug": "stage1",
+   "min": 0.2
+  },
+  "32228167": {
+   "seconds": 8.5,
+   "fps": 29.97002997002997,
+   "step": 3,
+   "tracks": 1,
+   "hh_dets": 125,
+   "vest_dets": 85,
+   "slug": "stage1",
+   "min": 0.2
+  },
+  "3978637": {
+   "seconds": 8.3,
+   "fps": 24.0,
+   "step": 2,
+   "tracks": 4,
+   "hh_dets": 656,
+   "vest_dets": 264,
+   "slug": "stage1",
+   "min": 0.2
+  },
+  "4292578": {
+   "seconds": 8.5,
+   "fps": 50.0,
+   "step": 5,
+   "tracks": 4,
+   "hh_dets": 470,
+   "vest_dets": 129,
+   "slug": "stage1",
+   "min": 0.2
+  },
+  "36601739": {
+   "seconds": 7.5,
+   "fps": 59.94005994005994,
+   "step": 6,
+   "tracks": 2,
+   "hh_dets": 267,
+   "vest_dets": 146,
+   "slug": "stage1",
+   "min": 0.3
+  },
+  "8964293": {
+   "seconds": 7.1,
+   "fps": 25.0,
+   "step": 2,
+   "tracks": 1,
+   "hh_dets": 89,
+   "vest_dets": 96,
+   "slug": "stage1",
+   "min": 0.2
+  },
+  "32244795": {
+   "seconds": 6.4,
+   "fps": 50.0,
+   "step": 5,
+   "tracks": 3,
+   "hh_dets": 128,
+   "vest_dets": 77,
+   "slug": "stage1",
+   "min": 0.2
+  },
+  "14910119": {
+   "seconds": 5.2,
+   "fps": 23.976023976023978,
+   "step": 2,
+   "tracks": 1,
+   "hh_dets": 62,
+   "vest_dets": 158,
+   "slug": "stage1",
+   "min": 0.1
+  },
+  "7448386": {
+   "seconds": 5.8,
+   "fps": 30.0,
+   "step": 3,
+   "tracks": 33,
+   "hh_dets": 2185,
+   "vest_dets": 240,
+   "slug": "stage1",
+   "min": 0.1
+  },
+  "8963855": {
+   "seconds": 5.7,
+   "fps": 50.0,
+   "step": 5,
+   "tracks": 1,
+   "hh_dets": 62,
+   "vest_dets": 58,
+   "slug": "stage1",
+   "min": 0.1
+  },
+  "19832500": {
+   "seconds": 4.9,
+   "fps": 25.0,
+   "step": 2,
+   "tracks": 4,
+   "hh_dets": 100,
+   "vest_dets": 172,
+   "slug": "stage1",
+   "min": 0.1
+  }
+ },
+ "budget_h": 2.5,
+ "weights": {
+  "hh": [
+   "/kaggle/input/notebooks/dmytrobabarytskyi/grounded-ppe-train-rfdetr/out/rfdetr_m_hh.pth"
+  ],
+  "vest": [
+   "/kaggle/input/notebooks/dmytrobabarytskyi/grounded-ppe-train-rfdetr/out/rfdetr_m_vest.pth"
+  ]
+ },
+ "minutes": 74.5,
+ "video_min": 44.8
+}

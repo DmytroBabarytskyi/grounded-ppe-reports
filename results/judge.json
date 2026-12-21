@@ -1,0 +1,35 @@
+{
+ "inject_s0": {
+  "judge_true_dropped": 136,
+  "judge_true_dropped_corrupted": 88,
+  "verifier_true_dropped": 78,
+  "verifier_true_dropped_corrupted": 78,
+  "false": 165,
+  "true": 425,
+  "true_corrupted": 130,
+  "missing_verdict": 57,
+  "judge_true_dropped_clean": 48,
+  "verifier_true_dropped_clean": 0,
+  "true_clean": 295,
+  "judge_false_caught": 124,
+  "verifier_false_caught": 165
+ },
+ "e3_s0": {
+  "judge_true_dropped": 21,
+  "verifier_true_dropped": 19,
+  "false": 23,
+  "true": 302,
+  "missing_verdict": 11,
+  "judge_false_caught": 18,
+  "verifier_false_caught": 23
+ },
+ "e4_s0": {
+  "judge_false_caught": 14,
+  "verifier_false_caught": 45,
+  "false": 89,
+  "true": 200,
+  "missing_verdict": 15,
+  "judge_true_dropped": 10,
+  "verifier_true_dropped": 11
+ }
+}

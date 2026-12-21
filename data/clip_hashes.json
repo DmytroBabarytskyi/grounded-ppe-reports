@@ -1,0 +1,254 @@
+{
+ "p10810473": {
+  "sha256": "2737f4cf81abe6ffb2c08c7657f2a2a44c0e60cb90cee4ddf1e61f4e8d5a062b",
+  "frames": 145,
+  "fps": 29.97002997002997,
+  "width": 1280,
+  "height": 720
+ },
+ "p10810476": {
+  "sha256": "4411dd86f695150526640ea541d3ff962bdde75a25b91e8899db116e4dedce07",
+  "frames": 667,
+  "fps": 29.97002997002997,
+  "width": 1280,
+  "height": 720
+ },
+ "p11355903": {
+  "sha256": "98d7252a4181a92a462a502413dee024e1e50c308e08259e65ea14c1b4edd23e",
+  "frames": 401,
+  "fps": 25.0,
+  "width": 1280,
+  "height": 720
+ },
+ "p12098511": {
+  "sha256": "aada92e8caaeb33dd0f4c991c591f7d52ff46f1e2678d3a831cfa1ae2c8ae5b7",
+  "frames": 736,
+  "fps": 50.0,
+  "width": 1280,
+  "height": 720
+ },
+ "p13359848": {
+  "sha256": "323353b344a94584a9a0a997af189f81ec4d7d5a10fec9a1a3dfee07dff20b39",
+  "frames": 582,
+  "fps": 59.94005994005994,
+  "width": 1280,
+  "height": 720
+ },
+ "p13569683": {
+  "sha256": "efcd95a33c6a14c68d266b5a90d90dfd04e7bf6a13ab0bdec72776e121c36df5",
+  "frames": 930,
+  "fps": 59.94005994005994,
+  "width": 1280,
+  "height": 720
+ },
+ "p14185520": {
+  "sha256": "4dacd2099e2236af8445aaaaf5dc317cf0e61c6a2d5420720834fad699ae68da",
+  "frames": 398,
+  "fps": 30.0,
+  "width": 1280,
+  "height": 720
+ },
+ "p14346212": {
+  "sha256": "10d33bc95f20b02722fcc11a233cc0db70bb51ed38986b4d6589a27b67ce16a3",
+  "frames": 880,
+  "fps": 29.97002997002997,
+  "width": 720,
+  "height": 1280
+ },
+ "p19832490": {
+  "sha256": "cf9c6bc7b2cb5fe334c83d78e9e7286f311d033ef45213cfa7ce4d225cb47ff2",
+  "frames": 144,
+  "fps": 25.0,
+  "width": 1280,
+  "height": 720
+ },
+ "p19832492": {
+  "sha256": "a8db532afd0963090ad5b3e8ac85531996af78160f24fb58b24c27319d603e8e",
+  "frames": 252,
+  "fps": 25.0,
+  "width": 1280,
+  "height": 720
+ },
+ "p27813411": {
+  "sha256": "05286388b7fa36542465f1211e6f3bda093263f19d5aa502cc0482a10e544814",
+  "frames": 269,
+  "fps": 30.00030000300003,
+  "width": 1280,
+  "height": 720
+ },
+ "p30331740": {
+  "sha256": "be9aaae1aaf8d0366f72a0fdf01a188a3b45b1260ffcd749ec682f734a0b83f3",
+  "frames": 235,
+  "fps": 30.0,
+  "width": 1280,
+  "height": 720
+ },
+ "p3078511": {
+  "sha256": "2e07360a492b4acbdf4cfe8ed3fbcbd03f8f0094048469099d45137e8e9e3f3b",
+  "frames": 473,
+  "fps": 29.97002997002997,
+  "width": 1280,
+  "height": 720
+ },
+ "p32243654": {
+  "sha256": "cb7099c12df61122c53e6f01debc3b08b5a9b0c2189ca6f41474893cd452e41e",
+  "frames": 304,
+  "fps": 25.0,
+  "width": 1280,
+  "height": 720
+ },
+ "p32244799": {
+  "sha256": "f078dba3797ff13fe1858f6323eef2d924e693450dfc16fb1f353629e4265c84",
+  "frames": 516,
+  "fps": 50.0,
+  "width": 1280,
+  "height": 720
+ },
+ "p32244801": {
+  "sha256": "4285032f9a390ad9c3641b5a540e87164f76a05e523c05e52eefba279c604d3d",
+  "frames": 404,
+  "fps": 50.0,
+  "width": 1280,
+  "height": 720
+ },
+ "p32245123": {
+  "sha256": "78023c2d799671a318d580a5f0d63ef6e0b390ae0421e8613ce28b36e5bba778",
+  "frames": 566,
+  "fps": 50.0,
+  "width": 1280,
+  "height": 720
+ },
+ "p34572320": {
+  "sha256": "643ea11e7a143cd6c530bcffdbc0d740ba19e66de30c03fe7d52d915c09a5e3b",
+  "frames": 178,
+  "fps": 29.97002997002997,
+  "width": 1280,
+  "height": 720
+ },
+ "p34572321": {
+  "sha256": "bad2a72e31a085f204ca0f1c93a039e379cea7291fa4c156ff9ab25bc3835849",
+  "frames": 208,
+  "fps": 29.97002997002997,
+  "width": 1280,
+  "height": 720
+ },
+ "p34664557": {
+  "sha256": "9f86e973787722b65e3a9dbfb803130a7a2cc79c5d8c6a93498961131d7e976a",
+  "frames": 259,
+  "fps": 29.97002997002997,
+  "width": 720,
+  "height": 1280
+ },
+ "p35308546": {
+  "sha256": "7bb27212c49b5ac0f1d86cca7546a8cbbe5f4cfb2f65c50efd8a149be58e920a",
+  "frames": 447,
+  "fps": 60.0,
+  "width": 720,
+  "height": 1280
+ },
+ "p36601732": {
+  "sha256": "218cf0758a767eab69a6351c744790651171c87f44b7c040d80a202ee61c9f0e",
+  "frames": 505,
+  "fps": 59.94005994005994,
+  "width": 720,
+  "height": 1280
+ },
+ "p39356771": {
+  "sha256": "81f3ee08790131431b54751fb6cc7bd62db06d8df0e21d3741d384d60e6d581a",
+  "frames": 353,
+  "fps": 30.0,
+  "width": 720,
+  "height": 1280
+ },
+ "p39576105": {
+  "sha256": "530139b2bfcfff9f801fda49d6385cace074ac1fc3eceb82966a60136c7a5f90",
+  "frames": 475,
+  "fps": 30.0,
+  "width": 720,
+  "height": 1280
+ },
+ "p39664709": {
+  "sha256": "057d1b81ba0ff817585a0cb36adebd5d2ab6c22e8eb985e22560416520c364ed",
+  "frames": 475,
+  "fps": 30.0,
+  "width": 720,
+  "height": 1280
+ },
+ "p39664848": {
+  "sha256": "11e5de7c9b1a86e7713d697e8ebdcc5b34ff8adb9559b71d8b22df868ecc27a5",
+  "frames": 556,
+  "fps": 30.0,
+  "width": 720,
+  "height": 1280
+ },
+ "p39995345": {
+  "sha256": "0c9eff63e3ac10bbc33efe017df8fcb80e3b88a11f4fbb672aab80a43084fa12",
+  "frames": 142,
+  "fps": 24.0,
+  "width": 1280,
+  "height": 720
+ },
+ "p39995347": {
+  "sha256": "9ff1dded2d61fcaa3ada4504fb341f0e920523a27803e789196c557146e2a09f",
+  "frames": 161,
+  "fps": 24.0,
+  "width": 1280,
+  "height": 720
+ },
+ "p40026511": {
+  "sha256": "a927f057fdc88b7a237cc74df14050e072df679bf6e4e14661a08267d053cfbd",
+  "frames": 487,
+  "fps": 60.0,
+  "width": 1280,
+  "height": 720
+ },
+ "p41311167": {
+  "sha256": "f8996229d1d5ce72afda069ba114bdded17ee829f01dcf4f8e2a6584c0cd0ef5",
+  "frames": 1117,
+  "fps": 60.0,
+  "width": 720,
+  "height": 1280
+ },
+ "p5100046": {
+  "sha256": "6c441d6023812bff469a66e31da6fd6f6bf2149f9281135f32b7edbbe9cf1d32",
+  "frames": 350,
+  "fps": 29.97002997002997,
+  "width": 1280,
+  "height": 720
+ },
+ "p5434220": {
+  "sha256": "56ff94c0ec480e41d251d67d685340ed1067a88cf13b329eb003bf735b446ff5",
+  "frames": 419,
+  "fps": 23.976023976023978,
+  "width": 1280,
+  "height": 720
+ },
+ "p5434223": {
+  "sha256": "b0eafa1e1889f2fcd09acbb7ce43aef501a1aecc8e5b485553d3397638ba0de2",
+  "frames": 577,
+  "fps": 23.976023976023978,
+  "width": 1280,
+  "height": 720
+ },
+ "p7163092": {
+  "sha256": "a8d82284a7f3f202864a8fb269d40a9874453df0c844537116bfbb5d0e43934e",
+  "frames": 758,
+  "fps": 24.0,
+  "width": 1280,
+  "height": 720
+ },
+ "p8487073": {
+  "sha256": "cf4c0c47325833147176cff0201c7e0fdc267581ef92db0cce60b3521b38f13a",
+  "frames": 354,
+  "fps": 30.0,
+  "width": 1280,
+  "height": 720
+ },
+ "p8964793": {
+  "sha256": "d618604fe865111afd6c707d932d11b9eddc751744b1ebfcf34f72810c74fac1",
+  "frames": 337,
+  "fps": 25.0,
+  "width": 1280,
+  "height": 720
+ }
+}

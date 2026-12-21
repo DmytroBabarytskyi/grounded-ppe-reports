@@ -1,0 +1,99 @@
+{
+ "a1_raw": {
+  "n_labelled": 300,
+  "coverage": 0.7467,
+  "n_scored": 224,
+  "accuracy_on_covered": 0.9196,
+  "recall_no": 0.875,
+  "precision_no": 0.9167,
+  "errors": [
+   "3",
+   "44",
+   "58",
+   "88",
+   "93",
+   "96",
+   "102",
+   "105",
+   "131",
+   "142",
+   "184",
+   "186",
+   "190",
+   "208",
+   "215",
+   "219",
+   "232",
+   "271"
+  ]
+ },
+ "a2_raw": {
+  "n_labelled": 300,
+  "coverage": 0.7433,
+  "n_scored": 223,
+  "accuracy_on_covered": 0.9283,
+  "recall_no": 0.8478,
+  "precision_no": 0.975,
+  "errors": [
+   "44",
+   "58",
+   "88",
+   "96",
+   "105",
+   "123",
+   "142",
+   "184",
+   "186",
+   "190",
+   "208",
+   "215",
+   "216",
+   "219",
+   "242",
+   "271"
+  ]
+ },
+ "a1_reviewed": {
+  "n_labelled": 300,
+  "coverage": 0.7467,
+  "n_scored": 222,
+  "accuracy_on_covered": 0.9775,
+  "recall_no": 1.0,
+  "precision_no": 0.939,
+  "errors": [
+   "3",
+   "93",
+   "102",
+   "131",
+   "232"
+  ]
+ },
+ "a2_reviewed": {
+  "n_labelled": 300,
+  "coverage": 0.7433,
+  "n_scored": 221,
+  "accuracy_on_covered": 0.9864,
+  "recall_no": 0.963,
+  "precision_no": 1.0,
+  "errors": [
+   "123",
+   "216",
+   "242"
+  ]
+ },
+ "both_disagree_with_raw": [
+  "44",
+  "58",
+  "88",
+  "96",
+  "105",
+  "142",
+  "184",
+  "186",
+  "190",
+  "208",
+  "215",
+  "219",
+  "271"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+  "p10294764": {"helmet": "ok", "vest": "ok", "note": "Rebar work, 2 workers (T0, T1) in yellow hard hats and yellow hi-vis vests in all frames, 0-18s."},
+  "p11567463": {"helmet": "unclear", "vest": "unclear", "note": "Scaffolded high-rise facade, about 10 tiny distant workers in orange and blue tops; heads and torsos too small to judge, 0-18s."},
+  "p13422071": {"helmet": "unclear", "vest": "ok", "note": "Warehouse aisle with floor scrubber, workers T10, T11, T12 in orange hi-vis vests; heads out of frame, 0-12s."},
+  "p16222743": {"helmet": "violation", "vest": "unclear", "note": "Railway track, about 5 workers; T0 wears a khaki bucket hat, not a hard hat, in every frame 0-18s. Several have yellow hi-vis vests; T4 torso unclear."},
+  "p19832500": {"helmet": "ok", "vest": "ok", "note": "Masonry, woman with yellow hard hat and orange vest, man in orange vest, 0-3s."},
+  "p24906853": {"helmet": "unclear", "vest": "unclear", "note": "Tile cutting, one worker; heads and torsos out of frame, 0-18s."},
+  "p27808935": {"helmet": "unclear", "vest": "violation", "note": "Street concrete pour, about 6 workers. T1 (0-18s) and T7 (27-36s) wear green coveralls with no hi-vis; T7 head covering unclear. Hi-vis and hard hats on T0, T2, T8, T9."},
+  "p32228166": {"helmet": "violation", "vest": "ok", "note": "Facade scaffolding, one worker T0 in grey hood/cap, no hard hat, 3-15s; yellow-green hi-vis visible."},
+  "p3620821": {"helmet": "ok", "vest": "ok", "note": "Facade cradle, 2 workers (T0, T1) with white hard hats and hi-vis vests, 0-24s."},
+  "p36236832": {"helmet": "violation", "vest": "violation", "note": "Steel frame, 2 climbers (T0, T1) bareheaded or in cap, no hi-vis, 0-9s."},
+  "p38885276": {"helmet": "ok", "vest": "ok", "note": "Single worker in orange hi-vis vest and white hard hat, 0-39s."},
+  "p39576115": {"helmet": "violation", "vest": "violation", "note": "Brick work on scaffold, one worker in grey cap and grey long-sleeve shirt with orange trousers, no hi-vis, 0-18s."},
+  "p40615931": {"helmet": "unclear", "vest": "ok", "note": "Asphalt crew, green hi-vis on all visible torsos; heads out of frame, 0-12s."},
+  "p4292578": {"helmet": "violation", "vest": "violation", "note": "Warehouse, T0 in blue beanie and brown uniform, no hi-vis; T1 in plain grey jacket, 0-6s."},
+  "p5100048": {"helmet": "ok", "vest": "violation", "note": "Forklift operator in orange hard hat (0-24s), white T-shirt and bib overalls, no hi-vis."},
+  "p8482303": {"helmet": "ok", "vest": "violation", "note": "Interior construction, one worker in white hard hat and black shirt, no hi-vis, 0-15s."},
+  "p8963855": {"helmet": "ok", "vest": "unclear", "note": "Close-up of one worker in yellow hard hat, safety glasses and ear muffs; torso out of frame, 0-3s."},
+  "p9991144": {"helmet": "unclear", "vest": "unclear", "note": "Steel frame far away, about 5 tiny workers, some with orange tops; heads and torsos too small to judge, 0-54s."}
+}

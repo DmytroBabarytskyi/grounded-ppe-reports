@@ -1,0 +1,34 @@
+{
+ "samples": {
+  "1|0.5": {
+   "helmet": "no",
+   "vest": "yes"
+  },
+  "1|1.0": {
+   "helmet": "no",
+   "vest": "yes"
+  },
+  "1|1.5": {
+   "helmet": "no",
+   "vest": "yes"
+  },
+  "1|2.0": {
+   "helmet": "no",
+   "vest": "yes"
+  },
+  "1|2.5": {
+   "helmet": "no",
+   "vest": "yes"
+  },
+  "1|3.0": {
+   "helmet": "no",
+   "vest": "yes"
+  },
+  "1|3.5": {
+   "helmet": "no",
+   "vest": "yes"
+  }
+ },
+ "is_person": {},
+ "same_person": []
+}

@@ -1,0 +1,1 @@
+{"clip": "p4430428", "fps": 24.0, "width": 1280, "height": 720, "frames": 666, "stride": 2, "detector": "rfdetr-large", "conf": 0.35, "tracker": "bytetrack", "unconfirmed_dropped": true, "tracks": {}}

@@ -1,0 +1,62 @@
+{
+ "clip": "p5434220",
+ "persons": [
+  {
+   "person": 1,
+   "tracks": [
+    0
+   ],
+   "span": [
+    0.5,
+    17.5
+   ]
+  },
+  {
+   "person": 2,
+   "tracks": [
+    3
+   ],
+   "span": [
+    8.5,
+    11.0
+   ]
+  },
+  {
+   "person": 3,
+   "tracks": [
+    4,
+    5
+   ],
+   "span": [
+    13.5,
+    17.5
+   ]
+  }
+ ],
+ "events": [],
+ "ignore": [
+  {
+   "person": 1,
+   "attr": "helmet",
+   "t0": 15.5,
+   "t1": 17.5
+  },
+  {
+   "person": 1,
+   "attr": "vest",
+   "t0": 17.0,
+   "t1": 17.5
+  },
+  {
+   "person": 2,
+   "attr": "helmet",
+   "t0": 9.5,
+   "t1": 10.0
+  }
+ ],
+ "missed_people": {
+  "a1": [],
+  "a2": []
+ },
+ "open_conflicts": 0
+}

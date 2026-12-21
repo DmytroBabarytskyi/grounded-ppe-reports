@@ -1,0 +1,73 @@
+{
+  "clip": "p8964793",
+  "annotator": "a1",
+  "tracks": {
+    "0": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "yes", "vest": "yes"},
+        "1.0": {"helmet": "yes", "vest": "yes"},
+        "1.5": {"helmet": "yes", "vest": "yes"},
+        "2.0": {"helmet": "yes", "vest": "yes"},
+        "2.5": {"helmet": "yes", "vest": "yes"},
+        "3.0": {"helmet": "yes", "vest": "yes"},
+        "3.5": {"helmet": "yes", "vest": "yes"},
+        "4.0": {"helmet": "yes", "vest": "yes"},
+        "4.5": {"helmet": "yes", "vest": "yes"},
+        "5.0": {"helmet": "yes", "vest": "yes"},
+        "5.5": {"helmet": "yes", "vest": "yes"},
+        "6.0": {"helmet": "yes", "vest": "yes"},
+        "6.5": {"helmet": "yes", "vest": "yes"},
+        "7.0": {"helmet": "yes", "vest": "yes"},
+        "7.5": {"helmet": "yes", "vest": "yes"},
+        "8.0": {"helmet": "yes", "vest": "yes"},
+        "8.5": {"helmet": "yes", "vest": "yes"},
+        "9.0": {"helmet": "yes", "vest": "yes"},
+        "9.5": {"helmet": "yes", "vest": "yes"},
+        "10.0": {"helmet": "yes", "vest": "yes"},
+        "10.5": {"helmet": "yes", "vest": "yes"},
+        "11.0": {"helmet": "yes", "vest": "yes"},
+        "11.5": {"helmet": "yes", "vest": "yes"},
+        "12.0": {"helmet": "yes", "vest": "yes"},
+        "12.5": {"helmet": "yes", "vest": "yes"},
+        "13.0": {"helmet": "yes", "vest": "yes"}
+      },
+      "box_jumps": []
+    },
+    "1": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "yes", "vest": "no"},
+        "1.0": {"helmet": "yes", "vest": "no"},
+        "1.5": {"helmet": "yes", "vest": "no"},
+        "2.0": {"helmet": "yes", "vest": "no"},
+        "2.5": {"helmet": "yes", "vest": "no"},
+        "3.0": {"helmet": "yes", "vest": "no"},
+        "3.5": {"helmet": "yes", "vest": "no"},
+        "4.0": {"helmet": "yes", "vest": "no"},
+        "4.5": {"helmet": "yes", "vest": "no"},
+        "5.0": {"helmet": "yes", "vest": "no"},
+        "5.5": {"helmet": "yes", "vest": "no"},
+        "6.0": {"helmet": "yes", "vest": "no"},
+        "6.5": {"helmet": "yes", "vest": "no"},
+        "7.0": {"helmet": "yes", "vest": "no"},
+        "7.5": {"helmet": "yes", "vest": "no"},
+        "8.0": {"helmet": "yes", "vest": "no"},
+        "8.5": {"helmet": "yes", "vest": "no"},
+        "9.0": {"helmet": "yes", "vest": "no"},
+        "9.5": {"helmet": "yes", "vest": "no"},
+        "10.0": {"helmet": "yes", "vest": "no"},
+        "10.5": {"helmet": "yes", "vest": "no"},
+        "11.0": {"helmet": "yes", "vest": "no"},
+        "11.5": {"helmet": "yes", "vest": "no"},
+        "12.0": {"helmet": "yes", "vest": "no"},
+        "12.5": {"helmet": "yes", "vest": "no"},
+        "13.0": {"helmet": "yes", "vest": "no"}
+      },
+      "box_jumps": []
+    }
+  },
+  "same_person": [],
+  "missed_people": [],
+  "notes": "Two tracks, both span 0.5-13.0 s and overlap, so no merge. T0 is the woman in a green hi-vis vest with a white hard hat; T1 is the man in a navy polo and overalls with a yellow hard hat and no vest. Partly visible background worker at the right edge (white hat, around 5.5-7.5 s and 10-12 s; hi-vis figure around 2-4 s) is mostly hidden behind T1 and too small or occluded to label, so not listed as missed. Hardest part: T0 raises a hand to the hat at several times, but the hat stays on the head in every cell."
+}

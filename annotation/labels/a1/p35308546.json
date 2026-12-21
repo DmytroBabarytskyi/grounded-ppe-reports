@@ -1,0 +1,83 @@
+{
+  "clip": "p35308546",
+  "annotator": "a1",
+  "tracks": {
+    "0": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "no", "vest": "no"},
+        "1.0": {"helmet": "no", "vest": "no"},
+        "1.5": {"helmet": "no", "vest": "no"},
+        "2.0": {"helmet": "no", "vest": "no"},
+        "2.5": {"helmet": "no", "vest": "no"},
+        "3.0": {"helmet": "no", "vest": "no"},
+        "3.5": {"helmet": "no", "vest": "no"},
+        "4.0": {"helmet": "no", "vest": "no"},
+        "4.5": {"helmet": "no", "vest": "no"},
+        "5.0": {"helmet": "no", "vest": "no"},
+        "5.5": {"helmet": "no", "vest": "no"},
+        "6.0": {"helmet": "no", "vest": "no"},
+        "6.5": {"helmet": "no", "vest": "no"},
+        "7.0": {"helmet": "no", "vest": "no"}
+      },
+      "box_jumps": []
+    },
+    "1": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "yes", "vest": "yes"},
+        "1.0": {"helmet": "yes", "vest": "yes"},
+        "1.5": {"helmet": "yes", "vest": "yes"}
+      },
+      "box_jumps": []
+    },
+    "2": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "no", "vest": "no"},
+        "1.0": {"helmet": "no", "vest": "no"},
+        "1.5": {"helmet": "no", "vest": "no"}
+      },
+      "box_jumps": []
+    },
+    "5": {
+      "is_person": true,
+      "samples": {
+        "1.0": {"helmet": "no", "vest": "no"},
+        "1.5": {"helmet": "no", "vest": "no"},
+        "2.0": {"helmet": "no", "vest": "no"}
+      },
+      "box_jumps": []
+    },
+    "6": {
+      "is_person": true,
+      "samples": {
+        "2.5": {"helmet": "yes", "vest": "no"},
+        "3.0": {"helmet": "yes", "vest": "no"}
+      },
+      "box_jumps": []
+    },
+    "7": {
+      "is_person": true,
+      "samples": {
+        "2.5": {"helmet": "yes", "vest": "no"},
+        "3.0": {"helmet": "yes", "vest": "no"}
+      },
+      "box_jumps": []
+    },
+    "8": {
+      "is_person": true,
+      "samples": {
+        "4.0": {"helmet": "unclear", "vest": "no"},
+        "4.5": {"helmet": "unclear", "vest": "no"}
+      },
+      "box_jumps": []
+    }
+  },
+  "same_person": [],
+  "missed_people": [
+    {"t": 0.0, "where": "top centre, standing behind fence, left of T1 box", "helmet": "unclear"},
+    {"t": 2.0, "where": "top right edge, on motorbike, partly cut off", "helmet": "unclear"}
+  ],
+  "notes": "T6 and T7 helmets are rigid motorcycle-style helmets on riders; counted as yes under 'rigid helmet, any colour' but this is a guide ambiguity (not construction hard hats). T1 vest is a lime/green jacket with fluorescent panels, labelled yes. T8 shows only legs and a dark jacket, so helmet is unclear. Overview track numbers at t=0.0 (T2 on a helmeted rider, T1 on a standing striped-shirt man) do not match the track sheets (T1 = helmeted rider, T2 = bearded man); labels follow the track sheets. Hardest: distinguishing motorcycle helmets from hard hats and the tiny head crops of T6/T7/T8."
+}

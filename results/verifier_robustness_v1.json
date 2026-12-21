@@ -1,0 +1,90 @@
+{
+ "good_claims": 576,
+ "good_dropped": 0,
+ "by_error": {
+  "unknown track": {
+   "false": 360,
+   "caught": 360,
+   "rate": 1.0,
+   "still_true": 0,
+   "still_true_dropped": 0
+  },
+  "another real track": {
+   "false": 102,
+   "caught": 102,
+   "rate": 1.0,
+   "still_true": 218,
+   "still_true_dropped": 118
+  },
+  "time shift 0.3": {
+   "false": 0,
+   "caught": 0,
+   "rate": null,
+   "still_true": 360,
+   "still_true_dropped": 0
+  },
+  "time shift 1": {
+   "false": 0,
+   "caught": 0,
+   "rate": null,
+   "still_true": 357,
+   "still_true_dropped": 293
+  },
+  "time shift 2": {
+   "false": 0,
+   "caught": 0,
+   "rate": null,
+   "still_true": 338,
+   "still_true_dropped": 286
+  },
+  "time shift 5": {
+   "false": 0,
+   "caught": 0,
+   "rate": null,
+   "still_true": 282,
+   "still_true_dropped": 243
+  },
+  "wrong violation type": {
+   "false": 82,
+   "caught": 82,
+   "rate": 1.0,
+   "still_true": 148,
+   "still_true_dropped": 36
+  },
+  "count value +-1": {
+   "false": 216,
+   "caught": 216,
+   "rate": 1.0,
+   "still_true": 0,
+   "still_true_dropped": 0
+  },
+  "count list: track missing": {
+   "false": 176,
+   "caught": 176,
+   "rate": 1.0,
+   "still_true": 0,
+   "still_true_dropped": 0
+  },
+  "count list: extra track": {
+   "false": 144,
+   "caught": 144,
+   "rate": 1.0,
+   "still_true": 72,
+   "still_true_dropped": 72
+  },
+  "compliant over a violation": {
+   "false": 230,
+   "caught": 230,
+   "rate": 1.0,
+   "still_true": 0,
+   "still_true_dropped": 0
+  },
+  "wrong camera": {
+   "false": 576,
+   "caught": 576,
+   "rate": 1.0,
+   "still_true": 0,
+   "still_true_dropped": 0
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+  "clip": "p5434220",
+  "annotator": "a1",
+  "tracks": {
+    "0": {
+      "is_person": true,
+      "samples": {
+        "0.5": {"helmet": "yes", "vest": "yes"},
+        "1.0": {"helmet": "yes", "vest": "yes"},
+        "1.5": {"helmet": "yes", "vest": "yes"},
+        "2.0": {"helmet": "yes", "vest": "yes"},
+        "2.5": {"helmet": "yes", "vest": "yes"},
+        "3.0": {"helmet": "yes", "vest": "yes"},
+        "3.5": {"helmet": "yes", "vest": "yes"},
+        "4.0": {"helmet": "yes", "vest": "yes"},
+        "4.5": {"helmet": "yes", "vest": "yes"},
+        "5.0": {"helmet": "yes", "vest": "yes"},
+        "5.5": {"helmet": "yes", "vest": "yes"},
+        "6.0": {"helmet": "yes", "vest": "yes"},
+        "6.5": {"helmet": "yes", "vest": "yes"},
+        "7.0": {"helmet": "yes", "vest": "yes"},
+        "7.5": {"helmet": "yes", "vest": "yes"},
+        "8.0": {"helmet": "yes", "vest": "yes"},
+        "8.5": {"helmet": "yes", "vest": "yes"},
+        "9.0": {"helmet": "yes", "vest": "yes"},
+        "9.5": {"helmet": "yes", "vest": "yes"},
+        "10.0": {"helmet": "yes", "vest": "yes"},
+        "10.5": {"helmet": "yes", "vest": "yes"},
+        "11.0": {"helmet": "yes", "vest": "yes"},
+        "11.5": {"helmet": "yes", "vest": "yes"},
+        "12.0": {"helmet": "yes", "vest": "yes"},
+        "12.5": {"helmet": "yes", "vest": "yes"},
+        "13.0": {"helmet": "yes", "vest": "yes"},
+        "13.5": {"helmet": "yes", "vest": "yes"},
+        "14.0": {"helmet": "yes", "vest": "yes"},
+        "14.5": {"helmet": "yes", "vest": "yes"},
+        "15.0": {"helmet": "yes", "vest": "yes"},
+        "15.5": {"helmet": "unclear", "vest": "yes"},
+        "16.0": {"helmet": "unclear", "vest": "yes"},
+        "16.5": {"helmet": "unclear", "vest": "yes"},
+        "17.0": {"helmet": "unclear", "vest": "unclear"}
+      },
+      "box_jumps": [17.0]
+    },
+    "3": {
+      "is_person": true,
+      "samples": {
+        "8.5": {"helmet": "yes", "vest": "yes"},
+        "9.0": {"helmet": "yes", "vest": "yes"},
+        "9.5": {"helmet": "unclear", "vest": "yes"},
+        "10.0": {"helmet": "yes", "vest": "yes"},
+        "10.5": {"helmet": "yes", "vest": "yes"}
+      },
+      "box_jumps": []
+    },
+    "4": {
+      "is_person": true,
+      "samples": {
+        "13.5": {"helmet": "yes", "vest": "yes"},
+        "14.0": {"helmet": "yes", "vest": "yes"},
+        "14.5": {"helmet": "yes", "vest": "yes"},
+        "15.0": {"helmet": "yes", "vest": "yes"}
+      },
+      "box_jumps": []
+    },
+    "5": {
+      "is_person": true,
+      "samples": {
+        "16.0": {"helmet": "yes", "vest": "yes"},
+        "16.5": {"helmet": "yes", "vest": "yes"},
+        "17.0": {"helmet": "yes", "vest": "yes"}
+      },
+      "box_jumps": []
+    }
+  },
+  "same_person": [[4, 5]],
+  "missed_people": [],
+  "notes": "T3 helmet is blurred and small; labelled yes for 8.5, 9.0, 10.0, 10.5 (dome shape with brim-like edge) and unclear at 9.5 (box turned side-on). T3 not merged with T4/T5 because helmet colour looks lighter. T0 head is cut off by frame top or out of frame from 15.5 to 17.0. T0 at 17.0: crop shows a different person (plaid sleeve, no vest), so box jump. Overview frames at 2.0 and 6.0 show boxed tracks T1 and T2 that are not in task.json; not labelled."
+}

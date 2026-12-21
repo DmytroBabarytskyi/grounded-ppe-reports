@@ -1,0 +1,842 @@
+{
+ "source": "gt_p_q14",
+ "tol_s": 0.6,
+ "methods": {
+  "template": {
+   "claims": 590,
+   "true": 590,
+   "false": 0,
+   "neutral": 0,
+   "precision": 1.0,
+   "hallucination": 0.0,
+   "log_support": 1.0,
+   "completeness_gt": 1.0,
+   "completeness_log": 1.0,
+   "by_kind": {
+    "count": {
+     "true": 216,
+     "false": 0,
+     "neutral": 0
+    },
+    "violation": {
+     "true": 230,
+     "false": 0,
+     "neutral": 0
+    },
+    "compliant": {
+     "true": 144,
+     "false": 0,
+     "neutral": 0
+    }
+   }
+  },
+  "template_agnostic": {
+   "claims": 223,
+   "true": 223,
+   "false": 0,
+   "neutral": 0,
+   "precision": 1.0,
+   "hallucination": 0.0,
+   "log_support": null,
+   "completeness_gt": 1.0,
+   "completeness_log": null,
+   "by_kind": {
+    "count": {
+     "true": 108,
+     "false": 0,
+     "neutral": 0
+    },
+    "violation": {
+     "true": 115,
+     "false": 0,
+     "neutral": 0
+    }
+   }
+  },
+  "added_per_run": {
+   "samples": 1,
+   "added": {
+    "mean": 75,
+    "sd": 0.0
+   },
+   "per_sample": [
+    {
+     "added": 75
+    }
+   ]
+  },
+  "repaired_per_run": {
+   "samples": 1,
+   "repaired": {
+    "mean": 0,
+    "sd": 0.0
+   },
+   "issues_after": {
+    "mean": 0,
+    "sd": 0.0
+   },
+   "per_sample": [
+    {
+     "repaired": 0,
+     "issues_after": 0
+    }
+   ]
+  },
+  "llm_raw": {
+   "samples": 1,
+   "claims": {
+    "mean": 575,
+    "sd": 0.0
+   },
+   "true": {
+    "mean": 535,
+    "sd": 0.0
+   },
+   "false": {
+    "mean": 40,
+    "sd": 0.0
+   },
+   "neutral": {
+    "mean": 0,
+    "sd": 0.0
+   },
+   "precision": {
+    "mean": 0.9304,
+    "sd": 0.0
+   },
+   "hallucination": {
+    "mean": 0.0696,
+    "sd": 0.0
+   },
+   "log_support": {
+    "mean": 0.8957,
+    "sd": 0.0
+   },
+   "completeness_gt": {
+    "mean": 0.9712,
+    "sd": 0.0
+   },
+   "completeness_log": {
+    "mean": 0.9435,
+    "sd": 0.0
+   },
+   "parse_fail": {
+    "mean": 0.0417,
+    "sd": 0.0
+   },
+   "per_sample": [
+    {
+     "claims": 575,
+     "true": 535,
+     "false": 40,
+     "neutral": 0,
+     "precision": 0.9304,
+     "hallucination": 0.0696,
+     "log_support": 0.8957,
+     "completeness_gt": 0.9712,
+     "completeness_log": 0.9435,
+     "by_kind": {
+      "count": {
+       "true": 175,
+       "false": 35,
+       "neutral": 0
+      },
+      "violation": {
+       "true": 217,
+       "false": 0,
+       "neutral": 0
+      },
+      "compliant": {
+       "true": 143,
+       "false": 5,
+       "neutral": 0
+      }
+     },
+     "parse_fail": 0.041666666666666664
+    }
+   ]
+  },
+  "llm_raw_cam": {
+   "samples": 1,
+   "claims": {
+    "mean": 262,
+    "sd": 0.0
+   },
+   "true": {
+    "mean": 252,
+    "sd": 0.0
+   },
+   "false": {
+    "mean": 10,
+    "sd": 0.0
+   },
+   "neutral": {
+    "mean": 0,
+    "sd": 0.0
+   },
+   "precision": {
+    "mean": 0.9618,
+    "sd": 0.0
+   },
+   "hallucination": {
+    "mean": 0.0382,
+    "sd": 0.0
+   },
+   "log_support": {
+    "mean": 0.9351,
+    "sd": 0.0
+   },
+   "completeness_gt": {
+    "mean": 0.9423,
+    "sd": 0.0
+   },
+   "completeness_log": {
+    "mean": 0.887,
+    "sd": 0.0
+   },
+   "per_sample": [
+    {
+     "claims": 262,
+     "true": 252,
+     "false": 10,
+     "neutral": 0,
+     "precision": 0.9618,
+     "hallucination": 0.0382,
+     "log_support": 0.9351,
+     "completeness_gt": 0.9423,
+     "completeness_log": 0.887,
+     "by_kind": {
+      "count": {
+       "true": 92,
+       "false": 10,
+       "neutral": 0
+      },
+      "violation": {
+       "true": 102,
+       "false": 0,
+       "neutral": 0
+      },
+      "compliant": {
+       "true": 58,
+       "false": 0,
+       "neutral": 0
+      }
+     }
+    }
+   ]
+  },
+  "llm_raw_shift": {
+   "samples": 1,
+   "claims": {
+    "mean": 313,
+    "sd": 0.0
+   },
+   "true": {
+    "mean": 283,
+    "sd": 0.0
+   },
+   "false": {
+    "mean": 30,
+    "sd": 0.0
+   },
+   "neutral": {
+    "mean": 0,
+    "sd": 0.0
+   },
+   "precision": {
+    "mean": 0.9042,
+    "sd": 0.0
+   },
+   "hallucination": {
+    "mean": 0.0958,
+    "sd": 0.0
+   },
+   "log_support": {
+    "mean": 0.8626,
+    "sd": 0.0
+   },
+   "completeness_gt": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "completeness_log": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "per_sample": [
+    {
+     "claims": 313,
+     "true": 283,
+     "false": 30,
+     "neutral": 0,
+     "precision": 0.9042,
+     "hallucination": 0.0958,
+     "log_support": 0.8626,
+     "completeness_gt": 1.0,
+     "completeness_log": 1.0,
+     "by_kind": {
+      "count": {
+       "true": 83,
+       "false": 25,
+       "neutral": 0
+      },
+      "violation": {
+       "true": 115,
+       "false": 0,
+       "neutral": 0
+      },
+      "compliant": {
+       "true": 85,
+       "false": 5,
+       "neutral": 0
+      }
+     }
+    }
+   ]
+  },
+  "llm_verified": {
+   "samples": 1,
+   "claims": {
+    "mean": 515,
+    "sd": 0.0
+   },
+   "true": {
+    "mean": 515,
+    "sd": 0.0
+   },
+   "false": {
+    "mean": 0,
+    "sd": 0.0
+   },
+   "neutral": {
+    "mean": 0,
+    "sd": 0.0
+   },
+   "precision": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "hallucination": {
+    "mean": 0.0,
+    "sd": 0.0
+   },
+   "log_support": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "completeness_gt": {
+    "mean": 0.9712,
+    "sd": 0.0
+   },
+   "completeness_log": {
+    "mean": 0.9435,
+    "sd": 0.0
+   },
+   "parse_fail": {
+    "mean": 0.0417,
+    "sd": 0.0
+   },
+   "per_sample": [
+    {
+     "claims": 515,
+     "true": 515,
+     "false": 0,
+     "neutral": 0,
+     "precision": 1.0,
+     "hallucination": 0.0,
+     "log_support": 1.0,
+     "completeness_gt": 0.9712,
+     "completeness_log": 0.9435,
+     "by_kind": {
+      "count": {
+       "true": 175,
+       "false": 0,
+       "neutral": 0
+      },
+      "violation": {
+       "true": 217,
+       "false": 0,
+       "neutral": 0
+      },
+      "compliant": {
+       "true": 123,
+       "false": 0,
+       "neutral": 0
+      }
+     },
+     "parse_fail": 0.041666666666666664
+    }
+   ]
+  },
+  "llm_verified_cam": {
+   "samples": 1,
+   "claims": {
+    "mean": 245,
+    "sd": 0.0
+   },
+   "true": {
+    "mean": 245,
+    "sd": 0.0
+   },
+   "false": {
+    "mean": 0,
+    "sd": 0.0
+   },
+   "neutral": {
+    "mean": 0,
+    "sd": 0.0
+   },
+   "precision": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "hallucination": {
+    "mean": 0.0,
+    "sd": 0.0
+   },
+   "log_support": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "completeness_gt": {
+    "mean": 0.9423,
+    "sd": 0.0
+   },
+   "completeness_log": {
+    "mean": 0.887,
+    "sd": 0.0
+   },
+   "per_sample": [
+    {
+     "claims": 245,
+     "true": 245,
+     "false": 0,
+     "neutral": 0,
+     "precision": 1.0,
+     "hallucination": 0.0,
+     "log_support": 1.0,
+     "completeness_gt": 0.9423,
+     "completeness_log": 0.887,
+     "by_kind": {
+      "count": {
+       "true": 92,
+       "false": 0,
+       "neutral": 0
+      },
+      "violation": {
+       "true": 102,
+       "false": 0,
+       "neutral": 0
+      },
+      "compliant": {
+       "true": 51,
+       "false": 0,
+       "neutral": 0
+      }
+     }
+    }
+   ]
+  },
+  "llm_verified_shift": {
+   "samples": 1,
+   "claims": {
+    "mean": 270,
+    "sd": 0.0
+   },
+   "true": {
+    "mean": 270,
+    "sd": 0.0
+   },
+   "false": {
+    "mean": 0,
+    "sd": 0.0
+   },
+   "neutral": {
+    "mean": 0,
+    "sd": 0.0
+   },
+   "precision": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "hallucination": {
+    "mean": 0.0,
+    "sd": 0.0
+   },
+   "log_support": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "completeness_gt": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "completeness_log": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "per_sample": [
+    {
+     "claims": 270,
+     "true": 270,
+     "false": 0,
+     "neutral": 0,
+     "precision": 1.0,
+     "hallucination": 0.0,
+     "log_support": 1.0,
+     "completeness_gt": 1.0,
+     "completeness_log": 1.0,
+     "by_kind": {
+      "count": {
+       "true": 83,
+       "false": 0,
+       "neutral": 0
+      },
+      "violation": {
+       "true": 115,
+       "false": 0,
+       "neutral": 0
+      },
+      "compliant": {
+       "true": 72,
+       "false": 0,
+       "neutral": 0
+      }
+     }
+    }
+   ]
+  },
+  "llm_two_sided": {
+   "samples": 1,
+   "claims": {
+    "mean": 590,
+    "sd": 0.0
+   },
+   "true": {
+    "mean": 590,
+    "sd": 0.0
+   },
+   "false": {
+    "mean": 0,
+    "sd": 0.0
+   },
+   "neutral": {
+    "mean": 0,
+    "sd": 0.0
+   },
+   "precision": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "hallucination": {
+    "mean": 0.0,
+    "sd": 0.0
+   },
+   "log_support": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "completeness_gt": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "completeness_log": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "parse_fail": {
+    "mean": 0.0417,
+    "sd": 0.0
+   },
+   "per_sample": [
+    {
+     "claims": 590,
+     "true": 590,
+     "false": 0,
+     "neutral": 0,
+     "precision": 1.0,
+     "hallucination": 0.0,
+     "log_support": 1.0,
+     "completeness_gt": 1.0,
+     "completeness_log": 1.0,
+     "by_kind": {
+      "count": {
+       "true": 216,
+       "false": 0,
+       "neutral": 0
+      },
+      "violation": {
+       "true": 230,
+       "false": 0,
+       "neutral": 0
+      },
+      "compliant": {
+       "true": 144,
+       "false": 0,
+       "neutral": 0
+      }
+     },
+     "parse_fail": 0.041666666666666664
+    }
+   ]
+  },
+  "llm_two_sided_cam": {
+   "samples": 1,
+   "claims": {
+    "mean": 295,
+    "sd": 0.0
+   },
+   "true": {
+    "mean": 295,
+    "sd": 0.0
+   },
+   "false": {
+    "mean": 0,
+    "sd": 0.0
+   },
+   "neutral": {
+    "mean": 0,
+    "sd": 0.0
+   },
+   "precision": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "hallucination": {
+    "mean": 0.0,
+    "sd": 0.0
+   },
+   "log_support": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "completeness_gt": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "completeness_log": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "per_sample": [
+    {
+     "claims": 295,
+     "true": 295,
+     "false": 0,
+     "neutral": 0,
+     "precision": 1.0,
+     "hallucination": 0.0,
+     "log_support": 1.0,
+     "completeness_gt": 1.0,
+     "completeness_log": 1.0,
+     "by_kind": {
+      "count": {
+       "true": 108,
+       "false": 0,
+       "neutral": 0
+      },
+      "violation": {
+       "true": 115,
+       "false": 0,
+       "neutral": 0
+      },
+      "compliant": {
+       "true": 72,
+       "false": 0,
+       "neutral": 0
+      }
+     }
+    }
+   ]
+  },
+  "llm_two_sided_shift": {
+   "samples": 1,
+   "claims": {
+    "mean": 295,
+    "sd": 0.0
+   },
+   "true": {
+    "mean": 295,
+    "sd": 0.0
+   },
+   "false": {
+    "mean": 0,
+    "sd": 0.0
+   },
+   "neutral": {
+    "mean": 0,
+    "sd": 0.0
+   },
+   "precision": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "hallucination": {
+    "mean": 0.0,
+    "sd": 0.0
+   },
+   "log_support": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "completeness_gt": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "completeness_log": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "per_sample": [
+    {
+     "claims": 295,
+     "true": 295,
+     "false": 0,
+     "neutral": 0,
+     "precision": 1.0,
+     "hallucination": 0.0,
+     "log_support": 1.0,
+     "completeness_gt": 1.0,
+     "completeness_log": 1.0,
+     "by_kind": {
+      "count": {
+       "true": 108,
+       "false": 0,
+       "neutral": 0
+      },
+      "violation": {
+       "true": 115,
+       "false": 0,
+       "neutral": 0
+      },
+      "compliant": {
+       "true": 72,
+       "false": 0,
+       "neutral": 0
+      }
+     }
+    }
+   ]
+  },
+  "llm_raw_agnostic": {
+   "samples": 1,
+   "claims": {
+    "mean": 204,
+    "sd": 0.0
+   },
+   "true": {
+    "mean": 200,
+    "sd": 0.0
+   },
+   "false": {
+    "mean": 4,
+    "sd": 0.0
+   },
+   "neutral": {
+    "mean": 0,
+    "sd": 0.0
+   },
+   "precision": {
+    "mean": 0.9804,
+    "sd": 0.0
+   },
+   "hallucination": {
+    "mean": 0.0196,
+    "sd": 0.0
+   },
+   "completeness_gt": {
+    "mean": 0.9423,
+    "sd": 0.0
+   },
+   "per_sample": [
+    {
+     "claims": 204,
+     "true": 200,
+     "false": 4,
+     "neutral": 0,
+     "precision": 0.9804,
+     "hallucination": 0.0196,
+     "log_support": null,
+     "completeness_gt": 0.9423,
+     "completeness_log": null,
+     "by_kind": {
+      "count": {
+       "true": 98,
+       "false": 4,
+       "neutral": 0
+      },
+      "violation": {
+       "true": 102,
+       "false": 0,
+       "neutral": 0
+      }
+     }
+    }
+   ]
+  },
+  "llm_verified_agnostic": {
+   "samples": 1,
+   "claims": {
+    "mean": 194,
+    "sd": 0.0
+   },
+   "true": {
+    "mean": 194,
+    "sd": 0.0
+   },
+   "false": {
+    "mean": 0,
+    "sd": 0.0
+   },
+   "neutral": {
+    "mean": 0,
+    "sd": 0.0
+   },
+   "precision": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "hallucination": {
+    "mean": 0.0,
+    "sd": 0.0
+   },
+   "completeness_gt": {
+    "mean": 0.9423,
+    "sd": 0.0
+   },
+   "per_sample": [
+    {
+     "claims": 194,
+     "true": 194,
+     "false": 0,
+     "neutral": 0,
+     "precision": 1.0,
+     "hallucination": 0.0,
+     "log_support": null,
+     "completeness_gt": 0.9423,
+     "completeness_log": null,
+     "by_kind": {
+      "count": {
+       "true": 92,
+       "false": 0,
+       "neutral": 0
+      },
+      "violation": {
+       "true": 102,
+       "false": 0,
+       "neutral": 0
+      }
+     }
+    }
+   ]
+  }
+ },
+ "verifier_reasons": {
+  "ok": 515,
+  "wrong value": 7,
+  "wrong track list": 28,
+  "track has a violation": 11,
+  "no positive evidence": 3,
+  "violation in interval": 11
+ }
+}

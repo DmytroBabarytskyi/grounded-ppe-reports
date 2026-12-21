@@ -1,0 +1,19 @@
+{
+  "p1197803": {"helmet": "unclear", "vest": "unclear", "note": "Asphalt paving site, camera far away; about 100 tracked persons, most too small to judge heads or torsos. Near figures at the bottom edge (about 0-3s, 12s, 18s) are too small/dark to call."},
+  "p13921036": {"helmet": "violation", "vest": "violation", "note": "Concrete pour crew, about 15-20 people. Wide-brim hat (T4 at 3-15s, T18 at 18-21s) and pink hood (T17 at 24-27s) instead of hard hats. Teal/white shirts without hi-vis (T0 at 3s, T5 at 3s, T7 at 6-9s)."},
+  "p14910119": {"helmet": "violation", "vest": "violation", "note": "Warehouse indoor, one man in red polo writing on a box (0-3s). Bareheaded (grey hair), no hi-vis."},
+  "p16393893": {"helmet": "unclear", "vest": "unclear", "note": "Top-down aerial view of rebar deck, 3-5 small persons (about 0-24s). Heads and torsos too small to judge reliably."},
+  "p28670311": {"helmet": "violation", "vest": "unclear", "note": "Street paving crew in orange uniforms, about 20 people (0-12s). Caps/wide-brim or bucket hats instead of hard hats (T0, T1, T20). Orange coveralls without reflective vest, so hi-vis status is unclear."},
+  "p29888510": {"helmet": "unclear", "vest": "violation", "note": "Mumbai-style building site, about 8-10 people (0-27s). Most in orange hi-vis and hard hats. Dark-jacket worker crouched right of the group (T4) has no vest; his head is too dark to confirm a helmet."},
+  "p32228167": {"helmet": "ok", "vest": "ok", "note": "Single worker on scaffold, red hard hat and yellow-green hi-vis with reflective stripes (0-6s)."},
+  "p34831843": {"helmet": "violation", "vest": "violation", "note": "Pakistan-style site, 25+ men (0-45s): suits/shalwar kameez, caps, and bare heads (e.g. T22 at 24-33s, dark shirt, bareheaded). No hi-vis anywhere."},
+  "p36290717": {"helmet": "ok", "vest": "unclear", "note": "Single worker in red/grey jacket with white hard hat (0-33s). Hat visible in every frame where the head is in frame (18s head cut off). Jacket has reflective stripes but is not clearly fluorescent hi-vis."},
+  "p36601739": {"helmet": "violation", "vest": "ok", "note": "Formwork platform, 2 workers (0-6s). T0 wears a black hood/balaclava with no hard hat, yellow hi-vis vest. T1 has blue hard hat and yellow vest."},
+  "p3977979": {"helmet": "violation", "vest": "ok", "note": "Workshop lathe, worker T1 (0-24s) bareheaded (dark hair) in orange-red reflective vest; T2 (about 9s) orange vest; T0 at right edge partly visible."},
+  "p40615961": {"helmet": "unclear", "vest": "unclear", "note": "Asphalt raking, only legs and rake visible (0-12s). Heads and torsos out of frame."},
+  "p4271760": {"helmet": "unclear", "vest": "violation", "note": "Concrete pour crew, NYC street, about 6-9 people (0-36s). Green-coveralls worker (T1/T7) has no hi-vis vest. Hard-hat status of T0 and T1 is too unclear to call. Hi-vis vests on T2, T8, T9, T5."},
+  "p4292900": {"helmet": "violation", "vest": "violation", "note": "Warehouse indoor, one worker carrying a box (0-9s). Blue knit beanie at 6s, no hard hat. Beige/brown uniform, no hi-vis."},
+  "p6160047": {"helmet": "violation", "vest": "violation", "note": "Compost/soil mixing (not construction), 2-3 people (0-27s). T0 wears a cap; T1 (plaid shirt) bareheaded. No hi-vis on either."},
+  "p8486730": {"helmet": "ok", "vest": "ok", "note": "Single woman in yellow hard hat, safety glasses, yellow hi-vis vest with reflective strips (0-12s)."},
+  "p8964293": {"helmet": "ok", "vest": "violation", "note": "Single man seen from behind, yellow hard hat (0-6s). Navy polo and bib overalls, no hi-vis."}
+}
